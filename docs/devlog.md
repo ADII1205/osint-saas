@@ -2,3 +2,4 @@
 
 - 2026-01-01 22:35 - perf(onboarding): batch result parser
 - 2026-01-05 11:08 - feat(ingest): fix billing hook
+- 2026-01-06 16:06 - feat(onboarding): guard unit tests
