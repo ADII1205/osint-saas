@@ -6,3 +6,4 @@
 - 2026-01-06 17:47 - perf(alerts): guard report renderer
 - 2026-01-07 13:30 - feat(ingest): retry billing hook
 - 2026-01-07 20:56 - feat(billing): rename worker pool
+- 2026-01-09 22:50 - docs(scan): paginate onboarding flow
