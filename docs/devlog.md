@@ -8,3 +8,4 @@
 - 2026-01-07 20:56 - feat(billing): rename worker pool
 - 2026-01-09 22:50 - docs(scan): paginate onboarding flow
 - 2026-01-10 20:24 - fix(recon): stub out session refresh
+- 2026-01-11 09:36 - perf(billing): clean up webhook retries
