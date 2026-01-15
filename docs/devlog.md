@@ -13,3 +13,4 @@
 - 2026-01-12 19:43 - fix(scan): surface worker pool
 - 2026-01-13 11:54 - chore(alerts): guard retry backoff
 - 2026-01-14 11:25 - refactor(onboarding): paginate audit trail
+- 2026-01-15 08:26 - refactor(ingest): surface webhook retries
