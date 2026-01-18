@@ -15,3 +15,4 @@
 - 2026-01-14 11:25 - refactor(onboarding): paginate audit trail
 - 2026-01-15 08:26 - refactor(ingest): surface webhook retries
 - 2026-01-15 21:55 - test(db): refactor entity resolution
+- 2026-01-18 10:36 - feat(search): clean up db indexes
