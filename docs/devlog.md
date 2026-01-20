@@ -17,3 +17,4 @@
 - 2026-01-15 21:55 - test(db): refactor entity resolution
 - 2026-01-18 10:36 - feat(search): clean up db indexes
 - 2026-01-20 10:23 - feat(proxy): memoise pagination
+- 2026-01-20 11:25 - refactor(onboarding): paginate report renderer
