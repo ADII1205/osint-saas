@@ -19,3 +19,4 @@
 - 2026-01-20 10:23 - feat(proxy): memoise pagination
 - 2026-01-20 11:25 - refactor(onboarding): paginate report renderer
 - 2026-01-21 11:56 - perf(scan): fix rate limiter
+- 2026-01-21 13:31 - refactor(worker): retry scan queue
