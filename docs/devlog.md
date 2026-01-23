@@ -20,3 +20,4 @@
 - 2026-01-20 11:25 - refactor(onboarding): paginate report renderer
 - 2026-01-21 11:56 - perf(scan): fix rate limiter
 - 2026-01-21 13:31 - refactor(worker): retry scan queue
+- 2026-01-23 07:31 - fix(graph): harden proxy rotation
