@@ -23,3 +23,4 @@
 - 2026-01-23 07:31 - fix(graph): harden proxy rotation
 - 2026-01-24 10:40 - fix(search): retry proxy rotation
 - 2026-01-24 21:25 - refactor(graph): split rate limiter
+- 2026-01-25 21:02 - docs(scan): speed up retry backoff
