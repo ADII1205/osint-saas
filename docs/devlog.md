@@ -26,3 +26,4 @@
 - 2026-01-25 21:02 - docs(scan): speed up retry backoff
 - 2026-01-26 22:27 - chore(onboarding): clean up export endpoint
 - 2026-01-27 19:45 - chore(onboarding): clean up settings page
+- 2026-01-28 12:57 - chore(ingest): add cron cleanup
