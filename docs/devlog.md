@@ -27,3 +27,4 @@
 - 2026-01-26 22:27 - chore(onboarding): clean up export endpoint
 - 2026-01-27 19:45 - chore(onboarding): clean up settings page
 - 2026-01-28 12:57 - chore(ingest): add cron cleanup
+- 2026-01-29 17:43 - fix(opsec): memoise email digest
