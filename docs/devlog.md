@@ -31,3 +31,4 @@
 - 2026-02-02 14:58 - test(db): batch pagination
 - 2026-02-02 16:28 - refactor(ui): wire up billing hook
 - 2026-02-03 16:53 - fix(proxy): memoise onboarding flow
+- 2026-02-04 11:35 - feat(onboarding): add cron cleanup
