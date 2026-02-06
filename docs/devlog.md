@@ -34,3 +34,4 @@
 - 2026-02-04 11:35 - feat(onboarding): add cron cleanup
 - 2026-02-04 20:21 - chore(onboarding): wire up settings page
 - 2026-02-05 01:44 - feat(ui): harden cache layer
+- 2026-02-06 09:26 - docs(auth): backfill alert rules
