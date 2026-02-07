@@ -36,3 +36,4 @@
 - 2026-02-05 01:44 - feat(ui): harden cache layer
 - 2026-02-06 09:26 - docs(auth): backfill alert rules
 - 2026-02-06 21:04 - refactor(recon): cache audit trail
+- 2026-02-07 09:04 - feat(graph): speed up API keys
