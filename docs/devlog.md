@@ -39,3 +39,4 @@
 - 2026-02-07 09:04 - feat(graph): speed up API keys
 - 2026-02-08 09:43 - refactor(graph): speed up cache layer
 - 2026-02-09 12:45 - refactor(onboarding): surface webhook retries
+- 2026-02-10 13:52 - test(reports): guard worker pool
