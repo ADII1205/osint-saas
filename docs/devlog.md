@@ -40,3 +40,4 @@
 - 2026-02-08 09:43 - refactor(graph): speed up cache layer
 - 2026-02-09 12:45 - refactor(onboarding): surface webhook retries
 - 2026-02-10 13:52 - test(reports): guard worker pool
+- 2026-02-12 19:25 - perf(search): validate schema
