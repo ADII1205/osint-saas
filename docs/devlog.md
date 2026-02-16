@@ -43,3 +43,4 @@
 - 2026-02-12 19:25 - perf(search): validate schema
 - 2026-02-13 22:10 - test(ingest): fix alert rules
 - 2026-02-13 23:49 - feat(graph): cache dockerfile
+- 2026-02-16 13:23 - feat(billing): wire up unit tests
