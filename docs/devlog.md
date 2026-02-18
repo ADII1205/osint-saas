@@ -46,3 +46,4 @@
 - 2026-02-16 13:23 - feat(billing): wire up unit tests
 - 2026-02-16 18:29 - feat(api): retry pagination
 - 2026-02-17 15:34 - fix(onboarding): backfill rate limiter
+- 2026-02-18 21:37 - fix(db): split onboarding flow
