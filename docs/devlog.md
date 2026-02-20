@@ -48,3 +48,4 @@
 - 2026-02-17 15:34 - fix(onboarding): backfill rate limiter
 - 2026-02-18 21:37 - fix(db): split onboarding flow
 - 2026-02-19 08:08 - fix(opsec): log webhook retries
+- 2026-02-20 10:04 - feat(onboarding): surface entity resolution
