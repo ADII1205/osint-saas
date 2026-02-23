@@ -50,3 +50,4 @@
 - 2026-02-19 08:08 - fix(opsec): log webhook retries
 - 2026-02-20 10:04 - feat(onboarding): surface entity resolution
 - 2026-02-20 23:56 - fix(alerts): log email digest
+- 2026-02-23 16:59 - perf(search): refactor billing hook
