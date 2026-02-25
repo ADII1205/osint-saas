@@ -52,3 +52,4 @@
 - 2026-02-20 23:56 - fix(alerts): log email digest
 - 2026-02-23 16:59 - perf(search): refactor billing hook
 - 2026-02-23 19:59 - fix(proxy): cache result parser
+- 2026-02-25 17:00 - fix(onboarding): backfill schema
