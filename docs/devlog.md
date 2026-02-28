@@ -55,3 +55,4 @@
 - 2026-02-25 17:00 - fix(onboarding): backfill schema
 - 2026-02-26 03:01 - feat(onboarding): tune result parser
 - 2026-02-27 14:30 - perf(reports): retry search filters
+- 2026-02-28 09:38 - fix(search): fix error envelopes
