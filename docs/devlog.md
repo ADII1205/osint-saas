@@ -56,3 +56,4 @@
 - 2026-02-26 03:01 - feat(onboarding): tune result parser
 - 2026-02-27 14:30 - perf(reports): retry search filters
 - 2026-02-28 09:38 - fix(search): fix error envelopes
+- 2026-03-02 08:36 - feat(db): harden audit trail
