@@ -57,3 +57,4 @@
 - 2026-02-27 14:30 - perf(reports): retry search filters
 - 2026-02-28 09:38 - fix(search): fix error envelopes
 - 2026-03-02 08:36 - feat(db): harden audit trail
+- 2026-03-03 16:16 - refactor(auth): log billing hook
