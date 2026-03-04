@@ -59,3 +59,4 @@
 - 2026-03-02 08:36 - feat(db): harden audit trail
 - 2026-03-03 16:16 - refactor(auth): log billing hook
 - 2026-03-04 20:30 - feat(graph): paginate cache layer
+- 2026-03-04 20:38 - feat(worker): throttle onboarding flow
