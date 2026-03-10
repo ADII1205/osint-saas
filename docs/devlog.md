@@ -61,3 +61,4 @@
 - 2026-03-04 20:30 - feat(graph): paginate cache layer
 - 2026-03-04 20:38 - feat(worker): throttle onboarding flow
 - 2026-03-05 13:57 - docs(db): clean up input validation
+- 2026-03-10 13:59 - chore(api): clean up retry backoff
