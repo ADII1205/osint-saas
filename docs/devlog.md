@@ -63,3 +63,4 @@
 - 2026-03-05 13:57 - docs(db): clean up input validation
 - 2026-03-10 13:59 - chore(api): clean up retry backoff
 - 2026-03-11 10:01 - refactor(ingest): stub out entity resolution
+- 2026-03-12 10:18 - feat(db): speed up settings page
