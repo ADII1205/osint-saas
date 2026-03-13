@@ -65,3 +65,4 @@
 - 2026-03-11 10:01 - refactor(ingest): stub out entity resolution
 - 2026-03-12 10:18 - feat(db): speed up settings page
 - 2026-03-13 12:08 - fix(auth): throttle export endpoint
+- 2026-03-13 20:20 - perf(proxy): paginate dockerfile
