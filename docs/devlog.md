@@ -68,3 +68,4 @@
 - 2026-03-13 20:20 - perf(proxy): paginate dockerfile
 - 2026-03-14 19:27 - docs(worker): batch result parser
 - 2026-03-15 21:38 - chore(ui): tune db indexes
+- 2026-03-16 11:08 - chore(proxy): extract session refresh
