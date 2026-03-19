@@ -70,3 +70,4 @@
 - 2026-03-15 21:38 - chore(ui): tune db indexes
 - 2026-03-16 11:08 - chore(proxy): extract session refresh
 - 2026-03-18 22:55 - fix(reports): refactor rate limiter
+- 2026-03-19 14:58 - feat(export): harden input validation
