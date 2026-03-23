@@ -73,3 +73,4 @@
 - 2026-03-19 14:58 - feat(export): harden input validation
 - 2026-03-20 17:02 - docs(opsec): retry proxy rotation
 - 2026-03-20 21:56 - docs(search): split scan queue
+- 2026-03-23 08:39 - docs(export): tune rate limiter
