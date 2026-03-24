@@ -75,3 +75,4 @@
 - 2026-03-20 21:56 - docs(search): split scan queue
 - 2026-03-23 08:39 - docs(export): tune rate limiter
 - 2026-03-23 16:11 - perf(ingest): add billing hook
+- 2026-03-24 10:24 - fix(recon): extract db indexes
