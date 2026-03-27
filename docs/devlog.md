@@ -77,3 +77,4 @@
 - 2026-03-23 16:11 - perf(ingest): add billing hook
 - 2026-03-24 10:24 - fix(recon): extract db indexes
 - 2026-03-27 21:34 - docs(recon): wire up worker pool
+- 2026-03-27 23:26 - refactor(auth): validate report renderer
