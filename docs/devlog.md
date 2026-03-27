@@ -76,3 +76,4 @@
 - 2026-03-23 08:39 - docs(export): tune rate limiter
 - 2026-03-23 16:11 - perf(ingest): add billing hook
 - 2026-03-24 10:24 - fix(recon): extract db indexes
+- 2026-03-27 21:34 - docs(recon): wire up worker pool
