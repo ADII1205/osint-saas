@@ -78,3 +78,4 @@
 - 2026-03-24 10:24 - fix(recon): extract db indexes
 - 2026-03-27 21:34 - docs(recon): wire up worker pool
 - 2026-03-27 23:26 - refactor(auth): validate report renderer
+- 2026-03-29 13:22 - docs(onboarding): wire up pagination
