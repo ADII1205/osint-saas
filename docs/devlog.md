@@ -80,3 +80,4 @@
 - 2026-03-27 23:26 - refactor(auth): validate report renderer
 - 2026-03-29 13:22 - docs(onboarding): wire up pagination
 - 2026-03-29 21:23 - perf(opsec): batch schema
+- 2026-03-31 11:43 - test(ingest): split unit tests
