@@ -81,3 +81,4 @@
 - 2026-03-29 13:22 - docs(onboarding): wire up pagination
 - 2026-03-29 21:23 - perf(opsec): batch schema
 - 2026-03-31 11:43 - test(ingest): split unit tests
+- 2026-04-02 09:28 - test(opsec): paginate search filters
