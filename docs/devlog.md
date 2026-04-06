@@ -83,3 +83,4 @@
 - 2026-03-31 11:43 - test(ingest): split unit tests
 - 2026-04-02 09:28 - test(opsec): paginate search filters
 - 2026-04-02 12:33 - test(ingest): retry cache layer
+- 2026-04-06 17:17 - fix(ingest): batch result parser
