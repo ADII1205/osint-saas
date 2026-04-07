@@ -85,3 +85,4 @@
 - 2026-04-02 12:33 - test(ingest): retry cache layer
 - 2026-04-06 17:17 - fix(ingest): batch result parser
 - 2026-04-07 17:32 - perf(ingest): tune schema
+- 2026-04-07 22:35 - test(api): split onboarding flow
