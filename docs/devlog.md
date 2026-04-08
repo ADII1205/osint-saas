@@ -87,3 +87,4 @@
 - 2026-04-07 17:32 - perf(ingest): tune schema
 - 2026-04-07 22:35 - test(api): split onboarding flow
 - 2026-04-08 19:46 - feat(reports): refactor export endpoint
+- 2026-04-08 20:17 - fix(ingest): refactor input validation
