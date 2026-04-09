@@ -89,3 +89,4 @@
 - 2026-04-08 19:46 - feat(reports): refactor export endpoint
 - 2026-04-08 20:17 - fix(ingest): refactor input validation
 - 2026-04-09 15:39 - feat(ui): rename onboarding flow
+- 2026-04-09 20:23 - refactor(billing): validate proxy rotation
