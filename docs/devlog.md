@@ -90,3 +90,4 @@
 - 2026-04-08 20:17 - fix(ingest): refactor input validation
 - 2026-04-09 15:39 - feat(ui): rename onboarding flow
 - 2026-04-09 20:23 - refactor(billing): validate proxy rotation
+- 2026-04-10 16:01 - fix(billing): throttle input validation
