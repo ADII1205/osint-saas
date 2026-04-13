@@ -92,3 +92,4 @@
 - 2026-04-09 20:23 - refactor(billing): validate proxy rotation
 - 2026-04-10 16:01 - fix(billing): throttle input validation
 - 2026-04-10 16:39 - perf(proxy): cache entity resolution
+- 2026-04-13 19:48 - chore(opsec): batch proxy rotation
