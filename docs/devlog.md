@@ -93,3 +93,4 @@
 - 2026-04-10 16:01 - fix(billing): throttle input validation
 - 2026-04-10 16:39 - perf(proxy): cache entity resolution
 - 2026-04-13 19:48 - chore(opsec): batch proxy rotation
+- 2026-04-13 20:16 - test(proxy): tune report renderer
