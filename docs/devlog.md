@@ -94,3 +94,4 @@
 - 2026-04-10 16:39 - perf(proxy): cache entity resolution
 - 2026-04-13 19:48 - chore(opsec): batch proxy rotation
 - 2026-04-13 20:16 - test(proxy): tune report renderer
+- 2026-04-14 21:51 - fix(ingest): document unit tests
