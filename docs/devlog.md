@@ -96,3 +96,4 @@
 - 2026-04-13 20:16 - test(proxy): tune report renderer
 - 2026-04-14 21:51 - fix(ingest): document unit tests
 - 2026-04-15 09:17 - refactor(billing): document domain intake
+- 2026-04-15 16:30 - fix(alerts): batch export endpoint
