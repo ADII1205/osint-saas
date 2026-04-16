@@ -98,3 +98,4 @@
 - 2026-04-15 09:17 - refactor(billing): document domain intake
 - 2026-04-15 16:30 - fix(alerts): batch export endpoint
 - 2026-04-16 22:54 - feat(recon): paginate export endpoint
+- 2026-04-17 04:50 - feat(auth): validate dockerfile
