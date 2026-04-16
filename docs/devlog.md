@@ -97,3 +97,4 @@
 - 2026-04-14 21:51 - fix(ingest): document unit tests
 - 2026-04-15 09:17 - refactor(billing): document domain intake
 - 2026-04-15 16:30 - fix(alerts): batch export endpoint
+- 2026-04-16 22:54 - feat(recon): paginate export endpoint
