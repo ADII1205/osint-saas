@@ -99,3 +99,4 @@
 - 2026-04-15 16:30 - fix(alerts): batch export endpoint
 - 2026-04-16 22:54 - feat(recon): paginate export endpoint
 - 2026-04-17 04:50 - feat(auth): validate dockerfile
+- 2026-04-20 11:28 - fix(search): tune unit tests
