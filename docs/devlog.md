@@ -101,3 +101,4 @@
 - 2026-04-17 04:50 - feat(auth): validate dockerfile
 - 2026-04-20 11:28 - fix(search): tune unit tests
 - 2026-04-20 17:30 - feat(export): document cron cleanup
+- 2026-04-21 10:11 - feat(export): surface error envelopes
