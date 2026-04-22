@@ -103,3 +103,4 @@
 - 2026-04-20 17:30 - feat(export): document cron cleanup
 - 2026-04-21 10:11 - feat(export): surface error envelopes
 - 2026-04-22 16:48 - feat(opsec): fix CI pipeline
+- 2026-04-22 21:51 - feat(ui): split report renderer
