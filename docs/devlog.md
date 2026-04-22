@@ -102,3 +102,4 @@
 - 2026-04-20 11:28 - fix(search): tune unit tests
 - 2026-04-20 17:30 - feat(export): document cron cleanup
 - 2026-04-21 10:11 - feat(export): surface error envelopes
+- 2026-04-22 16:48 - feat(opsec): fix CI pipeline
