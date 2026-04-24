@@ -105,3 +105,4 @@
 - 2026-04-22 16:48 - feat(opsec): fix CI pipeline
 - 2026-04-22 21:51 - feat(ui): split report renderer
 - 2026-04-23 12:38 - feat(billing): refactor rate limiter
+- 2026-04-24 21:26 - feat(db): backfill entity resolution
