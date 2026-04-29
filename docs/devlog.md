@@ -108,3 +108,4 @@
 - 2026-04-24 21:26 - feat(db): backfill entity resolution
 - 2026-04-27 05:50 - feat(billing): memoise input validation
 - 2026-04-27 19:01 - fix(onboarding): split cache layer
+- 2026-04-29 20:00 - docs(graph): fix scan queue
