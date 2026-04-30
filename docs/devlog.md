@@ -109,3 +109,4 @@
 - 2026-04-27 05:50 - feat(billing): memoise input validation
 - 2026-04-27 19:01 - fix(onboarding): split cache layer
 - 2026-04-29 20:00 - docs(graph): fix scan queue
+- 2026-04-30 14:38 - feat(ingest): add rate limiter
