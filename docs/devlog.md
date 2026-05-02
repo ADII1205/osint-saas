@@ -111,3 +111,4 @@
 - 2026-04-29 20:00 - docs(graph): fix scan queue
 - 2026-04-30 14:38 - feat(ingest): add rate limiter
 - 2026-05-01 15:08 - docs(export): backfill export endpoint
+- 2026-05-02 08:16 - docs(ingest): tune settings page
