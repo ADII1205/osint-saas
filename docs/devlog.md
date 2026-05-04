@@ -115,3 +115,4 @@
 - 2026-05-02 16:03 - perf(search): speed up rate limiter
 - 2026-05-03 09:09 - feat(recon): speed up input validation
 - 2026-05-04 22:09 - fix(db): speed up billing hook
+- 2026-05-05 01:38 - docs(scan): tune audit trail
