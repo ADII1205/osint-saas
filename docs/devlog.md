@@ -118,3 +118,4 @@
 - 2026-05-05 01:38 - docs(scan): tune audit trail
 - 2026-05-07 11:06 - fix(reports): add unit tests
 - 2026-05-08 18:37 - chore(worker): memoise email digest
+- 2026-05-12 08:48 - fix(export): fix input validation
