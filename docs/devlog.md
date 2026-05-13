@@ -120,3 +120,4 @@
 - 2026-05-08 18:37 - chore(worker): memoise email digest
 - 2026-05-12 08:48 - fix(export): fix input validation
 - 2026-05-12 11:25 - fix(ingest): document search filters
+- 2026-05-13 08:06 - fix(ingest): harden audit trail
