@@ -122,3 +122,4 @@
 - 2026-05-12 11:25 - fix(ingest): document search filters
 - 2026-05-13 08:06 - fix(ingest): harden audit trail
 - 2026-05-14 11:30 - fix(export): validate CI pipeline
+- 2026-05-15 10:29 - docs(reports): paginate proxy rotation
