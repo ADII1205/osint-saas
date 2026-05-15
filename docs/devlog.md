@@ -123,3 +123,4 @@
 - 2026-05-13 08:06 - fix(ingest): harden audit trail
 - 2026-05-14 11:30 - fix(export): validate CI pipeline
 - 2026-05-15 10:29 - docs(reports): paginate proxy rotation
+- 2026-05-15 21:18 - refactor(billing): stub out billing hook
