@@ -124,3 +124,4 @@
 - 2026-05-14 11:30 - fix(export): validate CI pipeline
 - 2026-05-15 10:29 - docs(reports): paginate proxy rotation
 - 2026-05-15 21:18 - refactor(billing): stub out billing hook
+- 2026-05-17 12:27 - fix(db): extract export endpoint
