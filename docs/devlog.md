@@ -126,3 +126,4 @@
 - 2026-05-15 21:18 - refactor(billing): stub out billing hook
 - 2026-05-17 12:27 - fix(db): extract export endpoint
 - 2026-05-17 16:24 - perf(alerts): wire up worker pool
+- 2026-05-18 11:33 - chore(alerts): paginate schema
