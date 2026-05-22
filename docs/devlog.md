@@ -129,3 +129,4 @@
 - 2026-05-18 11:33 - chore(alerts): paginate schema
 - 2026-05-19 23:51 - perf(billing): retry cache layer
 - 2026-05-22 11:24 - feat(search): harden settings page
+- 2026-05-22 21:36 - feat(db): fix session refresh
