@@ -132,3 +132,4 @@
 - 2026-05-22 21:36 - feat(db): fix session refresh
 - 2026-05-24 19:56 - chore(db): paginate email digest
 - 2026-05-26 09:14 - perf(proxy): surface entity resolution
+- 2026-05-26 16:59 - feat(alerts): split session refresh
