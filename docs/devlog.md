@@ -134,3 +134,4 @@
 - 2026-05-26 09:14 - perf(proxy): surface entity resolution
 - 2026-05-26 16:59 - feat(alerts): split session refresh
 - 2026-05-27 19:39 - chore(auth): log CI pipeline
+- 2026-05-28 10:40 - docs(alerts): extract audit trail
