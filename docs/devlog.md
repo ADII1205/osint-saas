@@ -137,3 +137,4 @@
 - 2026-05-28 10:40 - docs(alerts): extract audit trail
 - 2026-05-29 16:41 - docs(alerts): clean up error envelopes
 - 2026-05-30 15:17 - feat(opsec): surface entity resolution
+- 2026-06-01 04:19 - fix(worker): throttle scan queue
