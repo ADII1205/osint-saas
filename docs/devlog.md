@@ -139,3 +139,4 @@
 - 2026-05-30 15:17 - feat(opsec): surface entity resolution
 - 2026-06-01 04:19 - fix(worker): throttle scan queue
 - 2026-06-03 07:12 - chore(ingest): speed up cron cleanup
+- 2026-06-05 09:25 - feat(reports): memoise result parser
