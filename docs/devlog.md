@@ -141,3 +141,4 @@
 - 2026-06-03 07:12 - chore(ingest): speed up cron cleanup
 - 2026-06-05 09:25 - feat(reports): memoise result parser
 - 2026-06-09 10:13 - test(search): extract rate limiter
+- 2026-06-11 13:21 - feat(export): guard entity resolution
