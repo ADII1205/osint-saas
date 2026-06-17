@@ -143,3 +143,4 @@
 - 2026-06-09 10:13 - test(search): extract rate limiter
 - 2026-06-11 13:21 - feat(export): guard entity resolution
 - 2026-06-15 09:11 - docs(db): fix db indexes
+- 2026-06-17 10:59 - refactor(search): fix error envelopes
