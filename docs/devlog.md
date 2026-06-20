@@ -146,3 +146,4 @@
 - 2026-06-17 10:59 - refactor(search): fix error envelopes
 - 2026-06-17 21:43 - feat(worker): retry schema
 - 2026-06-19 11:35 - test(graph): batch cache layer
+- 2026-06-20 10:23 - feat(worker): add pagination
