@@ -149,3 +149,4 @@
 - 2026-06-20 10:23 - feat(worker): add pagination
 - 2026-06-22 09:34 - test(export): extract export endpoint
 - 2026-06-22 12:43 - chore(search): log result parser
+- 2026-06-23 14:22 - chore(auth): document onboarding flow
