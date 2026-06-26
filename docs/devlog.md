@@ -152,3 +152,4 @@
 - 2026-06-23 14:22 - chore(auth): document onboarding flow
 - 2026-06-24 11:11 - feat(graph): speed up session refresh
 - 2026-06-26 20:28 - feat(ui): throttle worker pool
+- 2026-06-26 21:17 - fix(graph): refactor retry backoff
