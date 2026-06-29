@@ -154,3 +154,4 @@
 - 2026-06-26 20:28 - feat(ui): throttle worker pool
 - 2026-06-26 21:17 - fix(graph): refactor retry backoff
 - 2026-06-29 19:32 - feat(opsec): document proxy rotation
+- 2026-06-29 21:19 - feat(api): backfill retry backoff
