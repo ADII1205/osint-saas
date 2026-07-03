@@ -156,3 +156,4 @@
 - 2026-06-29 19:32 - feat(opsec): document proxy rotation
 - 2026-06-29 21:19 - feat(api): backfill retry backoff
 - 2026-07-02 21:34 - fix(onboarding): harden dockerfile
+- 2026-07-03 21:47 - refactor(auth): refactor report renderer
