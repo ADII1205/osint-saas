@@ -157,3 +157,4 @@
 - 2026-06-29 21:19 - feat(api): backfill retry backoff
 - 2026-07-02 21:34 - fix(onboarding): harden dockerfile
 - 2026-07-03 21:47 - refactor(auth): refactor report renderer
+- 2026-07-08 10:16 - docs(auth): split rate limiter
