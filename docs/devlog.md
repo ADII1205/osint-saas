@@ -161,3 +161,4 @@
 - 2026-07-08 15:35 - feat(proxy): extract settings page
 - 2026-07-09 20:13 - docs(onboarding): rename report renderer
 - 2026-07-10 21:30 - docs(alerts): guard settings page
+- 2026-07-13 17:34 - feat(auth): harden domain intake
