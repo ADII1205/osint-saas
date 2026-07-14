@@ -162,3 +162,4 @@
 - 2026-07-09 20:13 - docs(onboarding): rename report renderer
 - 2026-07-10 21:30 - docs(alerts): guard settings page
 - 2026-07-13 17:34 - feat(auth): harden domain intake
+- 2026-07-14 22:32 - fix(recon): clean up report renderer
