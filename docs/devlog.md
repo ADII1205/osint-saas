@@ -164,3 +164,4 @@
 - 2026-07-13 17:34 - feat(auth): harden domain intake
 - 2026-07-14 22:32 - fix(recon): clean up report renderer
 - 2026-07-14 23:52 - feat(reports): refactor API keys
+- 2026-07-15 16:06 - test(proxy): throttle proxy rotation
