@@ -168,3 +168,4 @@
 - 2026-07-18 07:19 - test(alerts): batch db indexes
 - 2026-07-21 20:08 - refactor(worker): paginate unit tests
 - 2026-07-22 22:03 - feat(db): clean up cron cleanup
+- 2026-07-22 22:39 - feat(api): tune onboarding flow
