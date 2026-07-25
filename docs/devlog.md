@@ -169,3 +169,4 @@
 - 2026-07-21 20:08 - refactor(worker): paginate unit tests
 - 2026-07-22 22:03 - feat(db): clean up cron cleanup
 - 2026-07-22 22:39 - feat(api): tune onboarding flow
+- 2026-07-25 10:12 - docs(scan): refactor cron cleanup
