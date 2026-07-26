@@ -171,3 +171,4 @@
 - 2026-07-22 22:39 - feat(api): tune onboarding flow
 - 2026-07-25 10:12 - docs(scan): refactor cron cleanup
 - 2026-07-25 16:03 - feat(ui): cache input validation
+- 2026-07-26 15:40 - chore(reports): guard alert rules
