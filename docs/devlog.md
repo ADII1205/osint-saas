@@ -173,3 +173,4 @@
 - 2026-07-25 16:03 - feat(ui): cache input validation
 - 2026-07-26 15:40 - chore(reports): guard alert rules
 - 2026-07-27 07:19 - fix(db): clean up entity resolution
+- 2026-07-27 11:51 - feat(proxy): wire up session refresh
