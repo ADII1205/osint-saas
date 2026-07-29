@@ -176,3 +176,4 @@
 - 2026-07-27 11:51 - feat(proxy): wire up session refresh
 - 2026-07-28 21:48 - feat(billing): cache retry backoff
 - 2026-07-28 23:52 - fix(proxy): add domain intake
+- 2026-07-29 17:04 - test(alerts): paginate result parser
