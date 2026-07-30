@@ -178,3 +178,4 @@
 - 2026-07-28 23:52 - fix(proxy): add domain intake
 - 2026-07-29 17:04 - test(alerts): paginate result parser
 - 2026-07-29 21:55 - refactor(alerts): extract audit trail
+- 2026-07-30 19:53 - fix(auth): surface billing hook
