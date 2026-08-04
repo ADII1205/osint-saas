@@ -183,3 +183,4 @@
 - 2026-08-01 08:21 - refactor(api): surface CI pipeline
 - 2026-08-02 23:00 - feat(ui): retry email digest
 - 2026-08-04 19:15 - chore(graph): batch unit tests
+- 2026-08-05 02:57 - perf(alerts): tune webhook retries
