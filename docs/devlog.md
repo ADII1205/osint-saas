@@ -182,3 +182,4 @@
 - 2026-07-31 10:34 - feat(opsec): split settings page
 - 2026-08-01 08:21 - refactor(api): surface CI pipeline
 - 2026-08-02 23:00 - feat(ui): retry email digest
+- 2026-08-04 19:15 - chore(graph): batch unit tests
