@@ -186,3 +186,4 @@
 - 2026-08-05 02:57 - perf(alerts): tune webhook retries
 - 2026-08-05 11:09 - feat(export): tune error envelopes
 - 2026-08-06 19:34 - chore(alerts): wire up cache layer
+- 2026-08-11 13:06 - fix(billing): throttle report renderer
