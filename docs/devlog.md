@@ -189,3 +189,4 @@
 - 2026-08-11 13:06 - fix(billing): throttle report renderer
 - 2026-08-11 21:28 - chore(export): log result parser
 - 2026-08-12 01:01 - feat(reports): speed up dockerfile
+- 2026-08-12 08:15 - chore(ui): tune billing hook
