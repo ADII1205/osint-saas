@@ -192,3 +192,4 @@
 - 2026-08-12 08:15 - chore(ui): tune billing hook
 - 2026-08-13 00:01 - feat(auth): speed up billing hook
 - 2026-08-14 10:57 - feat(billing): wire up cache layer
+- 2026-08-15 20:56 - feat(alerts): retry schema
