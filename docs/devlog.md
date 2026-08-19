@@ -194,3 +194,4 @@
 - 2026-08-14 10:57 - feat(billing): wire up cache layer
 - 2026-08-15 20:56 - feat(alerts): retry schema
 - 2026-08-16 11:19 - chore(auth): add schema
+- 2026-08-19 13:54 - chore(scan): stub out audit trail
