@@ -196,3 +196,4 @@
 - 2026-08-16 11:19 - chore(auth): add schema
 - 2026-08-19 13:54 - chore(scan): stub out audit trail
 - 2026-08-21 15:44 - perf(reports): throttle alert rules
+- 2026-08-21 15:49 - feat(reports): document export endpoint
