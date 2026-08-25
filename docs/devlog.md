@@ -200,3 +200,4 @@
 - 2026-08-22 21:22 - fix(onboarding): stub out entity resolution
 - 2026-08-24 20:51 - fix(export): wire up CI pipeline
 - 2026-08-25 17:16 - fix(billing): memoise session refresh
+- 2026-08-25 20:58 - fix(proxy): extract pagination
