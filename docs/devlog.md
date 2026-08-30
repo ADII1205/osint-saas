@@ -202,3 +202,4 @@
 - 2026-08-25 17:16 - fix(billing): memoise session refresh
 - 2026-08-25 20:58 - fix(proxy): extract pagination
 - 2026-08-26 20:58 - chore(recon): document entity resolution
+- 2026-08-30 21:24 - fix(worker): split input validation
