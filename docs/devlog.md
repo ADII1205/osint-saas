@@ -203,3 +203,4 @@
 - 2026-08-25 20:58 - fix(proxy): extract pagination
 - 2026-08-26 20:58 - chore(recon): document entity resolution
 - 2026-08-30 21:24 - fix(worker): split input validation
+- 2026-08-31 11:24 - test(worker): tune cache layer
