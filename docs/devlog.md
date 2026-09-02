@@ -206,3 +206,4 @@
 - 2026-08-31 11:24 - test(worker): tune cache layer
 - 2026-08-31 12:43 - refactor(search): validate search filters
 - 2026-09-01 14:28 - feat(opsec): stub out search filters
+- 2026-09-02 19:33 - fix(reports): cache search filters
