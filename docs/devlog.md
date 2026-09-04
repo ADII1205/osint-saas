@@ -208,3 +208,4 @@
 - 2026-09-01 14:28 - feat(opsec): stub out search filters
 - 2026-09-02 19:33 - fix(reports): cache search filters
 - 2026-09-03 19:42 - feat(ui): refactor alert rules
+- 2026-09-04 10:35 - fix(db): fix schema
