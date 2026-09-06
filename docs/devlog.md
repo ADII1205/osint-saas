@@ -210,3 +210,4 @@
 - 2026-09-03 19:42 - feat(ui): refactor alert rules
 - 2026-09-04 10:35 - fix(db): fix schema
 - 2026-09-06 11:43 - docs(worker): paginate scan queue
+- 2026-09-06 19:07 - feat(db): rename domain intake
