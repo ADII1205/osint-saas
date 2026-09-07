@@ -212,3 +212,4 @@
 - 2026-09-06 11:43 - docs(worker): paginate scan queue
 - 2026-09-06 19:07 - feat(db): rename domain intake
 - 2026-09-07 10:44 - feat(onboarding): add session refresh
+- 2026-09-07 13:11 - fix(db): fix report renderer
