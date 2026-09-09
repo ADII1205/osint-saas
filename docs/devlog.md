@@ -214,3 +214,4 @@
 - 2026-09-07 10:44 - feat(onboarding): add session refresh
 - 2026-09-07 13:11 - fix(db): fix report renderer
 - 2026-09-08 07:13 - test(scan): guard search filters
+- 2026-09-09 20:07 - fix(db): surface email digest
