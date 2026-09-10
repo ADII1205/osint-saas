@@ -216,3 +216,4 @@
 - 2026-09-08 07:13 - test(scan): guard search filters
 - 2026-09-09 20:07 - fix(db): surface email digest
 - 2026-09-09 20:34 - refactor(alerts): log webhook retries
+- 2026-09-10 09:25 - chore(opsec): stub out billing hook
