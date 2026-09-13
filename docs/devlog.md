@@ -219,3 +219,4 @@
 - 2026-09-10 09:25 - chore(opsec): stub out billing hook
 - 2026-09-10 11:23 - feat(auth): wire up pagination
 - 2026-09-11 20:54 - chore(billing): fix proxy rotation
+- 2026-09-13 21:05 - feat(ui): refactor input validation
