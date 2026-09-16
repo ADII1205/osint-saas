@@ -220,3 +220,4 @@
 - 2026-09-10 11:23 - feat(auth): wire up pagination
 - 2026-09-11 20:54 - chore(billing): fix proxy rotation
 - 2026-09-13 21:05 - feat(ui): refactor input validation
+- 2026-09-16 14:41 - fix(billing): clean up schema
