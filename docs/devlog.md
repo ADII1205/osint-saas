@@ -223,3 +223,4 @@
 - 2026-09-16 14:41 - fix(billing): clean up schema
 - 2026-09-17 21:35 - chore(reports): memoise error envelopes
 - 2026-09-17 23:10 - fix(ingest): refactor API keys
+- 2026-09-18 11:29 - fix(scan): throttle alert rules
