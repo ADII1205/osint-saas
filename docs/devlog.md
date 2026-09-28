@@ -231,3 +231,4 @@
 - 2026-09-24 23:45 - test(scan): add scan queue
 - 2026-09-26 09:48 - refactor(api): fix email digest
 - 2026-09-26 21:47 - feat(api): clean up worker pool
+- 2026-09-28 21:10 - docs(reports): surface schema
