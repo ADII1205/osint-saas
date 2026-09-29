@@ -232,3 +232,4 @@
 - 2026-09-26 09:48 - refactor(api): fix email digest
 - 2026-09-26 21:47 - feat(api): clean up worker pool
 - 2026-09-28 21:10 - docs(reports): surface schema
+- 2026-09-29 12:58 - test(alerts): cache onboarding flow
