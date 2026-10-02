@@ -236,3 +236,4 @@
 - 2026-10-01 17:06 - feat(api): throttle settings page
 - 2026-10-01 23:44 - fix(opsec): paginate settings page
 - 2026-10-02 11:19 - refactor(db): retry alert rules
+- 2026-10-02 23:01 - fix(auth): paginate pagination
