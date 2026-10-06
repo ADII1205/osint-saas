@@ -238,3 +238,4 @@
 - 2026-10-02 11:19 - refactor(db): retry alert rules
 - 2026-10-02 23:01 - fix(auth): paginate pagination
 - 2026-10-05 09:49 - feat(reports): wire up cron cleanup
+- 2026-10-06 12:38 - feat(alerts): speed up webhook retries
