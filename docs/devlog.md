@@ -240,3 +240,4 @@
 - 2026-10-05 09:49 - feat(reports): wire up cron cleanup
 - 2026-10-06 12:38 - feat(alerts): speed up webhook retries
 - 2026-10-07 10:37 - feat(search): throttle cache layer
+- 2026-10-07 17:44 - feat(auth): throttle export endpoint
