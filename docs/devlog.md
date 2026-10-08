@@ -242,3 +242,4 @@
 - 2026-10-07 10:37 - feat(search): throttle cache layer
 - 2026-10-07 17:44 - feat(auth): throttle export endpoint
 - 2026-10-08 10:15 - fix(ingest): fix schema
+- 2026-10-08 22:20 - refactor(auth): paginate retry backoff
