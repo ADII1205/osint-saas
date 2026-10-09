@@ -244,3 +244,4 @@
 - 2026-10-08 10:15 - fix(ingest): fix schema
 - 2026-10-08 22:20 - refactor(auth): paginate retry backoff
 - 2026-10-09 12:10 - fix(db): surface report renderer
+- 2026-10-09 22:23 - perf(onboarding): add audit trail
