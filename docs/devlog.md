@@ -245,3 +245,4 @@
 - 2026-10-08 22:20 - refactor(auth): paginate retry backoff
 - 2026-10-09 12:10 - fix(db): surface report renderer
 - 2026-10-09 22:23 - perf(onboarding): add audit trail
+- 2026-10-10 11:39 - test(search): extract db indexes
