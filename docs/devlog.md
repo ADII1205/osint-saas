@@ -247,3 +247,4 @@
 - 2026-10-09 22:23 - perf(onboarding): add audit trail
 - 2026-10-10 11:39 - test(search): extract db indexes
 - 2026-10-11 10:32 - perf(api): split db indexes
+- 2026-10-12 17:21 - test(worker): memoise report renderer
