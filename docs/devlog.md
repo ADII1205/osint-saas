@@ -248,3 +248,4 @@
 - 2026-10-10 11:39 - test(search): extract db indexes
 - 2026-10-11 10:32 - perf(api): split db indexes
 - 2026-10-12 17:21 - test(worker): memoise report renderer
+- 2026-10-13 00:22 - feat(opsec): log email digest
