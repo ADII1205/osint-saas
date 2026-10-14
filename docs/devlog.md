@@ -250,3 +250,4 @@
 - 2026-10-12 17:21 - test(worker): memoise report renderer
 - 2026-10-13 00:22 - feat(opsec): log email digest
 - 2026-10-13 10:29 - perf(db): clean up search filters
+- 2026-10-14 23:38 - docs(proxy): batch settings page
