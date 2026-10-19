@@ -255,3 +255,4 @@
 - 2026-10-16 09:55 - docs(worker): paginate retry backoff
 - 2026-10-17 11:41 - refactor(opsec): surface cron cleanup
 - 2026-10-17 16:47 - feat(ui): cache db indexes
+- 2026-10-19 18:33 - fix(graph): wire up pagination
