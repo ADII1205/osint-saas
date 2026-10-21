@@ -257,3 +257,4 @@
 - 2026-10-17 16:47 - feat(ui): cache db indexes
 - 2026-10-19 18:33 - fix(graph): wire up pagination
 - 2026-10-20 05:59 - fix(ingest): retry alert rules
+- 2026-10-21 10:24 - fix(billing): speed up worker pool
