@@ -260,3 +260,4 @@
 - 2026-10-21 10:24 - fix(billing): speed up worker pool
 - 2026-10-23 16:46 - fix(reports): surface domain intake
 - 2026-10-26 18:39 - chore(proxy): retry dockerfile
+- 2026-10-26 19:39 - feat(billing): paginate search filters
