@@ -263,3 +263,4 @@
 - 2026-10-26 19:39 - feat(billing): paginate search filters
 - 2026-10-28 16:03 - docs(recon): stub out dockerfile
 - 2026-10-28 22:20 - chore(export): speed up cron cleanup
+- 2026-10-29 09:35 - docs(proxy): document report renderer
