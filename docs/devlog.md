@@ -266,3 +266,4 @@
 - 2026-10-29 09:35 - docs(proxy): document report renderer
 - 2026-10-29 11:14 - docs(billing): throttle export endpoint
 - 2026-10-30 16:07 - test(billing): validate db indexes
+- 2026-10-30 18:45 - feat(ui): fix session refresh
