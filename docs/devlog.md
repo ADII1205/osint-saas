@@ -268,3 +268,4 @@
 - 2026-10-30 16:07 - test(billing): validate db indexes
 - 2026-10-30 18:45 - feat(ui): fix session refresh
 - 2026-11-02 14:13 - chore(proxy): cache email digest
+- 2026-11-04 19:23 - docs(auth): refactor report renderer
