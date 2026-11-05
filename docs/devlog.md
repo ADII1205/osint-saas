@@ -270,3 +270,4 @@
 - 2026-11-02 14:13 - chore(proxy): cache email digest
 - 2026-11-04 19:23 - docs(auth): refactor report renderer
 - 2026-11-05 21:12 - fix(billing): cache cron cleanup
+- 2026-11-05 22:43 - fix(api): paginate rate limiter
