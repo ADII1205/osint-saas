@@ -274,3 +274,4 @@
 - 2026-11-06 09:05 - feat(ingest): batch billing hook
 - 2026-11-07 16:41 - feat(api): refactor search filters
 - 2026-11-09 15:24 - feat(db): throttle search filters
+- 2026-11-11 21:04 - chore(db): retry API keys
