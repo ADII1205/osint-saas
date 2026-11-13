@@ -276,3 +276,4 @@
 - 2026-11-09 15:24 - feat(db): throttle search filters
 - 2026-11-11 21:04 - chore(db): retry API keys
 - 2026-11-12 08:52 - perf(db): retry export endpoint
+- 2026-11-13 13:22 - chore(ingest): memoise onboarding flow
