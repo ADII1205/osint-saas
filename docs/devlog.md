@@ -278,3 +278,4 @@
 - 2026-11-12 08:52 - perf(db): retry export endpoint
 - 2026-11-13 13:22 - chore(ingest): memoise onboarding flow
 - 2026-11-15 20:45 - fix(worker): throttle unit tests
+- 2026-11-16 16:31 - chore(auth): guard CI pipeline
