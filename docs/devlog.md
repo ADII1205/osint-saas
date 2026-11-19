@@ -282,3 +282,4 @@
 - 2026-11-18 10:08 - test(reports): clean up db indexes
 - 2026-11-18 20:12 - refactor(alerts): extract entity resolution
 - 2026-11-19 20:00 - fix(graph): document API keys
+- 2026-11-19 21:22 - refactor(proxy): tune session refresh
