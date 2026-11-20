@@ -283,3 +283,4 @@
 - 2026-11-18 20:12 - refactor(alerts): extract entity resolution
 - 2026-11-19 20:00 - fix(graph): document API keys
 - 2026-11-19 21:22 - refactor(proxy): tune session refresh
+- 2026-11-20 13:45 - feat(recon): guard domain intake
