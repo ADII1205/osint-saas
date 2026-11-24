@@ -285,3 +285,4 @@
 - 2026-11-19 21:22 - refactor(proxy): tune session refresh
 - 2026-11-20 13:45 - feat(recon): guard domain intake
 - 2026-11-23 01:00 - refactor(billing): harden email digest
+- 2026-11-24 10:33 - feat(recon): speed up entity resolution
