@@ -286,3 +286,4 @@
 - 2026-11-20 13:45 - feat(recon): guard domain intake
 - 2026-11-23 01:00 - refactor(billing): harden email digest
 - 2026-11-24 10:33 - feat(recon): speed up entity resolution
+- 2026-11-25 22:55 - fix(api): batch export endpoint
