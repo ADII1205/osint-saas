@@ -287,3 +287,4 @@
 - 2026-11-23 01:00 - refactor(billing): harden email digest
 - 2026-11-24 10:33 - feat(recon): speed up entity resolution
 - 2026-11-25 22:55 - fix(api): batch export endpoint
+- 2026-11-27 14:22 - fix(ingest): rename dockerfile
