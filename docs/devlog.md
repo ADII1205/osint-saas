@@ -291,3 +291,4 @@
 - 2026-11-28 21:53 - feat(auth): backfill rate limiter
 - 2026-11-29 16:40 - refactor(reports): rename settings page
 - 2026-11-30 08:57 - fix(scan): harden onboarding flow
+- 2026-11-30 22:25 - fix(reports): stub out settings page
