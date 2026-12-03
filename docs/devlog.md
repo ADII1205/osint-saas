@@ -295,3 +295,4 @@
 - 2026-12-01 09:07 - feat(alerts): document dockerfile
 - 2026-12-01 21:59 - fix(search): fix alert rules
 - 2026-12-02 16:22 - fix(opsec): validate dockerfile
+- 2026-12-03 11:12 - feat(api): add cache layer
