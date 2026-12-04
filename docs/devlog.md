@@ -297,3 +297,4 @@
 - 2026-12-02 16:22 - fix(opsec): validate dockerfile
 - 2026-12-03 11:12 - feat(api): add cache layer
 - 2026-12-03 13:33 - feat(onboarding): backfill report renderer
+- 2026-12-04 11:49 - feat(proxy): paginate domain intake
