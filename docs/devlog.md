@@ -299,3 +299,4 @@
 - 2026-12-03 13:33 - feat(onboarding): backfill report renderer
 - 2026-12-04 11:49 - feat(proxy): paginate domain intake
 - 2026-12-07 05:41 - perf(auth): wire up proxy rotation
+- 2026-12-07 20:56 - test(onboarding): paginate entity resolution
