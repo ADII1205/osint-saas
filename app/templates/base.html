@@ -8,7 +8,7 @@
   <meta name="color-scheme" content="dark">
   {% if user %}<meta name="csrf-token" content="{{ csrf_token }}">{% endif %}
   <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/app.css?v={{ version }}">
 </head>
 <body>
   <div class="aurora" aria-hidden="true"></div>
@@ -61,6 +61,6 @@
   </footer>
 
   <div id="toast-root" class="toast-root" aria-live="polite"></div>
-  <script src="/static/app.js" defer></script>
+  <script src="/static/app.js?v={{ version }}" defer></script>
 </body>
 </html>

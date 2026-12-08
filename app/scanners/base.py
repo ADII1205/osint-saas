@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -41,6 +42,7 @@ class ScanContext:
     settings: Settings
     http: httpx.AsyncClient
     notes: dict[str, Any] = field(default_factory=dict)
+    on_progress: Callable[[int, int], None] | None = None
 
     @property
     def url(self) -> str:

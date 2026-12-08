@@ -28,7 +28,7 @@ HIGH_VALUE = {
     "Steam",
 }
 
-MAX_TEXT_BYTES = 96_000
+MAX_TEXT_BYTES = 128_000
 
 
 @dataclass(frozen=True, slots=True)
@@ -37,9 +37,16 @@ class Site:
     url: str
     category: str = "general"
     not_found_text: str = ""
+    not_found_texts: tuple[str, ...] = ()
+    presence_texts: tuple[str, ...] = ()
     # 0 means "decide from the body text"; otherwise a status code that means
     # the handle does not exist on this site.
     not_found_status: int = 404
+
+    def absences(self) -> tuple[str, ...]:
+        if self.not_found_texts:
+            return self.not_found_texts
+        return (self.not_found_text,) if self.not_found_text else ()
 
 
 def _as_status(value: object) -> int:
@@ -50,12 +57,21 @@ def _as_status(value: object) -> int:
     return 0 if 200 <= status < 300 else status
 
 
+def _texts(value: object) -> tuple[str, ...]:
+    if isinstance(value, str):
+        value = [value]
+    if not isinstance(value, list):
+        return ()
+    return tuple(str(item).strip() for item in value if str(item).strip())
+
+
 def load_catalog(path: Path | None = None) -> list[Site]:
-    """Load our compact schema or a WhatsMyName-style catalog.
+    """Load our compact schema, WhatsMyName or Maigret-style catalogs.
 
     Our schema uses ``url``/``not_found_text``. WhatsMyName exports use
-    ``uri_check`` with ``{account}``, ``e_string`` and ``e_code``. Both are
-    accepted so a downloaded wmn-data.json can be dropped in unchanged.
+    ``uri_check`` with ``{account}``, ``e_string`` and ``e_code``. Maigret
+    exports use ``checkType``, ``absenceStrs`` and ``presenseStrs``. All are
+    accepted so a downloaded catalog can be dropped in unchanged.
     """
     target = path or CATALOG_PATH
     try:
@@ -67,7 +83,13 @@ def load_catalog(path: Path | None = None) -> list[Site]:
 
     sites: list[Site] = []
     seen: set[str] = set()
-    for row in payload.get("sites", []) if isinstance(payload, dict) else []:
+    raw_sites = payload.get("sites", []) if isinstance(payload, dict) else []
+    if isinstance(raw_sites, dict):
+        rows = [{"name": name, **row} for name, row in raw_sites.items() if isinstance(row, dict)]
+    else:
+        rows = raw_sites if isinstance(raw_sites, list) else []
+
+    for row in rows:
         if not isinstance(row, dict):
             continue
         name = str(row.get("name", "")).strip()
@@ -76,13 +98,26 @@ def load_catalog(path: Path | None = None) -> list[Site]:
         if not name or "{username}" not in url or name.lower() in seen:
             continue
         seen.add(name.lower())
+
+        absences = _texts(row.get("not_found_texts")) or _texts(row.get("absenceStrs"))
+        if not absences:
+            absences = _texts(row.get("not_found_text") or row.get("e_string"))
+        presence = _texts(row.get("presence_texts")) or _texts(row.get("presenseStrs"))
+
+        not_found_status = row.get("not_found_status", row.get("e_code"))
+        if not_found_status is None:
+            # Maigret "message" checks decide from the body text, not the status.
+            not_found_status = 0 if row.get("checkType") == "message" else 404
+
         sites.append(
             Site(
                 name=name,
                 url=url,
                 category=str(row.get("category") or row.get("cat") or "general"),
-                not_found_text=str(row.get("not_found_text") or row.get("e_string") or ""),
-                not_found_status=_as_status(row.get("e_code", 404)),
+                not_found_text=absences[0] if absences else "",
+                not_found_texts=absences,
+                presence_texts=presence,
+                not_found_status=_as_status(not_found_status),
             )
         )
     if not sites:
@@ -96,8 +131,9 @@ class UsernameScanner(Scanner):
     category = "username"
     weight = 30
     kinds = ("username",)
-    # Many small public requests; keep the overall budget modest.
-    timeout_seconds = 75.0
+    # 1,000+ sites at bounded concurrency; the orchestrator gives username
+    # scans a longer overall budget than domain scans.
+    timeout_seconds = 175.0
 
     def __init__(self, sites: list[Site] | None = None) -> None:
         self._sites = sites
@@ -115,51 +151,61 @@ class UsernameScanner(Scanner):
         settings = ctx.settings
         sites = self.catalog()[: max(1, settings.username_max_sites)]
         handle = ctx.target
-        deadline = time.monotonic() + self.timeout_seconds - 8
+        deadline = time.monotonic() + self.timeout_seconds - 5
 
         matches: list[dict[str, str]] = []
         blocked: list[str] = []
         failed: list[str] = []
         checked = 0
+        done = 0
         semaphore = asyncio.Semaphore(max(1, settings.username_concurrency))
 
         async def probe(site: Site) -> None:
-            nonlocal checked
+            nonlocal checked, done
             if time.monotonic() >= deadline:
                 return
             checked += 1
-            url = site.url.format(username=quote(handle))
-            async with semaphore:
-                try:
-                    async with ctx.http.stream(
-                        "GET",
-                        url,
-                        timeout=settings.username_site_timeout_seconds,
-                        headers={"Accept": "text/html,application/json;q=0.9,*/*;q=0.5"},
-                    ) as response:
-                        status = response.status_code
-                        body = b""
-                        if site.not_found_text and status == 200:
-                            body = await response.aread()
-                except (httpx.HTTPError, TimeoutError):
-                    failed.append(site.name)
+            try:
+                url = site.url.format(username=quote(handle))
+                absences = site.absences()
+                async with semaphore:
+                    try:
+                        async with ctx.http.stream(
+                            "GET",
+                            url,
+                            timeout=settings.username_site_timeout_seconds,
+                            headers={"Accept": "text/html,application/json;q=0.9,*/*;q=0.5"},
+                        ) as response:
+                            status = response.status_code
+                            body = b""
+                            if (absences or site.presence_texts) and 200 <= status < 300:
+                                body = await response.aread()
+                    except (httpx.HTTPError, TimeoutError):
+                        failed.append(site.name)
+                        return
+
+                if status in (404, 410) or (
+                    site.not_found_status and status == site.not_found_status
+                ):
                     return
 
-            if (
-                site.not_found_text
-                and site.not_found_text.lower()
-                in body[:MAX_TEXT_BYTES].decode("utf-8", "ignore").lower()
-            ):
-                return
-            if status in (404, 410) or (site.not_found_status and status == site.not_found_status):
-                return
-            if status in (401, 403, 418, 429, 451):
-                blocked.append(site.name)
-                return
-            if 200 <= status < 300:
-                matches.append({"site": site.name, "url": url, "category": site.category})
-            elif status >= 500:
-                failed.append(site.name)
+                if 200 <= status < 300:
+                    text = body[:MAX_TEXT_BYTES].decode("utf-8", "ignore").lower()
+                    if any(item.lower() in text for item in absences):
+                        return
+                    if site.presence_texts and not any(
+                        item.lower() in text for item in site.presence_texts
+                    ):
+                        return
+                    matches.append({"site": site.name, "url": url, "category": site.category})
+                elif status in (401, 403, 418, 429, 451):
+                    blocked.append(site.name)
+                elif status >= 500:
+                    failed.append(site.name)
+            finally:
+                done += 1
+                if ctx.on_progress and (done % 25 == 0 or done == len(sites)):
+                    ctx.on_progress(done, len(sites))
 
         await asyncio.gather(*(probe(site) for site in sites))
 

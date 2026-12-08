@@ -47,10 +47,11 @@ class Settings(BaseSettings):
     exposure_checks_enabled: bool = True
 
     # --- username OSINT ---------------------------------------------------
-    username_sites_path: str = ""  # empty -> packaged catalog
-    username_max_sites: int = 120
-    username_concurrency: int = 6
-    username_site_timeout_seconds: float = 10.0
+    username_sites_path: str = ""  # empty -> packaged 1,000+ site catalog
+    username_max_sites: int = 1200
+    username_concurrency: int = 40
+    username_site_timeout_seconds: float = 6.0
+    username_scan_seconds: float = 180.0
 
     # --- email intelligence ----------------------------------------------
     email_check_gravatar: bool = True

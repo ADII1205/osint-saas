@@ -1,51 +1,8402 @@
 {
-  "sites": [
-    { "name": "GitHub", "url": "https://github.com/{username}", "category": "code" },
-    { "name": "GitLab", "url": "https://gitlab.com/{username}", "category": "code" },
-    { "name": "Codeberg", "url": "https://codeberg.org/{username}", "category": "code" },
-    { "name": "Bitbucket", "url": "https://bitbucket.org/{username}/", "category": "code" },
-    { "name": "SourceForge", "url": "https://sourceforge.net/u/{username}/profile", "category": "code" },
-    { "name": "Launchpad", "url": "https://launchpad.net/~{username}", "category": "code" },
-    { "name": "npm", "url": "https://www.npmjs.com/~{username}", "category": "code" },
-    { "name": "PyPI", "url": "https://pypi.org/user/{username}/", "category": "code" },
-    { "name": "Docker Hub", "url": "https://hub.docker.com/u/{username}", "category": "code" },
-    { "name": "Hugging Face", "url": "https://huggingface.co/{username}", "category": "code" },
-    { "name": "Kaggle", "url": "https://www.kaggle.com/{username}", "category": "code" },
-    { "name": "Replit", "url": "https://replit.com/@{username}", "category": "code" },
-    { "name": "CodePen", "url": "https://codepen.io/{username}", "category": "code" },
-    { "name": "Dev.to", "url": "https://dev.to/{username}", "category": "writing" },
-    { "name": "Hashnode", "url": "https://hashnode.com/@{username}", "category": "writing" },
-    { "name": "Medium", "url": "https://medium.com/@{username}", "category": "writing" },
-    { "name": "Keybase", "url": "https://keybase.io/{username}", "category": "identity" },
-    { "name": "Gravatar", "url": "https://gravatar.com/{username}", "category": "identity" },
-    { "name": "about.me", "url": "https://about.me/{username}", "category": "identity" },
-    { "name": "Linktree", "url": "https://linktr.ee/{username}", "category": "identity" },
-    { "name": "Product Hunt", "url": "https://www.producthunt.com/@{username}", "category": "startup" },
-    { "name": "Wellfound", "url": "https://wellfound.com/u/{username}", "category": "startup" },
-    { "name": "Behance", "url": "https://www.behance.net/{username}", "category": "creative" },
-    { "name": "Dribbble", "url": "https://dribbble.com/{username}", "category": "creative" },
-    { "name": "Figma", "url": "https://www.figma.com/@{username}", "category": "creative" },
-    { "name": "Unsplash", "url": "https://unsplash.com/@{username}", "category": "creative" },
-    { "name": "Flickr", "url": "https://www.flickr.com/people/{username}", "category": "creative" },
-    { "name": "500px", "url": "https://500px.com/p/{username}", "category": "creative" },
-    { "name": "SoundCloud", "url": "https://soundcloud.com/{username}", "category": "music" },
-    { "name": "Bandcamp", "url": "https://bandcamp.com/{username}", "category": "music" },
-    { "name": "Spotify", "url": "https://open.spotify.com/user/{username}", "category": "music" },
-    { "name": "Last.fm", "url": "https://www.last.fm/user/{username}", "category": "music" },
-    { "name": "Vimeo", "url": "https://vimeo.com/{username}", "category": "video" },
-    { "name": "YouTube", "url": "https://www.youtube.com/@{username}", "category": "video" },
-    { "name": "Twitch", "url": "https://www.twitch.tv/{username}", "category": "video" },
-    { "name": "Hacker News", "url": "https://news.ycombinator.com/user?id={username}", "category": "community", "not_found_text": "No such user." },
-    { "name": "Lobsters", "url": "https://lobste.rs/~{username}", "category": "community" },
-    { "name": "Mastodon", "url": "https://mastodon.social/@{username}", "category": "community" },
-    { "name": "Bluesky", "url": "https://bsky.app/profile/{username}.bsky.social", "category": "community" },
-    { "name": "Reddit", "url": "https://www.reddit.com/user/{username}/", "category": "community" },
-    { "name": "Steam", "url": "https://steamcommunity.com/id/{username}", "category": "gaming" },
-    { "name": "Chess.com", "url": "https://www.chess.com/member/{username}", "category": "gaming" },
-    { "name": "Lichess", "url": "https://lichess.org/@{username}", "category": "gaming" },
-    { "name": "Duolingo", "url": "https://www.duolingo.com/profile/{username}", "category": "learning" },
-    { "name": "Goodreads", "url": "https://www.goodreads.com/{username}", "category": "reading" },
-    { "name": "Letterboxd", "url": "https://letterboxd.com/{username}/", "category": "reading" },
-    { "name": "Trakt", "url": "https://trakt.tv/users/{username}", "category": "reading" }
-  ]
+ "source": "Maigret (https://github.com/soxoj/maigret), MIT License",
+ "generated_at": "2026-12-08",
+ "count": 1019,
+ "sites": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/{username}",
+   "category": "social",
+   "rank": 2,
+   "not_found_texts": [
+    "rsrcTags"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/@{username}/about",
+   "category": "social",
+   "rank": 3,
+   "not_found_texts": [
+    "404 Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/{username}/",
+   "category": "networking",
+   "rank": 4,
+   "not_found_texts": [
+    "Sorry, this page isn&#39;t available.",
+    "dialog-404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Twitter",
+   "url": "https://twitter.com/{username}",
+   "category": "messaging",
+   "rank": 5,
+   "not_found_texts": [
+    "not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "LinkedIn",
+   "url": "https://linkedin.com/in/{username}",
+   "category": "business",
+   "rank": 6,
+   "not_found_status": 404
+  },
+  {
+   "name": "GitHub",
+   "url": "https://github.com/{username}",
+   "category": "business",
+   "rank": 10,
+   "not_found_status": 404
+  },
+  {
+   "name": "GooglePlayStore",
+   "url": "https://play.google.com/store/apps/developer?id={username}",
+   "category": "apps",
+   "rank": 14,
+   "not_found_status": 404
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/User:{username}",
+   "category": "education",
+   "rank": 15,
+   "not_found_texts": [
+    "\"missing\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Google Maps",
+   "url": "https://www.google.com/maps/contrib/{username}",
+   "category": "business",
+   "rank": 17,
+   "not_found_texts": [
+    "My Contributions to Google Maps"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pinterest",
+   "url": "https://www.pinterest.com/{username}/",
+   "category": "art",
+   "rank": 18,
+   "not_found_texts": [
+    "User not found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Vimeo",
+   "url": "https://vimeo.com/{username}",
+   "category": "sharing",
+   "rank": 20,
+   "not_found_status": 404
+  },
+  {
+   "name": "TikTok",
+   "url": "https://www.tiktok.com/@{username}",
+   "category": "social",
+   "rank": 24,
+   "not_found_texts": [
+    "serverCode\":404",
+    "\"statusCode\":10221"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Amazon",
+   "url": "https://amazon.com/author/{username}",
+   "category": "shopping",
+   "rank": 29,
+   "not_found_texts": [
+    "Sorry! We couldn't find that page"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bit.ly",
+   "url": "https://bit.ly/{username}",
+   "category": "apps",
+   "rank": 32,
+   "not_found_status": 404
+  },
+  {
+   "name": "Telegram",
+   "url": "https://t.me/{username}",
+   "category": "messaging",
+   "rank": 42,
+   "not_found_texts": [
+    "<meta name=\"robots\" content=\"noindex, nofollow\">",
+    "<meta property=\"twitter:title\" content=\"Telegram: Contact"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Reddit",
+   "url": "https://www.reddit.com/user/{username}",
+   "category": "discussion",
+   "rank": 49,
+   "not_found_texts": [
+    "Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "QQ",
+   "url": "https://user.qzone.qq.com/{username}",
+   "category": "cn",
+   "rank": 52,
+   "not_found_texts": [
+    "\"\",0]",
+    "\"error\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Tumblr",
+   "url": "https://www.tumblr.com/{username}",
+   "category": "art",
+   "rank": 56,
+   "not_found_texts": [
+    "Not found.",
+    ":404,",
+    "userAgent"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Spotify",
+   "url": "https://open.spotify.com/user/{username}",
+   "category": "music",
+   "rank": 60,
+   "not_found_status": 404
+  },
+  {
+   "name": "Archive.org",
+   "url": "https://archive.org/details/@{username}",
+   "category": "archive",
+   "rank": 61,
+   "not_found_texts": [
+    "cannot find account"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Flickr",
+   "url": "https://www.flickr.com/photos/{username}",
+   "category": "art",
+   "rank": 64,
+   "not_found_status": 404
+  },
+  {
+   "name": "Flickr Groups",
+   "url": "https://www.flickr.com/groups/{username}",
+   "category": "art",
+   "rank": 64,
+   "not_found_texts": [
+    ":404,",
+    "registryName",
+    "parentName",
+    "error-id",
+    "searchType"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Medium",
+   "url": "https://medium.com/@{username}",
+   "category": "blog",
+   "rank": 66,
+   "not_found_status": 404
+  },
+  {
+   "name": "SoundCloud",
+   "url": "https://soundcloud.com/{username}",
+   "category": "music",
+   "rank": 70,
+   "not_found_texts": [
+    "SoundCloud - Hear the world’s sounds"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "TheGuardian",
+   "url": "https://profile.theguardian.com/user/{username}",
+   "category": "gb",
+   "rank": 80,
+   "not_found_texts": [
+    "<title>public profile | Identity | The Guardian</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "VK",
+   "url": "https://vk.com/{username}",
+   "category": "ru",
+   "rank": 91,
+   "not_found_status": 404
+  },
+  {
+   "name": "Launchpad",
+   "url": "https://launchpad.net/~{username}",
+   "category": "coding",
+   "rank": 93,
+   "not_found_status": 404
+  },
+  {
+   "name": "Issuu",
+   "url": "https://issuu.com/{username}",
+   "category": "business",
+   "rank": 110,
+   "not_found_texts": [
+    "NEXT_HTTP_ERROR_FALLBACK;404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Weibo",
+   "url": "https://weibo.com/n/{username}",
+   "category": "cn",
+   "rank": 115,
+   "not_found_texts": [
+    "该昵称当前没有人使用"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Weebly",
+   "url": "https://{username}.weebly.com/",
+   "category": "apps",
+   "rank": 118,
+   "not_found_texts": [
+    "Error - Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "linktr.ee",
+   "url": "https://linktr.ee/{username}",
+   "category": "links",
+   "rank": 120,
+   "not_found_status": 404
+  },
+  {
+   "name": "arXiv",
+   "url": "https://arxiv.org/a/{username}",
+   "category": "education",
+   "rank": 138,
+   "not_found_status": 404
+  },
+  {
+   "name": "Unsplash",
+   "url": "https://unsplash.com/@{username}",
+   "category": "art",
+   "rank": 142,
+   "not_found_status": 404
+  },
+  {
+   "name": "Calendly",
+   "url": "https://calendly.com/{username}",
+   "category": "business",
+   "rank": 145,
+   "not_found_status": 404
+  },
+  {
+   "name": "Etsy",
+   "url": "https://www.etsy.com/shop/{username}",
+   "category": "art",
+   "rank": 146,
+   "not_found_status": 404
+  },
+  {
+   "name": "GitLab",
+   "url": "https://gitlab.com/{username}",
+   "category": "business",
+   "rank": 155,
+   "not_found_texts": [
+    "[]"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Twitch",
+   "url": "https://twitchtracker.com/{username}",
+   "category": "gaming",
+   "rank": 163,
+   "not_found_status": 404
+  },
+  {
+   "name": "Ebay",
+   "url": "https://www.ebay.com/usr/{username}",
+   "category": "business",
+   "rank": 168,
+   "not_found_texts": [
+    "<svg role=\"img\" class=\"icon icon--attention-filled-small\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "SlideShare",
+   "url": "https://www.slideshare.net/{username}",
+   "category": "business",
+   "rank": 171,
+   "not_found_texts": [
+    "blankProfile",
+    "username-available",
+    "robots",
+    "noindex,nofollow"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Behance",
+   "url": "https://www.behance.net/{username}",
+   "category": "art",
+   "rank": 175,
+   "not_found_status": 404
+  },
+  {
+   "name": "StackOverflow",
+   "url": "https://stackoverflow.com/users/filter?search={username}",
+   "category": "coding",
+   "rank": 178,
+   "not_found_texts": [
+    "\"items\":[]"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bluesky",
+   "url": "https://bsky.app/profile/{username}.bsky.social",
+   "category": "messaging",
+   "rank": 184,
+   "not_found_texts": [
+    "Profile not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Substack",
+   "url": "https://substack.com/@{username}",
+   "category": "blog",
+   "rank": 190,
+   "not_found_status": 404
+  },
+  {
+   "name": "Blogger",
+   "url": "https://{username}.blogspot.com",
+   "category": "blog",
+   "rank": 197,
+   "not_found_status": 404
+  },
+  {
+   "name": "Blogger (by GAIA id)",
+   "url": "https://www.blogger.com/profile/{username}",
+   "category": "blog",
+   "rank": 197,
+   "not_found_status": 404
+  },
+  {
+   "name": "CNET",
+   "url": "https://www.cnet.com/profiles/{username}/",
+   "category": "news",
+   "rank": 203,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "TripAdvisor",
+   "url": "https://tripadvisor.com/members/{username}",
+   "category": "review",
+   "rank": 215,
+   "not_found_texts": [
+    "This page is on vacation…"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Wix",
+   "url": "https://{username}.wix.com",
+   "category": "apps",
+   "rank": 222,
+   "not_found_status": 404
+  },
+  {
+   "name": "Bilibili",
+   "url": "https://space.bilibili.com/{username}",
+   "category": "cn",
+   "rank": 225,
+   "not_found_texts": [
+    "啥都木有"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "DailyMotion",
+   "url": "https://www.dailymotion.com/{username}",
+   "category": "social",
+   "rank": 229,
+   "not_found_status": 404
+  },
+  {
+   "name": "Bandcamp",
+   "url": "https://www.bandcamp.com/{username}",
+   "category": "music",
+   "rank": 234,
+   "not_found_status": 404
+  },
+  {
+   "name": "Google Scholar",
+   "url": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q={username}&btnG=",
+   "category": "education",
+   "rank": 242,
+   "not_found_texts": [
+    "did not match any articles",
+    "not match"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Yelp",
+   "url": "http://{username}.yelp.com/",
+   "category": "business",
+   "rank": 244,
+   "not_found_texts": [
+    "viewName",
+    "dropdown_user-name"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Yelp (by id)",
+   "url": "https://www.yelp.com/user_details?userid={username}",
+   "category": "business",
+   "rank": 244,
+   "not_found_texts": [
+    "error-page",
+    "page-status",
+    "error-wrap"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Myspace",
+   "url": "https://myspace.com/{username}",
+   "category": "music",
+   "rank": 247,
+   "not_found_status": 404
+  },
+  {
+   "name": "ThemeForest",
+   "url": "https://themeforest.net/user/{username}",
+   "category": "apps",
+   "rank": 248,
+   "not_found_status": 404
+  },
+  {
+   "name": "YandexReviews",
+   "url": "https://reviews.yandex.ru/user/{username}",
+   "category": "ru",
+   "rank": 255,
+   "not_found_texts": [
+    "Пользователь скрыл свою публичную страницу"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "YandexBugbounty",
+   "url": "https://yandex.ru/bugbounty/researchers/{username}/",
+   "category": "hacking",
+   "rank": 255,
+   "not_found_status": 404
+  },
+  {
+   "name": "YandexCollections API",
+   "url": "https://yandex.ru/collections/api/users/{username}/",
+   "category": "ru",
+   "rank": 255,
+   "not_found_texts": [
+    "cl-not-found-content__title"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Scribd",
+   "url": "https://www.scribd.com/{username}",
+   "category": "documents",
+   "rank": 281,
+   "not_found_status": 404
+  },
+  {
+   "name": "Freepik",
+   "url": "https://www.freepik.com/author/{username}",
+   "category": "art",
+   "rank": 284,
+   "not_found_status": 404
+  },
+  {
+   "name": "Academia.edu",
+   "url": "https://independent.academia.edu/{username}",
+   "category": "education",
+   "rank": 286,
+   "not_found_status": 404
+  },
+  {
+   "name": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/user/{username}",
+   "category": "geosocial",
+   "rank": 296,
+   "not_found_status": 404
+  },
+  {
+   "name": "LiveJournal",
+   "url": "https://{username}.livejournal.com",
+   "category": "blog",
+   "rank": 298,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pexels",
+   "url": "https://www.pexels.com/ru-ru/@{username}",
+   "category": "art",
+   "rank": 305,
+   "not_found_status": 404
+  },
+  {
+   "name": "Dribbble",
+   "url": "https://dribbble.com/{username}",
+   "category": "business",
+   "rank": 306,
+   "not_found_texts": [
+    "Whoops, that page is gone."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Kickstarter",
+   "url": "https://www.kickstarter.com/profile/{username}",
+   "category": "business",
+   "rank": 307,
+   "not_found_status": 404
+  },
+  {
+   "name": "Fandom",
+   "url": "https://www.fandom.com/u/{username}",
+   "category": "forum",
+   "rank": 323,
+   "not_found_status": 404
+  },
+  {
+   "name": "Xing",
+   "url": "https://www.xing.com/profile/{username}",
+   "category": "de",
+   "rank": 332,
+   "not_found_texts": [
+    "404 - Not Found | XING"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Patreon",
+   "url": "https://www.patreon.com/{username}",
+   "category": "business",
+   "rank": 341,
+   "not_found_status": 404
+  },
+  {
+   "name": "DeviantART",
+   "url": "https://{username}.deviantart.com",
+   "category": "art",
+   "rank": 350,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gofundme",
+   "url": "https://www.gofundme.com/f/{username}",
+   "category": "finance",
+   "rank": 394,
+   "not_found_status": 404
+  },
+  {
+   "name": "Zhihu",
+   "url": "https://www.zhihu.com/api/v4/members/{username}",
+   "category": "cn",
+   "rank": 398,
+   "not_found_texts": [
+    "用户不存在"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Threads",
+   "url": "https://www.threads.com/@{username}",
+   "category": "social",
+   "rank": 409,
+   "not_found_texts": [
+    "<title>Threads • Log in</title>",
+    "content=\"https://www.threads.com/login"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Giphy",
+   "url": "https://giphy.com/channel/{username}",
+   "category": "art",
+   "rank": 412,
+   "not_found_status": 404
+  },
+  {
+   "name": "Slack",
+   "url": "https://{username}.slack.com",
+   "category": "apps",
+   "rank": 422,
+   "not_found_status": 404
+  },
+  {
+   "name": "ORCID",
+   "url": "https://orcid.org/{username}",
+   "category": "education",
+   "rank": 437,
+   "not_found_status": 404
+  },
+  {
+   "name": "BuzzFeed",
+   "url": "https://buzzfeed.com/{username}",
+   "category": "news",
+   "rank": 465,
+   "not_found_status": 404
+  },
+  {
+   "name": "W3Schools",
+   "url": "https://pathfinder-api.kai.w3spaces.com/public-profile-api/{username}",
+   "category": "coding",
+   "rank": 466,
+   "not_found_status": 404
+  },
+  {
+   "name": "Naver",
+   "url": "https://blog.naver.com/{username}",
+   "category": "kr",
+   "rank": 475,
+   "not_found_status": 404
+  },
+  {
+   "name": "Disqus",
+   "url": "https://disqus.com/{username}",
+   "category": "discussion",
+   "rank": 485,
+   "not_found_status": 404
+  },
+  {
+   "name": "Engadget",
+   "url": "https://www.engadget.com/author/{username}/",
+   "category": "news",
+   "rank": 508,
+   "not_found_texts": [
+    "content=\" - Engadget\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Snapchat",
+   "url": "https://www.snapchat.com/add/{username}",
+   "category": "apps",
+   "rank": 525,
+   "not_found_status": 404
+  },
+  {
+   "name": "Trello",
+   "url": "https://trello.com/{username}",
+   "category": "apps",
+   "rank": 535,
+   "not_found_texts": [
+    "model not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "OK",
+   "url": "https://ok.ru/{username}",
+   "category": "ru",
+   "rank": 537,
+   "not_found_status": 404
+  },
+  {
+   "name": "Photobucket",
+   "url": "https://app.photobucket.com/u/{username}",
+   "category": "photo",
+   "rank": 549,
+   "not_found_texts": [
+    "Found. Redirecting"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Shutterstock",
+   "url": "https://www.shutterstock.com/g/{username}/about",
+   "category": "art",
+   "rank": 564,
+   "not_found_texts": [
+    "This surprising...",
+    "Unfortunately, we can't find what you're looking for.",
+    "<title>Not Found | Shutterstock</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "MixCloud",
+   "url": "https://www.mixcloud.com/{username}/",
+   "category": "music",
+   "rank": 584,
+   "not_found_status": 404
+  },
+  {
+   "name": "NPM",
+   "url": "https://www.npmjs.com/~{username}",
+   "category": "apps",
+   "rank": 590,
+   "not_found_texts": [
+    "\"total\":0"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "NPM-Package",
+   "url": "https://www.npmjs.com/package/{username}",
+   "category": "apps",
+   "rank": 590,
+   "not_found_status": 404
+  },
+  {
+   "name": "Slashdot",
+   "url": "https://slashdot.org/~{username}",
+   "category": "discussion",
+   "rank": 616,
+   "not_found_texts": [
+    "user you requested does not exist"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Steam",
+   "url": "https://steamcommunity.com/id/{username}",
+   "category": "gaming",
+   "rank": 650,
+   "not_found_texts": [
+    "The specified profile could not be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Steam (by id)",
+   "url": "https://steamcommunity.com/profiles/{username}",
+   "category": "forum",
+   "rank": 650,
+   "not_found_texts": [
+    "The specified profile could not be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Steam (Group)",
+   "url": "https://steamcommunity.com/groups/{username}",
+   "category": "gaming",
+   "rank": 650,
+   "not_found_texts": [
+    "No group could be retrieved for the given URL"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "DigitalOcean",
+   "url": "https://www.digitalocean.com/community/users/{username}",
+   "category": "business",
+   "rank": 659,
+   "not_found_status": 404
+  },
+  {
+   "name": "About.me",
+   "url": "https://about.me/{username}",
+   "category": "blog",
+   "rank": 685,
+   "not_found_status": 404
+  },
+  {
+   "name": "Instructables",
+   "url": "https://www.instructables.com/member/{username}",
+   "category": "design",
+   "rank": 700,
+   "not_found_texts": [
+    "404: We're sorry, things break sometimes"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Ameblo",
+   "url": "https://ameblo.jp/{username}",
+   "category": "blog",
+   "rank": 701,
+   "not_found_texts": [
+    "THROW_NOT_FOUND_EXCEPTION"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "HuggingFace",
+   "url": "https://huggingface.co/{username}",
+   "category": "coding",
+   "rank": 706,
+   "not_found_status": 404
+  },
+  {
+   "name": "Laracast",
+   "url": "https://laracasts.com/@{username}",
+   "category": "coding",
+   "rank": 738,
+   "not_found_status": 404
+  },
+  {
+   "name": "Paypal",
+   "url": "https://www.paypal.com/paypalme/{username}",
+   "category": "apps",
+   "rank": 775,
+   "not_found_texts": [
+    "<title>PayPal.Me</title><meta name=\"twitt",
+    "<div class=\"row error404\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Itch.io",
+   "url": "https://{username}.itch.io/",
+   "category": "apps",
+   "rank": 785,
+   "not_found_status": 404
+  },
+  {
+   "name": "BitBucket",
+   "url": "https://bitbucket.org/{username}/",
+   "category": "apps",
+   "rank": 801,
+   "not_found_status": 404
+  },
+  {
+   "name": "last.fm",
+   "url": "https://last.fm/user/{username}",
+   "category": "music",
+   "rank": 863,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gumroad",
+   "url": "https://www.gumroad.com/{username}",
+   "category": "apps",
+   "rank": 871,
+   "not_found_texts": [
+    "Page not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Yumpu",
+   "url": "https://www.yumpu.com/user/{username}",
+   "category": "archive",
+   "rank": 895,
+   "not_found_texts": [
+    "float-left"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "PyPi",
+   "url": "https://pypi.org/user/{username}",
+   "category": "apps",
+   "rank": 897,
+   "not_found_status": 404
+  },
+  {
+   "name": "Douban",
+   "url": "https://www.douban.com/people/{username}/",
+   "category": "books",
+   "rank": 908,
+   "not_found_texts": [
+    "返回首页"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "LonelyPlanet",
+   "url": "https://www.lonelyplanet.com/profile/{username}",
+   "category": "travel",
+   "rank": 911,
+   "not_found_status": 404
+  },
+  {
+   "name": "Figma",
+   "url": "https://www.figma.com/@{username}",
+   "category": "apps",
+   "rank": 917,
+   "not_found_texts": [
+    "<title>Figma</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "iStock",
+   "url": "https://www.istockphoto.com/ru/portfolio/{username}",
+   "category": "art",
+   "rank": 930,
+   "not_found_texts": [
+    "subheading"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "500px",
+   "url": "https://500px.com/p/{username}",
+   "category": "art",
+   "rank": 938,
+   "not_found_texts": [
+    "\"userByUsername\":null"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Gamespot",
+   "url": "https://www.gamespot.com/profile/{username}/",
+   "category": "forum",
+   "rank": 943,
+   "not_found_status": 404
+  },
+  {
+   "name": "Houzz",
+   "url": "https://houzz.com/user/{username}",
+   "category": "design",
+   "rank": 963,
+   "not_found_texts": [
+    "The page you requested was not found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/u/{username}",
+   "category": "finance",
+   "rank": 999,
+   "not_found_status": 404
+  },
+  {
+   "name": "Foursquare",
+   "url": "https://foursquare.com/{username}",
+   "category": "geosocial",
+   "rank": 1000,
+   "not_found_texts": [
+    "<title>Foursquare"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Discogs",
+   "url": "https://www.discogs.com/user/{username}",
+   "category": "archive",
+   "rank": 1020,
+   "not_found_status": 404
+  },
+  {
+   "name": "Jimdo",
+   "url": "https://{username}.jimdosite.com",
+   "category": "de",
+   "rank": 1037,
+   "not_found_status": 404
+  },
+  {
+   "name": "Codepen",
+   "url": "https://codepen.io/{username}",
+   "category": "apps",
+   "rank": 1087,
+   "not_found_texts": [
+    "I'm afraid you've found a page that doesn't exist on CodePen"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "kofi",
+   "url": "https://ko-fi.com/{username}",
+   "category": "business",
+   "rank": 1096,
+   "not_found_texts": [
+    "Make income from your art!",
+    "https://storage.ko-fi.com/cdn/og.png"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Rottentomatoes",
+   "url": "https://www.rottentomatoes.com/critic/{username}/movies",
+   "category": "movies",
+   "rank": 1101,
+   "not_found_status": 404
+  },
+  {
+   "name": "Smugmug",
+   "url": "https://{username}.smugmug.com/",
+   "category": "art",
+   "rank": 1114,
+   "not_found_status": 404
+  },
+  {
+   "name": "YandexZenChannel",
+   "url": "https://dzen.ru/channel/{username}",
+   "category": "ru",
+   "rank": 1118,
+   "not_found_texts": [
+    ".zen-ui-page-404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "DEV Community",
+   "url": "https://dev.to/{username}",
+   "category": "career",
+   "rank": 1119,
+   "not_found_status": 404
+  },
+  {
+   "name": "Duolingo",
+   "url": "https://www.duolingo.com/profile/{username}",
+   "category": "apps",
+   "rank": 1126,
+   "not_found_texts": [
+    "{\"users\":[]}"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "IBM Video",
+   "url": "https://video.ibm.com/{username}",
+   "category": "business",
+   "rank": 1143,
+   "not_found_status": 404
+  },
+  {
+   "name": "Strava",
+   "url": "https://www.strava.com/athletes/{username}",
+   "category": "social",
+   "rank": 1145,
+   "not_found_status": 404
+  },
+  {
+   "name": "Wikidot",
+   "url": "https://www.wikidot.com/user:info/{username}",
+   "category": "education",
+   "rank": 1183,
+   "not_found_texts": [
+    "User does not exist."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "VirusTotal",
+   "url": "https://www.virustotal.com/ui/users/{username}",
+   "category": "research",
+   "rank": 1229,
+   "not_found_texts": [
+    "not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Read the Docs",
+   "url": "https://{username}.readthedocs.io/",
+   "category": "coding",
+   "rank": 1235,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gitee",
+   "url": "https://gitee.com/{username}",
+   "category": "cn",
+   "rank": 1236,
+   "not_found_status": 404
+  },
+  {
+   "name": "ProductHunt",
+   "url": "https://www.producthunt.com/@{username}",
+   "category": "apps",
+   "rank": 1268,
+   "not_found_texts": [
+    "We seem to have lost this page"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "note",
+   "url": "https://note.com/{username}",
+   "category": "blog",
+   "rank": 1295,
+   "not_found_status": 404
+  },
+  {
+   "name": "BuyMeACoffee",
+   "url": "https://buymeacoff.ee/{username}",
+   "category": "business",
+   "rank": 1329,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gitea",
+   "url": "https://gitea.com/{username}",
+   "category": "apps",
+   "rank": 1342,
+   "not_found_status": 404
+  },
+  {
+   "name": "Genius",
+   "url": "https://genius.com/{username}",
+   "category": "discussion",
+   "rank": 1343,
+   "not_found_status": 404
+  },
+  {
+   "name": "Techrepublic",
+   "url": "https://www.techrepublic.com/members/profile/{username}/",
+   "category": "business",
+   "rank": 1355,
+   "not_found_status": 404
+  },
+  {
+   "name": "HubPages",
+   "url": "https://hubpages.com/@{username}",
+   "category": "blog",
+   "rank": 1363,
+   "not_found_status": 404
+  },
+  {
+   "name": "Flipboard",
+   "url": "https://flipboard.com/@{username}",
+   "category": "news",
+   "rank": 1376,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pbase",
+   "url": "https://pbase.com/{username}/profile",
+   "category": "art",
+   "rank": 1388,
+   "not_found_texts": [
+    "Unknown Artist</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Geeksfor Geeks",
+   "url": "https://www.geeksforgeeks.org/profile/{username}",
+   "category": "coding",
+   "rank": 1426,
+   "not_found_texts": [
+    "<title>undefined   | GeeksforGeeks Profile"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "codeberg.org",
+   "url": "https://codeberg.org/{username}",
+   "category": "coding",
+   "rank": 1430,
+   "not_found_status": 404
+  },
+  {
+   "name": "AllTrails",
+   "url": "https://www.alltrails.com/members/{username}",
+   "category": "sport",
+   "rank": 1456,
+   "not_found_texts": [
+    "You are being"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Habr",
+   "url": "https://habr.com/ru/users/{username}/",
+   "category": "blog",
+   "rank": 1475,
+   "not_found_status": 404
+  },
+  {
+   "name": "AllRecipes",
+   "url": "https://www.allrecipes.com/cook/{username}",
+   "category": "hobby",
+   "rank": 1488,
+   "not_found_texts": [
+    "Page Not Found.",
+    "You may have mistyped the address, or the page may have moved."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Redbubble",
+   "url": "https://www.redbubble.com/people/{username}",
+   "category": "art",
+   "rank": 1508,
+   "not_found_status": 404
+  },
+  {
+   "name": "Diigo",
+   "url": "https://www.diigo.com/interact_api/load_profile_info?name={username}",
+   "category": "archive",
+   "rank": 1510,
+   "not_found_texts": [
+    "{}"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Windy",
+   "url": "https://community.windy.com/user/{username}",
+   "category": "maps",
+   "rank": 1582,
+   "not_found_status": 404
+  },
+  {
+   "name": "Codecanyon",
+   "url": "https://codecanyon.net/user/{username}",
+   "category": "apps",
+   "rank": 1602,
+   "not_found_status": 404
+  },
+  {
+   "name": "ProtonMail",
+   "url": "https://account.proton.me/api/users/available?Name={username}",
+   "category": "general",
+   "rank": 1614,
+   "not_found_texts": [
+    "\"Code\":1000"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Minecraft",
+   "url": "https://api.mojang.com/users/profiles/minecraft/{username}",
+   "category": "gaming",
+   "rank": 1635,
+   "not_found_texts": [
+    "Couldn't find any profile with name"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Codecademy",
+   "url": "https://www.codecademy.com/profiles/{username}",
+   "category": "apps",
+   "rank": 1642,
+   "not_found_texts": [
+    "This profile could not be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Polygon",
+   "url": "https://www.polygon.com/users/{username}",
+   "category": "discussion",
+   "rank": 1668,
+   "not_found_status": 404
+  },
+  {
+   "name": "HackerNoon",
+   "url": "https://hackernoon.com/u/{username}",
+   "category": "blog",
+   "rank": 1690,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kaggle",
+   "url": "https://www.kaggle.com/{username}",
+   "category": "coding",
+   "rank": 1705,
+   "not_found_texts": [
+    "Kaggle: Your Home for Data Science"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "PCGamer",
+   "url": "https://forums.pcgamer.com/members/?username={username}",
+   "category": "gaming",
+   "rank": 1727,
+   "not_found_texts": [
+    "The specified member cannot be found. Please enter a member's entire name."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Dreamstime",
+   "url": "https://www.dreamstime.com/{username}_info",
+   "category": "art",
+   "rank": 1833,
+   "not_found_status": 404
+  },
+  {
+   "name": "Speakerdeck",
+   "url": "https://speakerdeck.com/{username}",
+   "category": "education",
+   "rank": 1889,
+   "not_found_texts": [
+    "User Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "WikimapiaProfile",
+   "url": "http://wikimapia.org/user/{username}",
+   "category": "maps",
+   "rank": 1911,
+   "not_found_texts": [
+    "January 01, 1970"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Wattpad",
+   "url": "https://www.wattpad.com/user/{username}",
+   "category": "reading",
+   "rank": 1920,
+   "not_found_texts": [
+    "userError-404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Nextcloud Forum",
+   "url": "https://help.nextcloud.com/u/{username}/summary",
+   "category": "forum",
+   "rank": 2011,
+   "not_found_status": 404
+  },
+  {
+   "name": "Letterboxd",
+   "url": "https://letterboxd.com/{username}",
+   "category": "movies",
+   "rank": 2026,
+   "not_found_texts": [
+    "Sorry, we can’t find the page you’ve requested."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "MyAnimeList",
+   "url": "https://myanimelist.net/profile/{username}",
+   "category": "anime",
+   "rank": 2064,
+   "not_found_status": 404
+  },
+  {
+   "name": "Roblox",
+   "url": "https://www.roblox.com/user.aspx?username={username}",
+   "category": "gaming",
+   "rank": 2067,
+   "not_found_texts": [
+    "request-error"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Flightradar24",
+   "url": "https://my.flightradar24.com/{username}",
+   "category": "apps",
+   "rank": 2164,
+   "not_found_status": 404
+  },
+  {
+   "name": "Max",
+   "url": "https://max.ru/{username}",
+   "category": "messaging",
+   "rank": 2208,
+   "not_found_texts": [
+    "Не нашли чат по этой ссылке"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Metacritic",
+   "url": "https://www.metacritic.com/user/{username}",
+   "category": "gaming",
+   "rank": 2339,
+   "not_found_status": 404
+  },
+  {
+   "name": "infoq.com",
+   "url": "https://www.infoq.com/profile/{username}/",
+   "category": "news",
+   "rank": 2341,
+   "not_found_status": 404
+  },
+  {
+   "name": "TVTropes",
+   "url": "https://tvtropes.org/pmwiki/pmwiki.php/Tropers/{username}",
+   "category": "discussion",
+   "rank": 2347,
+   "not_found_status": 404
+  },
+  {
+   "name": "BoardGameGeek",
+   "url": "https://boardgamegeek.com/user/{username}",
+   "category": "forum",
+   "rank": 2426,
+   "not_found_texts": [
+    "User not found",
+    "messagebox error",
+    ">\t<div class=",
+    "<title>Profile | BoardGameGeek</title>",
+    "</div></div>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Tistory",
+   "url": "https://{username}.tistory.com/",
+   "category": "blog",
+   "rank": 2431,
+   "not_found_status": 404
+  },
+  {
+   "name": "ICQ",
+   "url": "https://icq.im/{username}",
+   "category": "ru",
+   "rank": 2445,
+   "not_found_status": 404
+  },
+  {
+   "name": "Eurogamer",
+   "url": "https://www.eurogamer.net/profiles/{username}",
+   "category": "gaming",
+   "rank": 2448,
+   "not_found_status": 404
+  },
+  {
+   "name": "GamesRadar",
+   "url": "https://www.gamesradar.com/uk/author/{username}/",
+   "category": "forum",
+   "rank": 2489,
+   "not_found_status": 404
+  },
+  {
+   "name": "Geocaching",
+   "url": "https://www.geocaching.com/p/?u={username}",
+   "category": "hobby",
+   "rank": 2512,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gog",
+   "url": "https://www.gog.com/u/{username}",
+   "category": "gaming",
+   "rank": 2557,
+   "not_found_status": 404
+  },
+  {
+   "name": "Metacafe",
+   "url": "https://www.metacafe.com/channels/{username}",
+   "category": "social",
+   "rank": 2611,
+   "not_found_texts": [
+    "Channel is temporarily not available"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Coub",
+   "url": "https://coub.com/{username}",
+   "category": "sharing",
+   "rank": 2621,
+   "not_found_status": 404
+  },
+  {
+   "name": "Keybase",
+   "url": "https://keybase.io/{username}",
+   "category": "business",
+   "rank": 2645,
+   "not_found_texts": [
+    "them\":[null]",
+    "bad list value"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "LiveLeak",
+   "url": "https://www.liveleak.com/c/{username}",
+   "category": "news",
+   "rank": 2657,
+   "not_found_texts": [
+    "channel not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "beacons.ai",
+   "url": "https://beacons.ai/{username}",
+   "category": "apps",
+   "rank": 2680,
+   "not_found_texts": [
+    "https://beacons.ai/bw_logo_full.png"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Artsy",
+   "url": "https://www.artsy.net/artist/{username}",
+   "category": "art",
+   "rank": 2698,
+   "not_found_status": 404
+  },
+  {
+   "name": "IFTTT",
+   "url": "https://www.ifttt.com/p/{username}",
+   "category": "apps",
+   "rank": 2740,
+   "not_found_status": 404
+  },
+  {
+   "name": "Muckrack",
+   "url": "https://muckrack.com/{username}",
+   "category": "business",
+   "rank": 2756,
+   "not_found_texts": [
+    "(404) Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Crunchyroll",
+   "url": "https://www.crunchyroll.com/user/{username}",
+   "category": "anime",
+   "rank": 2821,
+   "not_found_status": 404
+  },
+  {
+   "name": "Replit",
+   "url": "https://replit.com/@{username}",
+   "category": "apps",
+   "rank": 2843,
+   "not_found_status": 404
+  },
+  {
+   "name": "Freelancer.com",
+   "url": "https://www.freelancer.com/api/users/0.1/users?usernames%5B%5D={username}&compact=true",
+   "category": "business",
+   "rank": 2862,
+   "not_found_texts": [
+    "\"users\":{}"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Donorbox",
+   "url": "https://donorbox.org/{username}",
+   "category": "finance",
+   "rank": 2873,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hack MD",
+   "url": "https://hackmd.io/@{username}",
+   "category": "coding",
+   "rank": 2877,
+   "not_found_texts": [
+    "<title>404 Not Found - HackMD</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "iNaturalist",
+   "url": "https://www.inaturalist.org/people/{username}",
+   "category": "education",
+   "rank": 2885,
+   "not_found_status": 404
+  },
+  {
+   "name": "TemplateMonster",
+   "url": "https://www.templatemonster.com/authors/{username}/",
+   "category": "apps",
+   "rank": 2906,
+   "not_found_texts": [
+    "ErrorPage__title"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Venmo",
+   "url": "https://venmo.com/{username}",
+   "category": "finance",
+   "rank": 2947,
+   "not_found_status": 404
+  },
+  {
+   "name": "Teletype",
+   "url": "https://teletype.in/@{username}",
+   "category": "ru",
+   "rank": 2989,
+   "not_found_status": 404
+  },
+  {
+   "name": "Steemit",
+   "url": "https://steemit.com/@{username}",
+   "category": "blog",
+   "rank": 3000,
+   "not_found_texts": [
+    "NotFound__menu"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "LeetCode",
+   "url": "https://leetcode.com/u/{username}/",
+   "category": "coding",
+   "rank": 3060,
+   "not_found_texts": [
+    "\"matchedUser\":null"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Gfycat",
+   "url": "https://gfycat.com/@{username}",
+   "category": "photo",
+   "rank": 3070,
+   "not_found_status": 404
+  },
+  {
+   "name": "Chess",
+   "url": "https://www.chess.com/member/{username}",
+   "category": "forum",
+   "rank": 3078,
+   "not_found_texts": [
+    "error image",
+    "<h1>404 Page not found</h1>",
+    "_404-header",
+    "_404-inner-container",
+    "no-nav",
+    "not found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "CTAN",
+   "url": "https://ctan.org/author/{username}",
+   "category": "archive",
+   "rank": 3081,
+   "not_found_texts": [
+    "<title>CTAN: Not Found</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "OpenCollective",
+   "url": "https://opencollective.com/{username}",
+   "category": "business",
+   "rank": 3098,
+   "not_found_status": 404
+  },
+  {
+   "name": "DailyKos",
+   "url": "https://www.dailykos.com/user/{username}",
+   "category": "news",
+   "rank": 3110,
+   "not_found_texts": [
+    "bp-nouveau error404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Techdirt",
+   "url": "https://www.techdirt.com/user/{username}",
+   "category": "discussion",
+   "rank": 3162,
+   "not_found_status": 404
+  },
+  {
+   "name": "Giantbomb",
+   "url": "https://www.giantbomb.com/profile/{username}",
+   "category": "forum",
+   "rank": 3189,
+   "not_found_status": 404
+  },
+  {
+   "name": "jAlbum.net",
+   "url": "https://{username}.jalbum.net/",
+   "category": "hobby",
+   "rank": 3315,
+   "not_found_status": 404
+  },
+  {
+   "name": "Newgrounds",
+   "url": "https://{username}.newgrounds.com",
+   "category": "art",
+   "rank": 3371,
+   "not_found_texts": [
+    "icon-steam"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Slides",
+   "url": "https://slides.com/{username}",
+   "category": "apps",
+   "rank": 3412,
+   "not_found_status": 404
+  },
+  {
+   "name": "Ultimate-Guitar",
+   "url": "https://ultimate-guitar.com/u/{username}",
+   "category": "education",
+   "rank": 3428,
+   "not_found_status": 404
+  },
+  {
+   "name": "HackerOne",
+   "url": "https://hackerone.com/{username}",
+   "category": "coding",
+   "rank": 3645,
+   "not_found_status": 404
+  },
+  {
+   "name": "MyFitnessPal",
+   "url": "https://www.myfitnesspal.com/profile/{username}",
+   "category": "apps",
+   "rank": 3979,
+   "not_found_texts": [
+    "meta name=\"robots\" content=\"index,follow\"/><meta name=\"googlebot\" content=\"index,follow"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bible.com",
+   "url": "https://www.bible.com/users/{username}",
+   "category": "education",
+   "rank": 3989,
+   "not_found_status": 404
+  },
+  {
+   "name": "Juejin",
+   "url": "https://juejin.cn/user/{username}",
+   "category": "cn",
+   "rank": 3997,
+   "not_found_texts": [
+    "\"user_id\":\"0\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "MyMiniFactory",
+   "url": "https://www.myminifactory.com/users/{username}",
+   "category": "3d",
+   "rank": 4152,
+   "not_found_status": 404
+  },
+  {
+   "name": "9GAG",
+   "url": "https://www.9gag.com/u/{username}",
+   "category": "sharing",
+   "rank": 4194,
+   "not_found_status": 404
+  },
+  {
+   "name": "CreativeMarket",
+   "url": "https://creativemarket.com/users/{username}",
+   "category": "art",
+   "rank": 4285,
+   "not_found_texts": [
+    "Whoomp, there it isn't...",
+    "It looks like the page you’re looking for is no longer available."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "OpenSource",
+   "url": "https://opensource.com/users/{username}",
+   "category": "coding",
+   "rank": 4335,
+   "not_found_status": 404
+  },
+  {
+   "name": "Couchsurfing",
+   "url": "https://www.couchsurfing.com/people/{username}",
+   "category": "networking",
+   "rank": 4350,
+   "not_found_status": 404
+  },
+  {
+   "name": "Folkd",
+   "url": "http://www.folkd.com/profile/{username}",
+   "category": "bookmarks",
+   "rank": 4400,
+   "not_found_texts": [
+    "<meta name=\"robots\" content=\"noindex\">",
+    "Folkd | Home"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Imgflip",
+   "url": "https://imgflip.com/user/{username}",
+   "category": "art",
+   "rank": 4416,
+   "not_found_texts": [
+    "<h1>404 Page Not Found</h1>",
+    "<title>404 Page Not Found</title>",
+    "info-page ibox",
+    "<p>Or maybe the <a href=",
+    "<p>Were you looking for the <a href="
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Hackaday",
+   "url": "https://hackaday.io/{username}",
+   "category": "forum",
+   "rank": 4424,
+   "not_found_status": 404
+  },
+  {
+   "name": "AnimeNewsNetwork",
+   "url": "https://www.animenewsnetwork.com/bbs/phpBB2/profile.php?mode=viewprofile&u={username}",
+   "category": "anime",
+   "rank": 4452,
+   "not_found_texts": [
+    "Could not find expected value in database"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "LibraryThing",
+   "url": "https://www.librarything.com/profile/{username}",
+   "category": "books",
+   "rank": 4462,
+   "not_found_texts": [
+    "<p>Error: This user doesn't exist</p>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Designs99",
+   "url": "https://99designs.com/profiles/{username}",
+   "category": "business",
+   "rank": 4509,
+   "not_found_texts": [
+    "mobile-only"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Periscope",
+   "url": "https://www.pscp.tv/{username}",
+   "category": "social",
+   "rank": 4547,
+   "not_found_texts": [
+    "error-fill"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Freesound",
+   "url": "https://freesound.org/people/{username}/",
+   "category": "archive",
+   "rank": 4559,
+   "not_found_status": 404
+  },
+  {
+   "name": "Metal-archives",
+   "url": "https://www.metal-archives.com/users/{username}",
+   "category": "archive",
+   "rank": 4573,
+   "not_found_texts": [
+    "User not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Kongregate",
+   "url": "https://www.kongregate.com/accounts/{username}",
+   "category": "gaming",
+   "rank": 4591,
+   "not_found_texts": [
+    "Sorry, no account with that name was found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "YandexMusic",
+   "url": "https://music.yandex.ru/users/{username}/playlists",
+   "category": "music",
+   "rank": 4592,
+   "not_found_status": 404
+  },
+  {
+   "name": "AlternativeTo",
+   "url": "https://alternativeto.net/user/{username}",
+   "category": "apps",
+   "rank": 4645,
+   "not_found_status": 404
+  },
+  {
+   "name": "crates.io",
+   "url": "https://crates.io/users/{username}",
+   "category": "coding",
+   "rank": 4689,
+   "not_found_texts": [
+    "\"detail\":\"Not Found\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pikabu",
+   "url": "https://pikabu.ru/@{username}",
+   "category": "ru",
+   "rank": 4911,
+   "not_found_status": 404
+  },
+  {
+   "name": "Lichess",
+   "url": "https://lichess.org/@/{username}",
+   "category": "gaming",
+   "rank": 4926,
+   "not_found_texts": [
+    "page-small box box-pad page",
+    "><h1 class=",
+    ">No such player</h1><div><p>This username doesn",
+    "})()</script></body></html>",
+    "IR0Cf7qpkpcOhvI9r03a0QbI"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Yuque",
+   "url": "https://www.yuque.com/{username}",
+   "category": "cn",
+   "rank": 4947,
+   "not_found_status": 404
+  },
+  {
+   "name": "Speedrun.com",
+   "url": "https://speedrun.com/users/{username}",
+   "category": "gaming",
+   "rank": 4985,
+   "not_found_texts": [
+    "Not found - Speedrun"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "F6S",
+   "url": "https://www.f6s.com/{username}",
+   "category": "business",
+   "rank": 4989,
+   "not_found_texts": [
+    "Nothing to see here - 404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Framer",
+   "url": "https://www.framer.com/@{username}/",
+   "category": "design",
+   "rank": 5107,
+   "not_found_status": 404
+  },
+  {
+   "name": "Boosty",
+   "url": "https://boosty.to/{username}",
+   "category": "ru",
+   "rank": 5124,
+   "not_found_texts": [
+    "blog_not_found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Hackster",
+   "url": "https://www.hackster.io/{username}",
+   "category": "education",
+   "rank": 5250,
+   "not_found_status": 404
+  },
+  {
+   "name": "Plurk",
+   "url": "https://www.plurk.com/{username}",
+   "category": "cn",
+   "rank": 5254,
+   "not_found_texts": [
+    "User Not Found!"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Dreamwidth",
+   "url": "https://{username}.dreamwidth.org/profile",
+   "category": "blog",
+   "rank": 5354,
+   "not_found_texts": [
+    "isn't currently registered"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Fur Affinity",
+   "url": "https://www.furaffinity.net/gallery/{username}",
+   "category": "art",
+   "rank": 5507,
+   "not_found_texts": [
+    ">The username",
+    "could not be found.</div>",
+    "standardpage",
+    "redirect-message",
+    "section-body alignleft"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Funnyordie",
+   "url": "https://www.funnyordie.com/users/{username}",
+   "category": "video",
+   "rank": 5552,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hashnode",
+   "url": "https://hashnode.com/@{username}",
+   "category": "blog",
+   "rank": 5580,
+   "not_found_texts": [
+    "\"user\":null"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "ItemFix",
+   "url": "https://www.itemfix.com/c/{username}",
+   "category": "sharing",
+   "rank": 5611,
+   "not_found_texts": [
+    "<title>ItemFix - Channel: </title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "AllMyLinks",
+   "url": "https://allmylinks.com/{username}",
+   "category": "links",
+   "rank": 5629,
+   "not_found_texts": [
+    "Page not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Nintendo Life",
+   "url": "https://www.nintendolife.com/users/{username}",
+   "category": "gaming",
+   "rank": 5670,
+   "not_found_status": 404
+  },
+  {
+   "name": "ModDB",
+   "url": "https://www.moddb.com/members/{username}",
+   "category": "gaming",
+   "rank": 5699,
+   "not_found_status": 404
+  },
+  {
+   "name": "Untappd",
+   "url": "https://untappd.com/user/{username}",
+   "category": "geosocial",
+   "rank": 5879,
+   "not_found_status": 404
+  },
+  {
+   "name": "SegmentFault",
+   "url": "https://segmentfault.com/u/{username}",
+   "category": "cn",
+   "rank": 5887,
+   "not_found_texts": [
+    "message\":\"Not Found\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Audiojungle",
+   "url": "https://audiojungle.net/user/{username}",
+   "category": "business",
+   "rank": 5941,
+   "not_found_status": 404
+  },
+  {
+   "name": "musicbrainz.org",
+   "url": "https://musicbrainz.org/user/{username}",
+   "category": "general",
+   "rank": 5956,
+   "not_found_status": 404
+  },
+  {
+   "name": "eBaumsWorld",
+   "url": "https://www.ebaumsworld.com/user/profile/{username}",
+   "category": "news",
+   "rank": 6037,
+   "not_found_status": 404
+  },
+  {
+   "name": "Ccmixter",
+   "url": "https://ccmixter.org/people/{username}/profile",
+   "category": "music",
+   "rank": 6201,
+   "not_found_texts": [
+    "ERROR(2)",
+    "Sorry, we don't know who that is..."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Minds",
+   "url": "https://www.minds.com/{username}",
+   "category": "in",
+   "rank": 6295,
+   "not_found_texts": [
+    "ChannelNotFoundException"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "MercadoLivre",
+   "url": "https://www.mercadolivre.com.br/perfil/{username}",
+   "category": "br",
+   "rank": 6320,
+   "not_found_texts": [
+    "Parece que esta página não existe",
+    "Este usuário foi temporariamente desativado ou excluído"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "JouwWeb",
+   "url": "https://{username}.jouwweb.nl",
+   "category": "blog",
+   "rank": 6339,
+   "not_found_status": 404
+  },
+  {
+   "name": "Anobii",
+   "url": "https://www.anobii.com/{username}/profile/activity",
+   "category": "books",
+   "rank": 6360,
+   "not_found_texts": [
+    ">{}</script></body></html>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Morguefile",
+   "url": "https://morguefile.com/creative/{username}",
+   "category": "art",
+   "rank": 6409,
+   "not_found_texts": [
+    "free photographs for commercial use"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Velog",
+   "url": "https://velog.io/@{username}/posts",
+   "category": "blog",
+   "rank": 6440,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kick",
+   "url": "https://kick.com/{username}",
+   "category": "gaming",
+   "rank": 6474,
+   "not_found_status": 404
+  },
+  {
+   "name": "domestika.org",
+   "url": "https://www.domestika.org/{username}",
+   "category": "art",
+   "rank": 6479,
+   "not_found_status": 404
+  },
+  {
+   "name": "lazada.com.ph",
+   "url": "https://lazada.com.ph/{username}",
+   "category": "ph",
+   "rank": 6607,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Setlist",
+   "url": "https://www.setlist.fm/user/{username}",
+   "category": "forum",
+   "rank": 6613,
+   "not_found_texts": [
+    "Sorry, the page you requested doesn't exist"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "steamdb.info",
+   "url": "https://steamdb.info/calculator/{username}",
+   "category": "gaming",
+   "rank": 6674,
+   "not_found_texts": [
+    "error-page",
+    "Error 404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "lazada.co.th",
+   "url": "https://lazada.co.th/people/{username}",
+   "category": "shopping",
+   "rank": 6704,
+   "not_found_texts": [
+    "ค้นหาหน้าไม่พบ"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Star Citizen",
+   "url": "https://robertsspaceindustries.com/citizens/{username}",
+   "category": "gaming",
+   "rank": 6720,
+   "not_found_status": 404
+  },
+  {
+   "name": "Star Citizens Community",
+   "url": "https://robertsspaceindustries.com/community-hub/user/{username}",
+   "category": "discussion",
+   "rank": 6720,
+   "not_found_status": 404
+  },
+  {
+   "name": "Tweakers",
+   "url": "https://tweakers.net/gallery/{username}/",
+   "category": "nl",
+   "rank": 6836,
+   "not_found_status": 404
+  },
+  {
+   "name": "Destructoid",
+   "url": "https://www.destructoid.com/?name={username}",
+   "category": "forum",
+   "rank": 6841,
+   "not_found_texts": [
+    "Error in query"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "247sports",
+   "url": "https://247sports.com/user/{username}/",
+   "category": "news",
+   "rank": 6845,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kwork",
+   "url": "https://kwork.ru/user/{username}",
+   "category": "ru",
+   "rank": 6852,
+   "not_found_status": 404
+  },
+  {
+   "name": "Jigsawplanet",
+   "url": "https://www.jigsawplanet.com/{username}",
+   "category": "gaming",
+   "rank": 6928,
+   "not_found_status": 404
+  },
+  {
+   "name": "lazada.co.id",
+   "url": "https://lazada.co.id/people/{username}",
+   "category": "id",
+   "rank": 6946,
+   "not_found_texts": [
+    "Halaman Tidak Ditemukan"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Namuwiki",
+   "url": "https://namu.wiki/w/%EC%82%AC%EC%9A%A9%EC%9E%90:{username}",
+   "category": "kr",
+   "rank": 7047,
+   "not_found_status": 404
+  },
+  {
+   "name": "GaiaOnline",
+   "url": "https://www.gaiaonline.com/profiles/{username}",
+   "category": "gaming",
+   "rank": 7132,
+   "not_found_texts": [
+    "No user ID specified or user does not exist!"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "sr.ht",
+   "url": "https://sr.ht/~{username}",
+   "category": "coding",
+   "rank": 7143,
+   "not_found_status": 404
+  },
+  {
+   "name": "lnk.bio",
+   "url": "https://lnk.bio/{username}",
+   "category": "links",
+   "rank": 7152,
+   "not_found_texts": [
+    "Not Found - Lnk.Bio"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "AskFM",
+   "url": "https://ask.fm/{username}",
+   "category": "eg",
+   "rank": 7220,
+   "not_found_texts": [
+    "Well, apparently not anymore."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "lazada.com.my",
+   "url": "https://lazada.com.my/{username}",
+   "category": "my",
+   "rank": 7297,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Start.me",
+   "url": "https://start.me/u/{username}",
+   "category": "apps",
+   "rank": 7328,
+   "not_found_texts": [
+    "<title>Page not found</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Memrise",
+   "url": "https://www.memrise.com/user/{username}/",
+   "category": "apps",
+   "rank": 7331,
+   "not_found_status": 404
+  },
+  {
+   "name": "PlanetMinecraft",
+   "url": "https://www.planetminecraft.com/member/{username}",
+   "category": "gaming",
+   "rank": 7412,
+   "not_found_texts": [
+    "Hmm, it seems that you've come across an invalid username",
+    "404 Not Found",
+    "Member Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Muse Score",
+   "url": "https://musescore.com/{username}",
+   "category": "music",
+   "rank": 7435,
+   "not_found_status": 404
+  },
+  {
+   "name": "Americanthinker",
+   "url": "https://www.americanthinker.com/author/{username}/",
+   "category": "news",
+   "rank": 7519,
+   "not_found_texts": [
+    "<title>American Thinker</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "GTA5-Mods",
+   "url": "https://www.gta5-mods.com/users/{username}",
+   "category": "gaming",
+   "rank": 7537,
+   "not_found_texts": [
+    "doesn't exist."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "RubyGems",
+   "url": "https://rubygems.org/profiles/{username}",
+   "category": "apps",
+   "rank": 7555,
+   "not_found_status": 404
+  },
+  {
+   "name": "WebNode",
+   "url": "https://{username}.webnode.cz/",
+   "category": "business",
+   "rank": 7590,
+   "not_found_status": 404
+  },
+  {
+   "name": "We Heart It",
+   "url": "https://weheartit.com/{username}",
+   "category": "art",
+   "rank": 7615,
+   "not_found_texts": [
+    "Oops! You've landed on a moving target!"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "TheOdysseyOnline",
+   "url": "https://www.theodysseyonline.com/user/@{username}",
+   "category": "blog",
+   "rank": 7674,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kaskus",
+   "url": "https://www.kaskus.co.id/@{username}",
+   "category": "forum",
+   "rank": 7713,
+   "not_found_status": 404
+  },
+  {
+   "name": "PeriscopeMain",
+   "url": "https://www.periscope.tv/{username}/",
+   "category": "social",
+   "rank": 7729,
+   "not_found_status": 404
+  },
+  {
+   "name": "mssg.me",
+   "url": "https://mssg.me/{username}",
+   "category": "ru",
+   "rank": 7736,
+   "not_found_status": 404
+  },
+  {
+   "name": "Nairaland Forum",
+   "url": "https://www.nairaland.com/{username}",
+   "category": "forum",
+   "rank": 7846,
+   "not_found_texts": [
+    "404: Page Not Found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "sports.ru",
+   "url": "https://www.sports.ru/profile/{username}/",
+   "category": "ru",
+   "rank": 7886,
+   "not_found_status": 404
+  },
+  {
+   "name": "lazada.sg",
+   "url": "https://lazada.sg/{username}",
+   "category": "sg",
+   "rank": 7982,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Picsart",
+   "url": "https://picsart.com/u/{username}",
+   "category": "art",
+   "rank": 8046,
+   "not_found_texts": [
+    "user_not_found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Code Sandbox",
+   "url": "https://codesandbox.io/u/{username}",
+   "category": "apps",
+   "rank": 8050,
+   "not_found_texts": [
+    "Could not find user with username"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Drive2",
+   "url": "https://www.drive2.ru/users/{username}",
+   "category": "auto",
+   "rank": 8084,
+   "not_found_status": 404
+  },
+  {
+   "name": "Wowhead",
+   "url": "https://www.wowhead.com/user={username}",
+   "category": "gaming",
+   "rank": 8090,
+   "not_found_status": 404
+  },
+  {
+   "name": "Empowher",
+   "url": "https://www.empowher.com/users/{username}",
+   "category": "discussion",
+   "rank": 8124,
+   "not_found_status": 404
+  },
+  {
+   "name": "mixi",
+   "url": "https://mixi.jp/view_community.pl?id={username}",
+   "category": "jp",
+   "rank": 8213,
+   "not_found_texts": [
+    "データがありません"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "DSLReports",
+   "url": "https://www.dslreports.com/profile/{username}",
+   "category": "forum",
+   "rank": 8234,
+   "not_found_texts": [
+    "alert:"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Fotki",
+   "url": "https://members.fotki.com/{username}/about/",
+   "category": "ca",
+   "rank": 8247,
+   "not_found_texts": [
+    "'404 - Member Not Found'"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Kinja",
+   "url": "https://kinja.com/{username}",
+   "category": "blog",
+   "rank": 8265,
+   "not_found_status": 404
+  },
+  {
+   "name": "Paltalk",
+   "url": "https://www.paltalk.com/people/users/{username}",
+   "category": "messaging",
+   "rank": 8414,
+   "not_found_texts": [
+    "\"profileData\":{}"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "NICommunityForum",
+   "url": "https://community.native-instruments.com/profile/{username}",
+   "category": "discussion",
+   "rank": 8514,
+   "not_found_status": 404
+  },
+  {
+   "name": "Ccm",
+   "url": "https://ccm.net/profile/user/{username}",
+   "category": "fr",
+   "rank": 8568,
+   "not_found_status": 404
+  },
+  {
+   "name": "Rate Your Music",
+   "url": "https://rateyourmusic.com/~{username}",
+   "category": "music",
+   "rank": 8580,
+   "not_found_status": 404
+  },
+  {
+   "name": "VideoHive",
+   "url": "https://videohive.net/user/{username}",
+   "category": "design",
+   "rank": 8681,
+   "not_found_texts": [
+    "Page Not Found | VideoHive"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "authorSTREAM",
+   "url": "http://www.authorstream.com/author/{username}/",
+   "category": "documents",
+   "rank": 8740,
+   "not_found_status": 404
+  },
+  {
+   "name": "Airliners",
+   "url": "https://www.airliners.net/user/{username}/profile/photos",
+   "category": "auto",
+   "rank": 8777,
+   "not_found_status": 404
+  },
+  {
+   "name": "Clubhouse",
+   "url": "https://www.clubhouse.com/@{username}",
+   "category": "discussion",
+   "rank": 8956,
+   "not_found_status": 404
+  },
+  {
+   "name": "Proza.ru",
+   "url": "https://www.proza.ru/avtor/{username}",
+   "category": "ru",
+   "rank": 8957,
+   "not_found_texts": [
+    "Автор не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Globalvoices",
+   "url": "https://globalvoices.org/author/{username}/",
+   "category": "discussion",
+   "rank": 8985,
+   "not_found_texts": [
+    "404 ERROR: PAGE NOT FOUND"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Polymarket",
+   "url": "https://polymarket.com/@{username}",
+   "category": "crypto",
+   "rank": 9166,
+   "not_found_status": 404
+  },
+  {
+   "name": "DBLP",
+   "url": "https://dblp.org/orcid/{username}",
+   "category": "coding",
+   "rank": 9247,
+   "not_found_status": 404
+  },
+  {
+   "name": "write.as",
+   "url": "https://write.as/{username}",
+   "category": "blog",
+   "rank": 9304,
+   "not_found_status": 404
+  },
+  {
+   "name": "Fark",
+   "url": "https://www.fark.com/users/{username}/",
+   "category": "discussion",
+   "rank": 9345,
+   "not_found_texts": [
+    "Tastes like chicken."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Warrior Forum",
+   "url": "https://www.warriorforum.com/members/{username}.html",
+   "category": "business",
+   "rank": 9592,
+   "not_found_status": 404
+  },
+  {
+   "name": "Championat",
+   "url": "https://www.championat.com/user/{username}",
+   "category": "ru",
+   "rank": 9602,
+   "not_found_status": 404
+  },
+  {
+   "name": "are.na",
+   "url": "https://www.are.na/{username}",
+   "category": "art",
+   "rank": 9659,
+   "not_found_status": 404
+  },
+  {
+   "name": "Wykop",
+   "url": "https://www.wykop.pl/ludzie/{username}/",
+   "category": "pl",
+   "rank": 9735,
+   "not_found_status": 404
+  },
+  {
+   "name": "Taringa",
+   "url": "https://www.taringa.net/{username}",
+   "category": "ar",
+   "rank": 9751,
+   "not_found_texts": [
+    "problema"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Sporcle",
+   "url": "https://www.sporcle.com/user/{username}/people",
+   "category": "education",
+   "rank": 9943,
+   "not_found_status": 404
+  },
+  {
+   "name": "Treehouse",
+   "url": "https://teamtreehouse.com/profiles/{username}",
+   "category": "coding",
+   "rank": 9967,
+   "not_found_texts": [
+    "Bummer! You must be logged in to access this page."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "AdultFriendFinder",
+   "url": "https://adultfriendfinder.com/profile/{username}",
+   "category": "dating",
+   "rank": 9986,
+   "not_found_texts": [
+    "<select name=\"REG_sex\" >"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Coroflot",
+   "url": "https://www.coroflot.com/{username}",
+   "category": "career",
+   "rank": 10051,
+   "not_found_status": 404
+  },
+  {
+   "name": "JeuxVideo",
+   "url": "http://www.jeuxvideo.com/profil/{username}?mode=infos",
+   "category": "fr",
+   "rank": 10055,
+   "not_found_texts": [
+    "Vous êtes"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "OpenAlex",
+   "url": "https://api.openalex.org/authors/orcid:{username}",
+   "category": "education",
+   "rank": 10063,
+   "not_found_status": 404
+  },
+  {
+   "name": "AminoApp",
+   "url": "https://aminoapps.com/u/{username}",
+   "category": "br",
+   "rank": 10073,
+   "not_found_status": 404
+  },
+  {
+   "name": "VSCO",
+   "url": "https://vsco.co/{username}",
+   "category": "art",
+   "rank": 10122,
+   "not_found_status": 404
+  },
+  {
+   "name": "Webador",
+   "url": "https://{username}.webador.com",
+   "category": "blog",
+   "rank": 10277,
+   "not_found_status": 404
+  },
+  {
+   "name": "Stihi.ru",
+   "url": "https://www.stihi.ru/avtor/{username}",
+   "category": "ru",
+   "rank": 10303,
+   "not_found_texts": [
+    "Автор не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Exposure",
+   "url": "https://{username}.exposure.co/",
+   "category": "blog",
+   "rank": 10525,
+   "not_found_status": 404
+  },
+  {
+   "name": "Computerbase",
+   "url": "https://www.computerbase.de/forum/members/?username={username}",
+   "category": "de",
+   "rank": 10601,
+   "not_found_texts": [
+    "Das gewünschte Mitglied kann nicht gefunden werden"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "LyricsTranslate",
+   "url": "https://lyricstranslate.com/sco/translator/{username}",
+   "category": "forum",
+   "rank": 10731,
+   "not_found_texts": [
+    "Page not found | Lyrics Translate"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Guru",
+   "url": "https://www.guru.com/freelancers/{username}",
+   "category": "business",
+   "rank": 10895,
+   "not_found_texts": [
+    "Guru.com - Page Not Found",
+    "Guru.com - Content Deleted"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Rarible",
+   "url": "https://rarible.com/{username}",
+   "category": "crypto",
+   "rank": 10915,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bookcrossing",
+   "url": "https://www.bookcrossing.com/mybookshelf/{username}/",
+   "category": "books",
+   "rank": 11022,
+   "not_found_status": 404
+  },
+  {
+   "name": "Badoo",
+   "url": "https://badoo.com/profile/{username}",
+   "category": "dating",
+   "rank": 11248,
+   "not_found_status": 404
+  },
+  {
+   "name": "CGTrader",
+   "url": "https://www.cgtrader.com/{username}",
+   "category": "3d",
+   "rank": 11293,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gutefrage",
+   "url": "https://www.gutefrage.net/nutzer/{username}",
+   "category": "de",
+   "rank": 11366,
+   "not_found_status": 404
+  },
+  {
+   "name": "Depop",
+   "url": "https://www.depop.com/{username}",
+   "category": "fashion",
+   "rank": 11484,
+   "not_found_texts": [
+    "invalidUrlError__message"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "hi5",
+   "url": "http://www.hi5.com/{username}",
+   "category": "social",
+   "rank": 11529,
+   "not_found_texts": [
+    "birthDay"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Diary.ru",
+   "url": "https://{username}.diary.ru/",
+   "category": "blog",
+   "rank": 11557,
+   "not_found_texts": [
+    "<title> &mdash; @дневники: асоциальная сеть</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "MirTesen",
+   "url": "https://mirtesen.ru/people/{username}/profile",
+   "category": "news",
+   "rank": 11618,
+   "not_found_texts": [
+    "По Вашему запросу ничего не найдено"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Coderwall",
+   "url": "https://coderwall.com/{username}",
+   "category": "coding",
+   "rank": 12011,
+   "not_found_texts": [
+    "404! Our feels when that url is used"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "PCPartPicker",
+   "url": "https://pcpartpicker.com/user/{username}",
+   "category": "forum",
+   "rank": 12065,
+   "not_found_status": 404
+  },
+  {
+   "name": "Otzovik",
+   "url": "https://otzovik.com/profile/{username}",
+   "category": "review",
+   "rank": 12127,
+   "not_found_status": 404
+  },
+  {
+   "name": "Observable",
+   "url": "https://observablehq.com/@{username}",
+   "category": "coding",
+   "rank": 12310,
+   "not_found_texts": [
+    "<title>Observable</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "PushSquare",
+   "url": "http://www.pushsquare.com/users/{username}",
+   "category": "gaming",
+   "rank": 12534,
+   "not_found_status": 404
+  },
+  {
+   "name": "Codementor",
+   "url": "https://www.codementor.io/@{username}",
+   "category": "coding",
+   "rank": 12757,
+   "not_found_texts": [
+    "Adapted from"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "N4g",
+   "url": "https://n4g.com/user/home/{username}",
+   "category": "gaming",
+   "rank": 12848,
+   "not_found_status": 404
+  },
+  {
+   "name": "Lomography",
+   "url": "https://www.lomography.com/homes/{username}",
+   "category": "art",
+   "rank": 12978,
+   "not_found_texts": [
+    "<title>404 · Lomography</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "pixelfed.social",
+   "url": "https://pixelfed.social/{username}/",
+   "category": "art",
+   "rank": 12996,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hackerearth",
+   "url": "https://www.hackerearth.com/@{username}",
+   "category": "coding",
+   "rank": 13274,
+   "not_found_texts": [
+    "404. URL not found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Weedmaps",
+   "url": "https://weedmaps.com/brands/{username}",
+   "category": "us",
+   "rank": 13320,
+   "not_found_texts": [
+    "<title data-next-head=\"\">Find Marijuana Dispensaries, Brands, Delivery, Deals"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Neoseeker",
+   "url": "https://www.neoseeker.com/members/{username}/",
+   "category": "discussion",
+   "rank": 13598,
+   "not_found_status": 404
+  },
+  {
+   "name": "Liberapay",
+   "url": "https://liberapay.com/{username}",
+   "category": "crypto",
+   "rank": 13698,
+   "not_found_texts": [
+    "The requested page could not be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "FilmWeb",
+   "url": "https://www.filmweb.pl/user/{username}",
+   "category": "movies",
+   "rank": 13801,
+   "not_found_status": 404
+  },
+  {
+   "name": "SparkPeople",
+   "url": "https://www.sparkpeople.com/mypage.asp?id={username}",
+   "category": "hobby",
+   "rank": 14147,
+   "not_found_texts": [
+    "We couldn't find that user",
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Spatial",
+   "url": "https://www.spatial.io/@{username}",
+   "category": "crypto",
+   "rank": 14163,
+   "not_found_status": 404
+  },
+  {
+   "name": "NN.RU",
+   "url": "https://{username}.www.nn.ru/",
+   "category": "news",
+   "rank": 14174,
+   "not_found_status": 404
+  },
+  {
+   "name": "Paragraph",
+   "url": "https://paragraph.com/@{username}",
+   "category": "blog",
+   "rank": 14178,
+   "not_found_status": 404
+  },
+  {
+   "name": "Huntingnet",
+   "url": "https://www.huntingnet.com/forum/members/{username}.html",
+   "category": "us",
+   "rank": 14210,
+   "not_found_texts": [
+    "This user has not registered and therefore does not have a profile to view."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "telescope.ac",
+   "url": "https://telescope.ac/{username}",
+   "category": "apps",
+   "rank": 14280,
+   "not_found_texts": [
+    ">Not found</h1>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "theyeshivaworld.com",
+   "url": "https://www.theyeshivaworld.com/coffeeroom/users/{username}",
+   "category": "general",
+   "rank": 14337,
+   "not_found_status": 404
+  },
+  {
+   "name": "notabug.org",
+   "url": "https://notabug.org/{username}",
+   "category": "archive",
+   "rank": 14393,
+   "not_found_status": 404
+  },
+  {
+   "name": "Livemaster",
+   "url": "https://www.livemaster.ru/{username}",
+   "category": "hobby",
+   "rank": 14506,
+   "not_found_status": 404
+  },
+  {
+   "name": "Joomlart",
+   "url": "https://www.joomlart.com/user/{username}/",
+   "category": "apps",
+   "rank": 14668,
+   "not_found_texts": [
+    "user-scalable=no"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Trinixy",
+   "url": "https://trinixy.ru/user/{username}/",
+   "category": "news",
+   "rank": 14712,
+   "not_found_status": 404
+  },
+  {
+   "name": "Mydramalist",
+   "url": "https://www.mydramalist.com/profile/{username}",
+   "category": "kr",
+   "rank": 14965,
+   "not_found_texts": [
+    "The requested page was not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Vivino",
+   "url": "https://www.vivino.com/users/{username}",
+   "category": "review",
+   "rank": 14969,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pinkbike",
+   "url": "https://www.pinkbike.com/u/{username}/",
+   "category": "forum",
+   "rank": 15019,
+   "not_found_status": 404
+  },
+  {
+   "name": "Thechive",
+   "url": "https://thechive.com/author/{username}",
+   "category": "sharing",
+   "rank": 15153,
+   "not_found_texts": [
+    "Find something else."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Goldderby",
+   "url": "https://www.goldderby.com/members/{username}/",
+   "category": "discussion",
+   "rank": 15228,
+   "not_found_status": 404
+  },
+  {
+   "name": "Acomics",
+   "url": "https://acomics.ru/-{username}",
+   "category": "ru",
+   "rank": 15274,
+   "not_found_status": 404
+  },
+  {
+   "name": "Olhar Digital",
+   "url": "https://olhardigital.com.br/@{username}",
+   "category": "br",
+   "rank": 15312,
+   "not_found_status": 404
+  },
+  {
+   "name": "iRecommend.RU",
+   "url": "https://irecommend.ru/users/{username}",
+   "category": "review",
+   "rank": 15419,
+   "not_found_status": 404
+  },
+  {
+   "name": "4pda",
+   "url": "https://4pda.ru/forum/index.php?act=search&source=pst&noform=1&username={username}",
+   "category": "ru",
+   "rank": 16836,
+   "not_found_texts": [
+    "К сожалению, Ваш поиск не дал никаких результатов."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "gizchina.com",
+   "url": "https://www.gizchina.com/user/{username}",
+   "category": "discussion",
+   "rank": 16882,
+   "not_found_status": 404
+  },
+  {
+   "name": "Akniga",
+   "url": "https://akniga.org/profile/{username}",
+   "category": "books",
+   "rank": 17041,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pinboard",
+   "url": "http://pinboard.in/u:{username}",
+   "category": "bookmarks",
+   "rank": 17195,
+   "not_found_status": 404
+  },
+  {
+   "name": "TheVillage.ru",
+   "url": "https://www.the-village.ru/users/{username}",
+   "category": "ru",
+   "rank": 17220,
+   "not_found_texts": [
+    "The Village: ошибка 404, страница не найдена"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Cont",
+   "url": "https://cont.ws/@{username}",
+   "category": "news",
+   "rank": 17333,
+   "not_found_status": 404
+  },
+  {
+   "name": "Garden",
+   "url": "https://garden.org/users/profile/{username}/",
+   "category": "hobby",
+   "rank": 17338,
+   "not_found_texts": [
+    "<title>Member List - Garden.org</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Avforums",
+   "url": "https://www.avforums.com/members/?username={username}",
+   "category": "forum",
+   "rank": 17710,
+   "not_found_texts": [
+    "The specified member cannot be found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Mobypicture",
+   "url": "http://www.mobypicture.com/user/{username}",
+   "category": "photo",
+   "rank": 17792,
+   "not_found_texts": [
+    "User not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Advego",
+   "url": "https://advego.com/profile/{username}/author/",
+   "category": "freelance",
+   "rank": 17816,
+   "not_found_status": 404
+  },
+  {
+   "name": "Nkj",
+   "url": "https://www.nkj.ru/forum/user/{username}/",
+   "category": "ru",
+   "rank": 17883,
+   "not_found_status": 404
+  },
+  {
+   "name": "DLive",
+   "url": "https://dlive.tv/{username}",
+   "category": "social",
+   "rank": 17965,
+   "not_found_texts": [
+    "Channel not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Trakt",
+   "url": "https://www.trakt.tv/users/{username}",
+   "category": "movies",
+   "rank": 18039,
+   "not_found_status": 404
+  },
+  {
+   "name": "TrueAchievements",
+   "url": "https://www.trueachievements.com/gamer/{username}",
+   "category": "gaming",
+   "rank": 18371,
+   "not_found_status": 404
+  },
+  {
+   "name": "Physicsforums",
+   "url": "https://www.physicsforums.com/members/?username={username}",
+   "category": "discussion",
+   "rank": 18532,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Overclockers",
+   "url": "https://overclockers.ru/cpubase/user/{username}",
+   "category": "ru",
+   "rank": 18730,
+   "not_found_status": 404
+  },
+  {
+   "name": "TryHackMe",
+   "url": "https://tryhackme.com/p/{username}",
+   "category": "education",
+   "rank": 18964,
+   "not_found_texts": [
+    "Found. Redirecting to /404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Topcoder",
+   "url": "https://profiles.topcoder.com/{username}/",
+   "category": "business",
+   "rank": 19326,
+   "not_found_status": 404
+  },
+  {
+   "name": "picturepush.com",
+   "url": "https://{username}.picturepush.com/",
+   "category": "photo",
+   "rank": 19600,
+   "not_found_texts": [
+    ".stage img"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "alsa-project.org",
+   "url": "https://alsa-project.org/wiki/User:{username}",
+   "category": "coding",
+   "rank": 19643,
+   "not_found_texts": [
+    "\"missing\":",
+    "\"invalid\":"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Hot UKdeals",
+   "url": "https://www.hotukdeals.com/profile/{username}",
+   "category": "gb",
+   "rank": 19895,
+   "not_found_status": 404
+  },
+  {
+   "name": "Eksisozluk",
+   "url": "https://eksisozluk.com/biri/{username}",
+   "category": "forum",
+   "rank": 19905,
+   "not_found_texts": [
+    "<h1>böyle bir yazar yok</h1>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Voices",
+   "url": "https://www.voices.com/actors/{username}",
+   "category": "business",
+   "rank": 19924,
+   "not_found_status": 404
+  },
+  {
+   "name": "minfin.com.ua",
+   "url": "https://minfin.com.ua/users/{username}/",
+   "category": "finance",
+   "rank": 20046,
+   "not_found_texts": [
+    "\"isRequestFailed\":true"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Repl.it",
+   "url": "https://repl.it/@{username}",
+   "category": "apps",
+   "rank": 20060,
+   "not_found_texts": [
+    "404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Codewars",
+   "url": "https://www.codewars.com/users/{username}",
+   "category": "coding",
+   "rank": 20285,
+   "not_found_status": 404
+  },
+  {
+   "name": "Tiendanube",
+   "url": "https://{username}.mitiendanube.com/",
+   "category": "ar",
+   "rank": 20397,
+   "not_found_status": 404
+  },
+  {
+   "name": "Dcinside",
+   "url": "https://gallog.dcinside.com/{username}",
+   "category": "forum",
+   "rank": 20572,
+   "not_found_status": 404
+  },
+  {
+   "name": "Smule",
+   "url": "https://www.smule.com/{username}",
+   "category": "apps",
+   "rank": 20994,
+   "not_found_texts": [
+    "Smule | Page Not Found (404)"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "PromoDJ",
+   "url": "https://promodj.com/{username}",
+   "category": "music",
+   "rank": 21254,
+   "not_found_status": 404
+  },
+  {
+   "name": "shor.by",
+   "url": "https://shor.by/{username}",
+   "category": "apps",
+   "rank": 21510,
+   "not_found_texts": [
+    "page-not-found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Asciinema",
+   "url": "https://asciinema.org/~{username}",
+   "category": "coding",
+   "rank": 22519,
+   "not_found_status": 404
+  },
+  {
+   "name": "OpenNet",
+   "url": "https://www.opennet.ru/~{username}",
+   "category": "coding",
+   "rank": 22599,
+   "not_found_texts": [
+    "Имя участника не найдено"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Linuxfr",
+   "url": "https://linuxfr.org/users/{username}",
+   "category": "fr",
+   "rank": 22766,
+   "not_found_status": 404
+  },
+  {
+   "name": "cfd-online",
+   "url": "https://www.cfd-online.com/Forums/members/{username}.html",
+   "category": "education",
+   "rank": 22771,
+   "not_found_texts": [
+    "<title>CFD Online Discussion Forums</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bibsonomy",
+   "url": "https://www.bibsonomy.org/user/{username}",
+   "category": "education",
+   "rank": 23341,
+   "not_found_status": 404
+  },
+  {
+   "name": "kvraudio.com/forum",
+   "url": "https://www.kvraudio.com/forum/memberlist.php?mode=viewprofile&un={username}",
+   "category": "discussion",
+   "rank": 23341,
+   "not_found_status": 404
+  },
+  {
+   "name": "fixya",
+   "url": "https://www.fixya.com/users/{username}",
+   "category": "forum",
+   "rank": 23492,
+   "not_found_status": 404
+  },
+  {
+   "name": "Spark",
+   "url": "https://spark.ru/startup/{username}",
+   "category": "business",
+   "rank": 23557,
+   "not_found_status": 404
+  },
+  {
+   "name": "Lurkmore",
+   "url": "http://lurkmore.to/%D0%A3%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA:{username}",
+   "category": "ru",
+   "rank": 23587,
+   "not_found_status": 404
+  },
+  {
+   "name": "gloria.tv",
+   "url": "https://gloria.tv/{username}",
+   "category": "fi",
+   "rank": 23644,
+   "not_found_status": 404
+  },
+  {
+   "name": "Ficwad",
+   "url": "https://ficwad.com/a/{username}/favorites/authors",
+   "category": "anime",
+   "rank": 23930,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hr",
+   "url": "https://www.hr.com/en/app/profile/{username}",
+   "category": "business",
+   "rank": 24439,
+   "not_found_status": 404
+  },
+  {
+   "name": "Tripline",
+   "url": "https://www.tripline.net/{username}",
+   "category": "maps",
+   "rank": 24541,
+   "not_found_status": 404
+  },
+  {
+   "name": "Dealabs",
+   "url": "https://www.dealabs.com/profile/{username}",
+   "category": "fr",
+   "rank": 24603,
+   "not_found_texts": [
+    "La page que vous essayez"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Dou",
+   "url": "https://dou.ua/users/{username}",
+   "category": "ua",
+   "rank": 24655,
+   "not_found_status": 404
+  },
+  {
+   "name": "iteye.com",
+   "url": "https://www.iteye.com/blog/user/{username}",
+   "category": "cn",
+   "rank": 24920,
+   "not_found_status": 404
+  },
+  {
+   "name": "Phrack",
+   "url": "http://phrack.org/author_{username}.html",
+   "category": "archive",
+   "rank": 24961,
+   "not_found_status": 404
+  },
+  {
+   "name": "Wishlistr",
+   "url": "https://www.wishlistr.com/{username}/",
+   "category": "apps",
+   "rank": 25355,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Travelblog",
+   "url": "https://www.travelblog.org/Bloggers/{username}",
+   "category": "blog",
+   "rank": 25358,
+   "not_found_status": 404
+  },
+  {
+   "name": "uID.me (by username)",
+   "url": "http://uid.me/{username}",
+   "category": "ru",
+   "rank": 25561,
+   "not_found_status": 404
+  },
+  {
+   "name": "uID.me (by uguid)",
+   "url": "http://uid.me/uguid/{username}",
+   "category": "ru",
+   "rank": 25561,
+   "not_found_status": 404
+  },
+  {
+   "name": "mel.fm",
+   "url": "https://mel.fm/blog/{username}",
+   "category": "ru",
+   "rank": 26031,
+   "not_found_status": 404
+  },
+  {
+   "name": "Influenster",
+   "url": "https://www.influenster.com/{username}",
+   "category": "review",
+   "rank": 26217,
+   "not_found_texts": [
+    "404 - Page not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "DeepDreamGenerator",
+   "url": "https://deepdreamgenerator.com/u/{username}",
+   "category": "art",
+   "rank": 26335,
+   "not_found_texts": [
+    "Page not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "1x",
+   "url": "https://1x.com/{username}",
+   "category": "art",
+   "rank": 26647,
+   "not_found_texts": [
+    "1x.com • In Pursuit of the Sublime",
+    ">404</div>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "monkey.org",
+   "url": "https://monkey.org/~{username}/",
+   "category": "blog",
+   "rank": 26665,
+   "not_found_status": 404
+  },
+  {
+   "name": "Picuki",
+   "url": "https://www.tikvib.com/profile/{username}",
+   "category": "apps",
+   "rank": 27068,
+   "not_found_texts": [
+    "<title>Error 404</title>",
+    "<title>Error 500</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pokecommunity",
+   "url": "https://www.pokecommunity.com/members/?username={username}",
+   "category": "discussion",
+   "rank": 27402,
+   "not_found_texts": [
+    "Notable members"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Eintracht",
+   "url": "https://community.eintracht.de/fans/{username}",
+   "category": "sport",
+   "rank": 27464,
+   "not_found_status": 404
+  },
+  {
+   "name": "Samlib",
+   "url": "http://samlib.ru/e/{username}",
+   "category": "gb",
+   "rank": 27651,
+   "not_found_status": 404
+  },
+  {
+   "name": "goodgame.ru",
+   "url": "https://goodgame.ru/channel/{username}",
+   "category": "ru",
+   "rank": 27858,
+   "not_found_texts": [
+    "not-found-wrap",
+    "images/404.gif"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pling",
+   "url": "https://www.pling.com/u/{username}/",
+   "category": "apps",
+   "rank": 27943,
+   "not_found_status": 404
+  },
+  {
+   "name": "cyclowiki.org",
+   "url": "https://cyclowiki.org/wiki/User:{username}",
+   "category": "education",
+   "rank": 28076,
+   "not_found_status": 404
+  },
+  {
+   "name": "many.link",
+   "url": "https://many.link/{username}",
+   "category": "apps",
+   "rank": 28187,
+   "not_found_texts": [
+    "Couldn't find a profile"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "23hq",
+   "url": "http://www.23hq.com/{username}",
+   "category": "photo",
+   "rank": 28440,
+   "not_found_texts": [
+    "my-modal",
+    "enable",
+    "modal",
+    "The requested file couldn't be located"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "sessionize.com",
+   "url": "https://sessionize.com/{username}/",
+   "category": "business",
+   "rank": 28714,
+   "not_found_texts": [
+    "Page Not Found</h3>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Faceit",
+   "url": "https://www.faceit.com/en/players/{username}",
+   "category": "forum",
+   "rank": 29220,
+   "not_found_status": 404
+  },
+  {
+   "name": "osu!",
+   "url": "https://osu.ppy.sh/users/{username}",
+   "category": "gaming",
+   "rank": 29272,
+   "not_found_status": 404
+  },
+  {
+   "name": "Mydealz",
+   "url": "https://www.mydealz.de/profile/{username}",
+   "category": "de",
+   "rank": 29290,
+   "not_found_status": 404
+  },
+  {
+   "name": "B17",
+   "url": "https://www.b17.ru/{username}",
+   "category": "ru",
+   "rank": 29292,
+   "not_found_status": 404
+  },
+  {
+   "name": "backloggd.com",
+   "url": "https://backloggd.com/u/{username}/",
+   "category": "general",
+   "rank": 29506,
+   "not_found_status": 404
+  },
+  {
+   "name": "FL.ru",
+   "url": "https://www.fl.ru/users/{username}",
+   "category": "freelance",
+   "rank": 29699,
+   "not_found_texts": [
+    "Страница не найдена"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "WallpaperCave",
+   "url": "https://wallpapercave.com/u/{username}",
+   "category": "art",
+   "rank": 30334,
+   "not_found_status": 404
+  },
+  {
+   "name": "YouPic",
+   "url": "https://youpic.com/photographer/{username}/",
+   "category": "art",
+   "rank": 30447,
+   "not_found_status": 404
+  },
+  {
+   "name": "Filmow",
+   "url": "https://filmow.com/usuario/{username}",
+   "category": "br",
+   "rank": 30525,
+   "not_found_status": 404
+  },
+  {
+   "name": "Polarsteps",
+   "url": "https://polarsteps.com/{username}",
+   "category": "apps",
+   "rank": 30581,
+   "not_found_status": 404
+  },
+  {
+   "name": "Infourok",
+   "url": "https://infourok.ru/user/{username}",
+   "category": "education",
+   "rank": 30921,
+   "not_found_status": 404
+  },
+  {
+   "name": "viblo.asia",
+   "url": "https://viblo.asia/u/{username}",
+   "category": "blog",
+   "rank": 30980,
+   "not_found_status": 404
+  },
+  {
+   "name": "Platzi",
+   "url": "https://platzi.com/p/{username}/",
+   "category": "education",
+   "rank": 30999,
+   "not_found_status": 404
+  },
+  {
+   "name": "Tagged",
+   "url": "http://www.tagged.com/{username}",
+   "category": "dating",
+   "rank": 31246,
+   "not_found_texts": [
+    "lastName",
+    "birthDay",
+    "firstName",
+    "birth_day",
+    "Email"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "saashub.com",
+   "url": "https://www.saashub.com/u/{username}",
+   "category": "business",
+   "rank": 31493,
+   "not_found_status": 404
+  },
+  {
+   "name": "dumskaya.net",
+   "url": "https://dumskaya.net/user/{username}/",
+   "category": "news",
+   "rank": 31589,
+   "not_found_texts": [
+    "><img  class=nobo  src=/banner/ps2_/ alt="
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "wavedream.wiki",
+   "url": "https://wavedream.wiki/index.php/User:{username}",
+   "category": "wiki",
+   "rank": 31659,
+   "not_found_status": 404
+  },
+  {
+   "name": "partnerkin.com",
+   "url": "https://partnerkin.com/user/{username}",
+   "category": "business",
+   "rank": 31738,
+   "not_found_texts": [
+    "<title></title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Chatujme.cz",
+   "url": "https://profil.chatujme.cz/{username}",
+   "category": "cz",
+   "rank": 32166,
+   "not_found_texts": [
+    "nelze zobrazit"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Mediarepost",
+   "url": "https://mediarepost.ru/@{username}",
+   "category": "ru",
+   "rank": 32582,
+   "not_found_status": 404
+  },
+  {
+   "name": "ManifoldMarkets",
+   "url": "https://manifold.markets/{username}",
+   "category": "finance",
+   "rank": 33862,
+   "not_found_texts": [
+    "404: Oops!",
+    "Less than 1% chance anything exists at this url."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Steamidfinder",
+   "url": "https://steamidfinder.com/lookup/{username}",
+   "category": "gaming",
+   "rank": 34501,
+   "not_found_texts": [
+    "could not be found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Iphones.ru",
+   "url": "https://www.iphones.ru/iNotes/author/{username}?profile=1",
+   "category": "ru",
+   "rank": 35058,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hive Blog",
+   "url": "https://hive.blog/@{username}",
+   "category": "blog",
+   "rank": 35162,
+   "not_found_texts": [
+    "<title>User Not Found - Hive</title>",
+    "class=\"NotFound"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "phatwalletforums.com",
+   "url": "https://phatwalletforums.com/user/{username}",
+   "category": "discussion",
+   "rank": 35185,
+   "not_found_status": 404
+  },
+  {
+   "name": "c3.hu",
+   "url": "https://www.c3.hu/~{username}/",
+   "category": "blog",
+   "rank": 35615,
+   "not_found_status": 404
+  },
+  {
+   "name": "Illustrators",
+   "url": "https://illustrators.ru/users/{username}",
+   "category": "art",
+   "rank": 35752,
+   "not_found_status": 404
+  },
+  {
+   "name": "PromptBase",
+   "url": "https://promptbase.com/profile/{username}",
+   "category": "apps",
+   "rank": 36443,
+   "not_found_texts": [
+    "NotFound"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Spletnik",
+   "url": "https://spletnik.ru/user/{username}",
+   "category": "news",
+   "rank": 37065,
+   "not_found_status": 404
+  },
+  {
+   "name": "Virgool",
+   "url": "https://virgool.io/@{username}",
+   "category": "blog",
+   "rank": 37097,
+   "not_found_status": 404
+  },
+  {
+   "name": "NSC Total",
+   "url": "https://nsctotal.com.br/@{username}",
+   "category": "br",
+   "rank": 37302,
+   "not_found_status": 404
+  },
+  {
+   "name": "Fredmiranda",
+   "url": "https://www.fredmiranda.com/forum/viewprofile.php?Action=viewprofile&username={username}",
+   "category": "de",
+   "rank": 37770,
+   "not_found_texts": [
+    "<h1 class=\"fmpf-title\">Guest</h1>",
+    "<dt>User Status</dt><dd>Guest</dd>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "www.whonix.org",
+   "url": "https://www.whonix.org/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 39027,
+   "not_found_status": 404
+  },
+  {
+   "name": "7Cups",
+   "url": "https://www.7cups.com/@{username}",
+   "category": "discussion",
+   "rank": 39930,
+   "not_found_status": 404
+  },
+  {
+   "name": "CTFtime",
+   "url": "https://ctftime.org/team/{username}",
+   "category": "forum",
+   "rank": 40094,
+   "not_found_status": 404
+  },
+  {
+   "name": "Smogon",
+   "url": "https://www.smogon.com/forums/members/?username={username}",
+   "category": "gaming",
+   "rank": 40856,
+   "not_found_texts": [
+    "The specified member cannot be found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "paperblog.fr",
+   "url": "https://www.paperblog.fr/users/{username}/",
+   "category": "blog",
+   "rank": 40938,
+   "not_found_status": 404
+  },
+  {
+   "name": "LOR",
+   "url": "https://www.linux.org.ru/people/{username}/profile",
+   "category": "coding",
+   "rank": 41204,
+   "not_found_status": 404
+  },
+  {
+   "name": "Eva",
+   "url": "https://eva.ru/passport/{username}/profile.htm",
+   "category": "ru",
+   "rank": 41731,
+   "not_found_texts": [
+    "Паспорт -  - Ева.Ру"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "idpf.org/forums",
+   "url": "https://idpf.org/users/{username}",
+   "category": "general",
+   "rank": 41731,
+   "not_found_status": 404
+  },
+  {
+   "name": "wirtube.de",
+   "url": "https://wirtube.de/a/{username}",
+   "category": "de",
+   "rank": 41746,
+   "not_found_status": 404
+  },
+  {
+   "name": "Diário do Comércio",
+   "url": "https://diariodocomercio.com.br/user/{username}",
+   "category": "br",
+   "rank": 41855,
+   "not_found_status": 404
+  },
+  {
+   "name": "TravellersPoint",
+   "url": "https://www.travellerspoint.com/users/{username}",
+   "category": "blog",
+   "rank": 42390,
+   "not_found_status": 404
+  },
+  {
+   "name": "ViewBug",
+   "url": "https://www.viewbug.com/member/{username}",
+   "category": "art",
+   "rank": 43479,
+   "not_found_texts": [
+    "missing-photos"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Exophase",
+   "url": "https://www.exophase.com/user/{username}/",
+   "category": "gaming",
+   "rank": 43560,
+   "not_found_status": 404
+  },
+  {
+   "name": "1337x",
+   "url": "https://1337x.to/user/{username}/",
+   "category": "torrent",
+   "rank": 43621,
+   "not_found_texts": [
+    "Bad Username."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Videosift",
+   "url": "https://videosift.com/member/{username}",
+   "category": "forum",
+   "rank": 43790,
+   "not_found_status": 404
+  },
+  {
+   "name": "fediverse.party",
+   "url": "https://fediverse.party/en/{username}",
+   "category": "blog",
+   "rank": 44778,
+   "not_found_texts": [
+    "<title>Fediverse.Party - explore federated networks</title>",
+    "error__page"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "clarity.fm",
+   "url": "https://clarity.fm/{username}",
+   "category": "business",
+   "rank": 44945,
+   "not_found_texts": [
+    "On Demand Business Advice</title"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "smart-lab.ru",
+   "url": "https://smart-lab.ru/profile/{username}/",
+   "category": "finance",
+   "rank": 45069,
+   "not_found_texts": [
+    "<title>404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "3ddd",
+   "url": "https://3ddd.ru/users/{username}",
+   "category": "design",
+   "rank": 45779,
+   "not_found_status": 404
+  },
+  {
+   "name": "profi.ru",
+   "url": "https://profi.ru/profile/{username}/",
+   "category": "business",
+   "rank": 45782,
+   "not_found_texts": [
+    "page-404__paragraph"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "myslo.ru",
+   "url": "https://myslo.ru/user/profile/{username}",
+   "category": "news",
+   "rank": 45918,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pandia",
+   "url": "https://pandia.ru/user/profile/{username}",
+   "category": "news",
+   "rank": 46166,
+   "not_found_status": 404
+  },
+  {
+   "name": "EasyEDA",
+   "url": "https://easyeda.com/{username}/topics",
+   "category": "de",
+   "rank": 46912,
+   "not_found_status": 404
+  },
+  {
+   "name": "PacketStormSecurity",
+   "url": "https://packetstormsecurity.com/files/authors/{username}/",
+   "category": "hacking",
+   "rank": 47112,
+   "not_found_texts": [
+    "<title>Files: All Authors &#8776; Packet Storm</title>",
+    "No Results Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Zora",
+   "url": "https://zora.co/@{username}",
+   "category": "crypto",
+   "rank": 47291,
+   "not_found_status": 404
+  },
+  {
+   "name": "KingMods",
+   "url": "https://www.kingmods.net/nl/profile/{username}",
+   "category": "gaming",
+   "rank": 47719,
+   "not_found_status": 404
+  },
+  {
+   "name": "ncnews.co",
+   "url": "https://ncnews.co/profile/{username}",
+   "category": "general",
+   "rank": 47783,
+   "not_found_status": 404
+  },
+  {
+   "name": "DonationsAlerts",
+   "url": "https://www.donationalerts.com/r/{username}",
+   "category": "finance",
+   "rank": 47808,
+   "not_found_texts": [
+    "/img/404.svg"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Ecoustics",
+   "url": "https://www.ecoustics.com/cgi-bin/bbs/board-profile.pl?action=view_profile&profile={username}-users",
+   "category": "hk",
+   "rank": 48086,
+   "not_found_texts": [
+    "The profile that you have requested no longer exists."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "InterPals",
+   "url": "https://www.interpals.net/{username}",
+   "category": "dating",
+   "rank": 48486,
+   "not_found_texts": [
+    "User not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Gapyear",
+   "url": "https://www.gapyear.com/members/{username}",
+   "category": "gb",
+   "rank": 48679,
+   "not_found_status": 404
+  },
+  {
+   "name": "Myinstants",
+   "url": "https://www.myinstants.com/profile/{username}/",
+   "category": "fi",
+   "rank": 48831,
+   "not_found_texts": [
+    "<h2>Page not found</h2>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Mybuilder",
+   "url": "https://www.mybuilder.com/profile/{username}",
+   "category": "gb",
+   "rank": 49143,
+   "not_found_status": 404
+  },
+  {
+   "name": "Ani World",
+   "url": "https://aniworld.to/user/{username}",
+   "category": "anime",
+   "rank": 49310,
+   "not_found_status": 404
+  },
+  {
+   "name": "gem.wiki",
+   "url": "https://www.gem.wiki/User:{username}",
+   "category": "wiki",
+   "rank": 49443,
+   "not_found_status": 404
+  },
+  {
+   "name": "Oper",
+   "url": "https://www.oper.ru/visitors/info.php?t={username}",
+   "category": "movies",
+   "rank": 49842,
+   "not_found_texts": [
+    "Нет такого пользователя"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "mastodon.technology",
+   "url": "https://mastodon.technology/@{username}",
+   "category": "th",
+   "rank": 50057,
+   "not_found_status": 404
+  },
+  {
+   "name": "Psychologies.ru",
+   "url": "http://www.psychologies.ru/personal/{username}",
+   "category": "psychology",
+   "rank": 50524,
+   "not_found_status": 404
+  },
+  {
+   "name": "pokemondb.net",
+   "url": "https://pokemondb.net/pokebase/user/{username}",
+   "category": "discussion",
+   "rank": 51849,
+   "not_found_status": 404
+  },
+  {
+   "name": "pixelfed.de",
+   "url": "https://pixelfed.de/{username}",
+   "category": "de",
+   "rank": 52164,
+   "not_found_status": 404
+  },
+  {
+   "name": "fusionauth.io/community/forum",
+   "url": "https://fusionauth.io/community/forum/user/{username}",
+   "category": "coding",
+   "rank": 52212,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kakuyomu",
+   "url": "https://kakuyomu.jp/users/{username}",
+   "category": "jp",
+   "rank": 52653,
+   "not_found_status": 404
+  },
+  {
+   "name": "Vero",
+   "url": "https://vero.co/{username}",
+   "category": "in",
+   "rank": 52993,
+   "not_found_status": 404
+  },
+  {
+   "name": "indavideo.hu",
+   "url": "https://indavideo.hu/profile/{username}/",
+   "category": "hu",
+   "rank": 53914,
+   "not_found_status": 404
+  },
+  {
+   "name": "author.today",
+   "url": "https://author.today/u/{username}",
+   "category": "reading",
+   "rank": 54072,
+   "not_found_status": 404
+  },
+  {
+   "name": "Mywed",
+   "url": "https://mywed.com/ru/photographer/{username}/",
+   "category": "photo",
+   "rank": 54377,
+   "not_found_texts": [
+    "<title>Страница не найдена</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Golbis",
+   "url": "https://golbis.com/user/{username}/",
+   "category": "news",
+   "rank": 54451,
+   "not_found_status": 404
+  },
+  {
+   "name": "Soop",
+   "url": "https://www.sooplive.co.kr/station/{username}",
+   "category": "kr",
+   "rank": 54981,
+   "not_found_status": 404
+  },
+  {
+   "name": "coinfolk.net",
+   "url": "https://coinfolk.net/user/{username}",
+   "category": "crypto",
+   "rank": 55315,
+   "not_found_status": 404
+  },
+  {
+   "name": "wevolver.com",
+   "url": "https://www.wevolver.com/profile/{username}",
+   "category": "coding",
+   "rank": 55321,
+   "not_found_status": 404
+  },
+  {
+   "name": "Freelancehunt",
+   "url": "https://freelancehunt.com/freelancer/{username}.html",
+   "category": "freelance",
+   "rank": 55324,
+   "not_found_status": 404
+  },
+  {
+   "name": "Atcoder",
+   "url": "https://atcoder.jp/users/{username}",
+   "category": "coding",
+   "rank": 55871,
+   "not_found_status": 404
+  },
+  {
+   "name": "Livejasmin",
+   "url": "https://www.livejasmin.com/en/girls/#!chat/{username}",
+   "category": "us",
+   "rank": 55918,
+   "not_found_texts": [
+    ":[]"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Wanelo",
+   "url": "https://wanelo.co/{username}",
+   "category": "shopping",
+   "rank": 56059,
+   "not_found_status": 404
+  },
+  {
+   "name": "Fanlore",
+   "url": "http://fanlore.org/wiki/User:{username}",
+   "category": "us",
+   "rank": 56234,
+   "not_found_status": 404
+  },
+  {
+   "name": "Jetpunk",
+   "url": "https://www.jetpunk.com/users/{username}",
+   "category": "education",
+   "rank": 56300,
+   "not_found_texts": [
+    "404 File Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Icobench",
+   "url": "https://icobench.com/u/{username}",
+   "category": "crypto",
+   "rank": 56324,
+   "not_found_texts": [
+    "Page not found - icobench.com"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Rappad",
+   "url": "https://www.rappad.co/users/{username}",
+   "category": "music",
+   "rank": 56463,
+   "not_found_status": 404
+  },
+  {
+   "name": "Maxpark",
+   "url": "https://maxpark.com/user/{username}",
+   "category": "news",
+   "rank": 56642,
+   "not_found_texts": [
+    "ОШИБКА 50x",
+    "ОШИБКА 404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "thing.net",
+   "url": "https://thing.net/~{username}/",
+   "category": "blog",
+   "rank": 56744,
+   "not_found_status": 404
+  },
+  {
+   "name": "pxlmo.com",
+   "url": "https://pxlmo.com/{username}",
+   "category": "photo",
+   "rank": 58381,
+   "not_found_status": 404
+  },
+  {
+   "name": "NationStates Nation",
+   "url": "https://nationstates.net/nation={username}",
+   "category": "forum",
+   "rank": 58441,
+   "not_found_texts": [
+    "Was this your nation? It may have ceased to exist due to inactivity, but can rise again!"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "NationStates Region",
+   "url": "https://nationstates.net/region={username}",
+   "category": "gaming",
+   "rank": 58441,
+   "not_found_texts": [
+    "does not exist."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Revolut.me",
+   "url": "https://revolut.me/{username}",
+   "category": "apps",
+   "rank": 59646,
+   "not_found_status": 404
+  },
+  {
+   "name": "numer.ai",
+   "url": "https://numer.ai/~{username}/",
+   "category": "tech",
+   "rank": 61066,
+   "not_found_status": 404
+  },
+  {
+   "name": "Zoomir.ir",
+   "url": "https://www.zoomit.ir/user/{username}",
+   "category": "forum",
+   "rank": 62383,
+   "not_found_texts": [
+    "txtSearch"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Cent",
+   "url": "https://beta.cent.co/@{username}",
+   "category": "art",
+   "rank": 62477,
+   "not_found_texts": [
+    "\"results\":[]"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Vjudge",
+   "url": "https://VJudge.net/user/{username}",
+   "category": "coding",
+   "rank": 62696,
+   "not_found_status": 404
+  },
+  {
+   "name": "genglobal.org",
+   "url": "https://www.genglobal.org/user/{username}",
+   "category": "tech",
+   "rank": 63378,
+   "not_found_texts": [
+    "was not found on this server"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "GunsAndAmmo",
+   "url": "https://forums.gunsandammo.com/profile/{username}",
+   "category": "auto",
+   "rank": 63499,
+   "not_found_status": 404
+  },
+  {
+   "name": "Ariva",
+   "url": "https://www.ariva.de/profil/{username}",
+   "category": "de",
+   "rank": 64677,
+   "not_found_status": 404
+  },
+  {
+   "name": "Root-me",
+   "url": "https://www.root-me.org/{username}",
+   "category": "hacking",
+   "rank": 65640,
+   "not_found_status": 404
+  },
+  {
+   "name": "Tripster",
+   "url": "https://tripster.ru/{username}/",
+   "category": "de",
+   "rank": 66129,
+   "not_found_status": 404
+  },
+  {
+   "name": "Vgtimes/Games",
+   "url": "https://vgtimes.ru/games/{username}/forum/",
+   "category": "forum",
+   "rank": 66194,
+   "not_found_status": 404
+  },
+  {
+   "name": "Vgtimes",
+   "url": "https://vgtimes.ru/user/{username}",
+   "category": "gaming",
+   "rank": 66194,
+   "not_found_texts": [
+    "Пользователь с таким именем не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "wox.cc",
+   "url": "https://wox.cc/user/{username}",
+   "category": "blog",
+   "rank": 66491,
+   "not_found_status": 404
+  },
+  {
+   "name": "Chessclub",
+   "url": "https://www.chessclub.com/forums/member/{username}",
+   "category": "gaming",
+   "rank": 66850,
+   "not_found_texts": [
+    "<title>Internet Chess Club Forum | Forum Home</title>",
+    "The member profile you requested is currently not available",
+    "There are no records on this user."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Windowsforum",
+   "url": "https://windowsforum.com/members/?username={username}",
+   "category": "forum",
+   "rank": 67074,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Warpcast",
+   "url": "https://warpcast.com/{username}",
+   "category": "crypto",
+   "rank": 67528,
+   "not_found_status": 404
+  },
+  {
+   "name": "Libraries",
+   "url": "https://libraries.io/github/{username}/",
+   "category": "coding",
+   "rank": 67586,
+   "not_found_status": 404
+  },
+  {
+   "name": "Topmate",
+   "url": "https://topmate.io/{username}",
+   "category": "apps",
+   "rank": 68096,
+   "not_found_status": 404
+  },
+  {
+   "name": "Typeracer",
+   "url": "https://data.typeracer.com/pit/profile?user={username}",
+   "category": "apps",
+   "rank": 68703,
+   "not_found_texts": [
+    "Profile Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "consumerrights.wiki",
+   "url": "https://consumerrights.wiki/w/User:{username}",
+   "category": "wiki",
+   "rank": 69014,
+   "not_found_status": 404
+  },
+  {
+   "name": "PlaystationTrophies",
+   "url": "https://www.playstationtrophies.org/forum/members/{username}.html",
+   "category": "forum",
+   "rank": 69087,
+   "not_found_status": 404
+  },
+  {
+   "name": "grassrootsmotorsports.com",
+   "url": "https://grassrootsmotorsports.com/members/{username}/",
+   "category": "auto",
+   "rank": 70012,
+   "not_found_status": 404
+  },
+  {
+   "name": "tesera.ru",
+   "url": "https://tesera.ru/user/{username}/",
+   "category": "gaming",
+   "rank": 70534,
+   "not_found_status": 404
+  },
+  {
+   "name": "Scorcher",
+   "url": "https://www.glavbukh.ru/forum/member.php/?username={username}",
+   "category": "finance",
+   "rank": 70621,
+   "not_found_texts": [
+    "This user has not registered and therefore does not have a profile to view."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "tasvideos.org",
+   "url": "https://tasvideos.org/Users/Profile/{username}",
+   "category": "general",
+   "rank": 72541,
+   "not_found_status": 404
+  },
+  {
+   "name": "Trashbox.ru",
+   "url": "https://trashbox.ru/users/{username}",
+   "category": "az",
+   "rank": 72890,
+   "not_found_texts": [
+    "404 — Not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Hometheaterforum",
+   "url": "https://www.hometheaterforum.com/community/members/?username={username}",
+   "category": "forum",
+   "rank": 73164,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "skeptikon.fr",
+   "url": "https://skeptikon.fr/a/{username}",
+   "category": "fr",
+   "rank": 73239,
+   "not_found_status": 404
+  },
+  {
+   "name": "talkleft.com",
+   "url": "https://www.talkleft.com/user/{username}",
+   "category": "discussion",
+   "rank": 74313,
+   "not_found_status": 404
+  },
+  {
+   "name": "VLR",
+   "url": "https://www.vlr.gg/user/{username}",
+   "category": "forum",
+   "rank": 74549,
+   "not_found_status": 404
+  },
+  {
+   "name": "blogcircle.jp",
+   "url": "https://blogcircle.jp/user/{username}",
+   "category": "blog",
+   "rank": 74974,
+   "not_found_status": 404
+  },
+  {
+   "name": "HackingWithSwift",
+   "url": "https://www.hackingwithswift.com/users/{username}",
+   "category": "apps",
+   "rank": 76169,
+   "not_found_texts": [
+    "<title>Users - Hacking with Swift</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Partyflock",
+   "url": "https://partyflock.nl/user/{username}",
+   "category": "nl",
+   "rank": 76887,
+   "not_found_status": 404
+  },
+  {
+   "name": "Trisquel",
+   "url": "https://trisquel.info/it/users/{username}",
+   "category": "tech",
+   "rank": 76961,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pokemon Showdown",
+   "url": "https://pokemonshowdown.com/users/{username}",
+   "category": "gaming",
+   "rank": 77040,
+   "not_found_status": 404
+  },
+  {
+   "name": "Knowem",
+   "url": "https://knowem.com/{username}",
+   "category": "business",
+   "rank": 77439,
+   "not_found_status": 404
+  },
+  {
+   "name": "Galaxy Club",
+   "url": "https://www.galaxyclub.nl/forums/gebruiker/{username}/",
+   "category": "forum",
+   "rank": 78076,
+   "not_found_status": 404
+  },
+  {
+   "name": "MoiKrug",
+   "url": "https://moikrug.ru/{username}",
+   "category": "business",
+   "rank": 78123,
+   "not_found_status": 404
+  },
+  {
+   "name": "merveilles.town",
+   "url": "https://merveilles.town/@{username}",
+   "category": "art",
+   "rank": 79542,
+   "not_found_status": 404
+  },
+  {
+   "name": "mynickname.com",
+   "url": "https://mynickname.com/{username}",
+   "category": "social",
+   "rank": 80559,
+   "not_found_texts": [
+    "<h1>Error 404: Page not found</h1>",
+    "Nickname , certificate for username",
+    "btn green",
+    "mailto:info@mynickname.com",
+    ">Register nickname</span></a></p>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "ImgInn",
+   "url": "https://imginn.com/{username}/",
+   "category": "apps",
+   "rank": 81635,
+   "not_found_texts": [
+    "Page Not Found - imginn.com"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "RPGGeek",
+   "url": "https://rpggeek.com/user/{username}",
+   "category": "forum",
+   "rank": 81858,
+   "not_found_texts": [
+    "User does not exist"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Suomi24",
+   "url": "https://www.suomi24.fi/profiili/{username}",
+   "category": "fi",
+   "rank": 81975,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hoobly",
+   "url": "https://www.hoobly.com/u/{username}",
+   "category": "classified",
+   "rank": 82838,
+   "not_found_status": 404
+  },
+  {
+   "name": "wikireality.ru",
+   "url": "https://wikireality.ru/wiki/User:{username}",
+   "category": "ru",
+   "rank": 84543,
+   "not_found_status": 404
+  },
+  {
+   "name": "Radioscanner",
+   "url": "https://radioscanner.ru/forum/index.php?posterName={username}&action=search&searchGo=1",
+   "category": "hobby",
+   "rank": 84814,
+   "not_found_texts": [
+    "Ничего не найдено!"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "lankadevelopers.lk",
+   "url": "https://lankadevelopers.lk/user/{username}",
+   "category": "coding",
+   "rank": 84908,
+   "not_found_status": 404
+  },
+  {
+   "name": "Govloop",
+   "url": "https://www.govloop.com/members/{username}",
+   "category": "business",
+   "rank": 85027,
+   "not_found_status": 404
+  },
+  {
+   "name": "Wakatime",
+   "url": "https://wakatime.com/@{username}",
+   "category": "coding",
+   "rank": 85656,
+   "not_found_status": 404
+  },
+  {
+   "name": "resourcespace.com",
+   "url": "https://www.resourcespace.com/knowledge-base/user/{username}",
+   "category": "tech",
+   "rank": 86610,
+   "not_found_status": 404
+  },
+  {
+   "name": "Cqham",
+   "url": "https://www.cqham.ru/forum/member.php?username={username}",
+   "category": "ru",
+   "rank": 87032,
+   "not_found_texts": [
+    "Пользователь не зарегистрирован и не имеет профиля для просмотра."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Designspiration",
+   "url": "https://designspiration.com/{username}/",
+   "category": "art",
+   "rank": 89022,
+   "not_found_status": 404
+  },
+  {
+   "name": "Politforums",
+   "url": "https://www.politforums.net/free/profile.php?showuser={username}",
+   "category": "forum",
+   "rank": 89792,
+   "not_found_texts": [
+    "пожалуйста свяжитесь с администратором"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "laravel.io/forum",
+   "url": "https://laravel.io/user/{username}",
+   "category": "general",
+   "rank": 90218,
+   "not_found_status": 404
+  },
+  {
+   "name": "Baby.ru",
+   "url": "https://www.baby.ru/u/{username}/",
+   "category": "ru",
+   "rank": 90468,
+   "not_found_texts": [
+    "error-page__title"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Truelancer",
+   "url": "https://www.truelancer.com/freelancer/{username}",
+   "category": "in",
+   "rank": 90807,
+   "not_found_texts": [
+    "could not be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "galgame.dev",
+   "url": "https://galgame.dev/user/{username}",
+   "category": "cn",
+   "rank": 91390,
+   "not_found_status": 404
+  },
+  {
+   "name": "makertube.net",
+   "url": "https://makertube.net/a/{username}",
+   "category": "streaming",
+   "rank": 91534,
+   "not_found_status": 404
+  },
+  {
+   "name": "Icheckmovies",
+   "url": "https://www.icheckmovies.com/profiles/{username}",
+   "category": "movies",
+   "rank": 92240,
+   "not_found_status": 404
+  },
+  {
+   "name": "Likee",
+   "url": "https://likee.video/@{username}",
+   "category": "sharing",
+   "rank": 92663,
+   "not_found_texts": [
+    "https://likee.video/@/"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Polywork",
+   "url": "https://www.polywork.com/{username}",
+   "category": "apps",
+   "rank": 94644,
+   "not_found_texts": [
+    ">404</h3>",
+    "ml-1",
+    "twitter:site",
+    "/users/sign_in",
+    "data-toggle="
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "webcamscenter.com",
+   "url": "https://webcamscenter.com/user/{username}",
+   "category": "discussion",
+   "rank": 94670,
+   "not_found_status": 404
+  },
+  {
+   "name": "SportsTracker",
+   "url": "https://www.sports-tracker.com/view_profile/{username}",
+   "category": "pt",
+   "rank": 97009,
+   "not_found_texts": [
+    "\"code\":\"404\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "bunq",
+   "url": "https://bunq.me/{username}",
+   "category": "finance",
+   "rank": 98583,
+   "not_found_status": 404
+  },
+  {
+   "name": "Trovo",
+   "url": "https://trovo.live/s/{username}/",
+   "category": "gaming",
+   "rank": 98820,
+   "not_found_texts": [
+    "Uh Ohhh..."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Tl",
+   "url": "https://tl.net/forum/profile.php?user={username}",
+   "category": "de",
+   "rank": 100313,
+   "not_found_status": 404
+  },
+  {
+   "name": "Movieforums",
+   "url": "https://www.movieforums.com/community/member.php?username={username}",
+   "category": "forum",
+   "rank": 100717,
+   "not_found_texts": [
+    "This user has not registered and therefore does not have a profile to view."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Crevado",
+   "url": "https://{username}.crevado.com",
+   "category": "art",
+   "rank": 101238,
+   "not_found_status": 404
+  },
+  {
+   "name": "Monkeytype",
+   "url": "https://monkeytype.com/profile/{username}",
+   "category": "apps",
+   "rank": 101897,
+   "not_found_status": 404
+  },
+  {
+   "name": "Mylot",
+   "url": "https://www.mylot.com/{username}",
+   "category": "forum",
+   "rank": 101976,
+   "not_found_status": 404
+  },
+  {
+   "name": "E621",
+   "url": "https://e621.net/users/{username}",
+   "category": "anime",
+   "rank": 102772,
+   "not_found_texts": [
+    "<title>  Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "dosgamesarchive.com",
+   "url": "https://www.dosgamesarchive.com/profile/{username}",
+   "category": "archive",
+   "rank": 103009,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gvectors",
+   "url": "https://gvectors.com/forum/profile/{username}/",
+   "category": "apps",
+   "rank": 103170,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gingerbread",
+   "url": "https://www.gingerbread.org.uk/members/{username}/",
+   "category": "gb",
+   "rank": 104557,
+   "not_found_status": 404
+  },
+  {
+   "name": "CashMe",
+   "url": "https://cash.me/${username}",
+   "category": "apps",
+   "rank": 106225,
+   "not_found_status": 404
+  },
+  {
+   "name": "neodb.social",
+   "url": "https://neodb.social/users/{username}",
+   "category": "hobby",
+   "rank": 107084,
+   "not_found_status": 404
+  },
+  {
+   "name": "Shazoo",
+   "url": "https://shazoo.ru/users/{username}",
+   "category": "gaming",
+   "rank": 108316,
+   "not_found_status": 404
+  },
+  {
+   "name": "Movescount",
+   "url": "http://www.movescount.com/en/members/{username}",
+   "category": "maps",
+   "rank": 108422,
+   "not_found_texts": [
+    "error=4&amp;"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "lionking.org",
+   "url": "https://lionking.org/~{username}/",
+   "category": "blog",
+   "rank": 109028,
+   "not_found_status": 404
+  },
+  {
+   "name": "lightstalking.com",
+   "url": "https://www.lightstalking.com/author/{username}/",
+   "category": "blog",
+   "rank": 109244,
+   "not_found_status": 404
+  },
+  {
+   "name": "IRC-Galleria",
+   "url": "https://irc-galleria.net/user/{username}",
+   "category": "fi",
+   "rank": 109436,
+   "not_found_texts": [
+    "Ei hakutuloksia"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Etxt",
+   "url": "https://www.etxt.ru/{username}.html",
+   "category": "freelance",
+   "rank": 110136,
+   "not_found_status": 404
+  },
+  {
+   "name": "Intigriti",
+   "url": "https://app.intigriti.com/profile/{username}",
+   "category": "hacking",
+   "rank": 110156,
+   "not_found_texts": [
+    "We didn't find what you're looking for"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "applefritter.com",
+   "url": "https://www.applefritter.com/users/{username}",
+   "category": "discussion",
+   "rank": 110212,
+   "not_found_status": 404
+  },
+  {
+   "name": "msx.org",
+   "url": "https://msx.org/users/{username}",
+   "category": "discussion",
+   "rank": 110777,
+   "not_found_status": 404
+  },
+  {
+   "name": "Tproger",
+   "url": "https://tproger.ru/author/{username}/",
+   "category": "coding",
+   "rank": 112016,
+   "not_found_texts": [
+    "<title>404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "7dach",
+   "url": "https://7dach.ru/profile/{username}",
+   "category": "hobby",
+   "rank": 113301,
+   "not_found_status": 404
+  },
+  {
+   "name": "det.social",
+   "url": "https://det.social/@{username}",
+   "category": "mastodon",
+   "rank": 115470,
+   "not_found_status": 404
+  },
+  {
+   "name": "bitpapa.com",
+   "url": "https://bitpapa.com/ru/user/{username}",
+   "category": "crypto",
+   "rank": 116710,
+   "not_found_texts": [
+    "/static/page-crash.svg"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Ruby China",
+   "url": "https://ruby-china.org/{username}",
+   "category": "cn",
+   "rank": 117311,
+   "not_found_status": 404
+  },
+  {
+   "name": "Weasyl",
+   "url": "https://www.weasyl.com/~{username}",
+   "category": "art",
+   "rank": 118991,
+   "not_found_status": 404
+  },
+  {
+   "name": "d3",
+   "url": "https://d3.ru/user/{username}/posts",
+   "category": "ru",
+   "rank": 119764,
+   "not_found_status": 404
+  },
+  {
+   "name": "YouNow",
+   "url": "https://www.younow.com/{username}/",
+   "category": "be",
+   "rank": 121444,
+   "not_found_texts": [
+    "No users found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "XGN",
+   "url": "https://www.xgn.nl/user/{username}",
+   "category": "gaming",
+   "rank": 122195,
+   "not_found_status": 404
+  },
+  {
+   "name": "Touristlink",
+   "url": "https://www.touristlink.com/user/{username}",
+   "category": "networking",
+   "rank": 122352,
+   "not_found_texts": [
+    "Members across the World"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "CapFriendly",
+   "url": "https://www.capfriendly.com/users/{username}",
+   "category": "ca",
+   "rank": 123050,
+   "not_found_texts": [
+    "<div class=\"err show p5\">No results found</div>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Nick-name.ru",
+   "url": "https://nick-name.ru/nickname/{username}/",
+   "category": "gaming",
+   "rank": 123974,
+   "not_found_status": 404
+  },
+  {
+   "name": "Fragment",
+   "url": "https://fragment.com/username/{username}",
+   "category": "crypto",
+   "rank": 124668,
+   "not_found_texts": [
+    "Available"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "usamimi.info",
+   "url": "https://usamimi.info/~{username}/",
+   "category": "blog",
+   "rank": 125156,
+   "not_found_status": 404
+  },
+  {
+   "name": "ikiwiki.info",
+   "url": "https://ikiwiki.info/users/{username}/",
+   "category": "coding",
+   "rank": 127937,
+   "not_found_status": 404
+  },
+  {
+   "name": "tilde.club",
+   "url": "https://tilde.club/~{username}",
+   "category": "hobby",
+   "rank": 130837,
+   "not_found_status": 404
+  },
+  {
+   "name": "physicsoverflow.org",
+   "url": "https://physicsoverflow.org/user/{username}",
+   "category": "discussion",
+   "rank": 130977,
+   "not_found_status": 404
+  },
+  {
+   "name": "Mama",
+   "url": "https://mama.ru/members/{username}",
+   "category": "parenting",
+   "rank": 131626,
+   "not_found_status": 404
+  },
+  {
+   "name": "GetMyUni",
+   "url": "https://www.getmyuni.com/user/{username}",
+   "category": "education",
+   "rank": 133011,
+   "not_found_texts": [
+    "Error 404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Old-games",
+   "url": "https://www.old-games.ru/forum/members/?username={username}",
+   "category": "gaming",
+   "rank": 133612,
+   "not_found_texts": [
+    "Указанный пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Nothing Community",
+   "url": "https://nothing.community/u/{username}",
+   "category": "design",
+   "rank": 140149,
+   "not_found_status": 404
+  },
+  {
+   "name": "Cifra Club",
+   "url": "https://cifraclub.com.br/{username}",
+   "category": "br",
+   "rank": 140637,
+   "not_found_status": 404
+  },
+  {
+   "name": "Clozemaster",
+   "url": "https://www.clozemaster.com/players/{username}",
+   "category": "education",
+   "rank": 140746,
+   "not_found_texts": [
+    "Oh no! Player not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Gamblejoe",
+   "url": "https://www.gamblejoe.com/profil/{username}/",
+   "category": "de",
+   "rank": 143687,
+   "not_found_status": 404
+  },
+  {
+   "name": "liveangarsk.ru",
+   "url": "https://liveangarsk.ru/users/{username}",
+   "category": "photo",
+   "rank": 147361,
+   "not_found_status": 404
+  },
+  {
+   "name": "Vsemayki",
+   "url": "https://www.vsemayki.ru/designer/{username}",
+   "category": "fashion",
+   "rank": 147557,
+   "not_found_texts": [
+    "404 Not Found",
+    "Запрашиваемая Вами страница не найдена"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "999.md",
+   "url": "https://999.md/ru/profile/{username}",
+   "category": "freelance",
+   "rank": 151485,
+   "not_found_status": 404
+  },
+  {
+   "name": "taittsuu.com",
+   "url": "https://taittsuu.com/users/{username}",
+   "category": "jp",
+   "rank": 151489,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hackthissite",
+   "url": "https://www.hackthissite.org/user/view/{username}",
+   "category": "education",
+   "rank": 153495,
+   "not_found_texts": [
+    "Cannot Retrieve Information For The Specified Username"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Modx_pro",
+   "url": "https://modx.pro/users/{username}",
+   "category": "coding",
+   "rank": 153894,
+   "not_found_status": 404
+  },
+  {
+   "name": "FreelanceJob",
+   "url": "https://www.freelancejob.ru/users/{username}/",
+   "category": "ru",
+   "rank": 155824,
+   "not_found_texts": [
+    "<h1>Ошибка 404</h1>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Beerintheevening",
+   "url": "http://www.beerintheevening.com/user_profile.shtml?username={username}",
+   "category": "gb",
+   "rank": 162283,
+   "not_found_texts": [
+    "User does not exist."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "friendica.world",
+   "url": "https://friendica.world/profile/{username}",
+   "category": "social",
+   "rank": 162588,
+   "not_found_status": 404
+  },
+  {
+   "name": "FortniteTracker",
+   "url": "https://fortnitetracker.com/profile/all/{username}",
+   "category": "gaming",
+   "rank": 163060,
+   "not_found_status": 404
+  },
+  {
+   "name": "1001tracklists",
+   "url": "https://www.1001tracklists.com/user/{username}/index.html",
+   "category": "music",
+   "rank": 166736,
+   "not_found_texts": [
+    "Sorry, the requested user is not valid!"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Kwejk",
+   "url": "https://kwejk.pl/uzytkownik/{username}#/tablica/",
+   "category": "pl",
+   "rank": 167082,
+   "not_found_status": 404
+  },
+  {
+   "name": "Livios",
+   "url": "https://www.livios.be/nl/forum/leden/{username}",
+   "category": "be",
+   "rank": 167899,
+   "not_found_status": 404
+  },
+  {
+   "name": "Forest",
+   "url": "https://forest.ru/forum/user/{username}/",
+   "category": "hobby",
+   "rank": 167973,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pronouns.page",
+   "url": "https://pronouns.page/@{username}",
+   "category": "social",
+   "rank": 168784,
+   "not_found_status": 404
+  },
+  {
+   "name": "superspl.at",
+   "url": "https://superspl.at/user/{username}",
+   "category": "general",
+   "rank": 169471,
+   "not_found_status": 404
+  },
+  {
+   "name": "ofb.net",
+   "url": "https://ofb.net/~{username}/",
+   "category": "blog",
+   "rank": 170657,
+   "not_found_status": 404
+  },
+  {
+   "name": "Au",
+   "url": "https://au.ru/user/{username}/",
+   "category": "freelance",
+   "rank": 171294,
+   "not_found_texts": [
+    "<title>Пользователь не найден</title"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "wordsmith.social",
+   "url": "https://wordsmith.social/{username}",
+   "category": "blog",
+   "rank": 175067,
+   "not_found_status": 404
+  },
+  {
+   "name": "tilvids.com",
+   "url": "https://tilvids.com/a/{username}",
+   "category": "streaming",
+   "rank": 177182,
+   "not_found_status": 404
+  },
+  {
+   "name": "Thebigboss",
+   "url": "http://thebigboss.org/author/{username}",
+   "category": "apps",
+   "rank": 180210,
+   "not_found_status": 404
+  },
+  {
+   "name": "Professionali",
+   "url": "https://professionali.ru/~{username}",
+   "category": "ru",
+   "rank": 181602,
+   "not_found_status": 404
+  },
+  {
+   "name": "Listography",
+   "url": "https://listography.com/{username}",
+   "category": "blog",
+   "rank": 181842,
+   "not_found_texts": [
+    "No such user."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "The AnswerBank",
+   "url": "https://www.theanswerbank.co.uk/members/{username}",
+   "category": "gb",
+   "rank": 181886,
+   "not_found_texts": [
+    "Welcome to the AnswerBank"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bdoutdoors",
+   "url": "https://www.bdoutdoors.com/forums/members/?username={username}",
+   "category": "us",
+   "rank": 182912,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "AjaxShowtime",
+   "url": "https://www.ajaxshowtime.com/user/{username}",
+   "category": "news",
+   "rank": 182999,
+   "not_found_status": 404
+  },
+  {
+   "name": "Shikimori",
+   "url": "https://shikimori.one/{username}",
+   "category": "anime",
+   "rank": 183771,
+   "not_found_status": 404
+  },
+  {
+   "name": "Liinks",
+   "url": "https://www.liinks.co/{username}",
+   "category": "apps",
+   "rank": 185056,
+   "not_found_texts": [
+    "_fs_namespace",
+    "CUSTOM_HOSTNAME"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Aminus3",
+   "url": "https://{username}.aminus3.com/",
+   "category": "art",
+   "rank": 187361,
+   "not_found_texts": [
+    "Expires",
+    "no-cache"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "eGPU",
+   "url": "https://egpu.io/forums/profile/{username}/",
+   "category": "forum",
+   "rank": 188322,
+   "not_found_status": 404
+  },
+  {
+   "name": "CNode.js",
+   "url": "https://cnodejs.org/user/{username}",
+   "category": "cn",
+   "rank": 190498,
+   "not_found_texts": [
+    "用户不存在"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Fluther",
+   "url": "https://www.fluther.com/users/{username}",
+   "category": "discussion",
+   "rank": 192055,
+   "not_found_status": 404
+  },
+  {
+   "name": "heroesworld.ru",
+   "url": "https://heroesworld.ru/user/{username}/",
+   "category": "forum",
+   "rank": 193905,
+   "not_found_status": 404
+  },
+  {
+   "name": "Sbazar.cz",
+   "url": "https://www.sbazar.cz/{username}",
+   "category": "cz",
+   "rank": 194304,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kosmetista",
+   "url": "https://kosmetista.ru/profile/{username}/",
+   "category": "ru",
+   "rank": 197894,
+   "not_found_texts": [
+    "Упс! Вот это поворот!"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pbnation",
+   "url": "https://www.pbnation.com/member.php?username={username}",
+   "category": "ca",
+   "rank": 198609,
+   "not_found_texts": [
+    "This user has not registered"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Jigidi",
+   "url": "https://www.jigidi.com/user/{username}",
+   "category": "hobby",
+   "rank": 199456,
+   "not_found_status": 404
+  },
+  {
+   "name": "Allhockey",
+   "url": "https://allhockey.ru/blog/{username}",
+   "category": "ru",
+   "rank": 200403,
+   "not_found_status": 404
+  },
+  {
+   "name": "piefed.world",
+   "url": "https://piefed.world/u/{username}",
+   "category": "discussion",
+   "rank": 200984,
+   "not_found_status": 404
+  },
+  {
+   "name": "hikr.org",
+   "url": "https://www.hikr.org/user/{username}/",
+   "category": "general",
+   "rank": 204094,
+   "not_found_status": 404
+  },
+  {
+   "name": "swebbtv.se",
+   "url": "https://swebbtv.se/a/{username}",
+   "category": "se",
+   "rank": 204102,
+   "not_found_status": 404
+  },
+  {
+   "name": "Postila",
+   "url": "https://postila.ru/{username}",
+   "category": "ru",
+   "rank": 205148,
+   "not_found_status": 404
+  },
+  {
+   "name": "kanzenshuu.com/forum",
+   "url": "https://www.kanzenshuu.com/forum/memberlist.php?mode=viewprofile&un={username}",
+   "category": "discussion",
+   "rank": 207708,
+   "not_found_status": 404
+  },
+  {
+   "name": "Vapenews",
+   "url": "https://vapenews.ru/profile/{username}",
+   "category": "ru",
+   "rank": 208187,
+   "not_found_texts": [
+    "Ошибка 404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Cloob",
+   "url": "https://www.cloob.com/name/{username}",
+   "category": "ir",
+   "rank": 208587,
+   "not_found_status": 404
+  },
+  {
+   "name": "oshwlab.com",
+   "url": "https://oshwlab.com/{username}",
+   "category": "design",
+   "rank": 209009,
+   "not_found_texts": [
+    "<body>",
+    "error-wrap",
+    "error-part",
+    "btn-blue",
+    "<title>error</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "mover.uz",
+   "url": "https://mover.uz/channel/{username}",
+   "category": "uz",
+   "rank": 209431,
+   "not_found_status": 404
+  },
+  {
+   "name": "DEFCAD",
+   "url": "https://defcad.com/users/{username}/",
+   "category": "3d",
+   "rank": 211339,
+   "not_found_status": 404
+  },
+  {
+   "name": "Showme",
+   "url": "https://www.showme.com/{username}",
+   "category": "apps",
+   "rank": 212359,
+   "not_found_status": 404
+  },
+  {
+   "name": "Lori",
+   "url": "https://lori.ru/{username}",
+   "category": "art",
+   "rank": 213812,
+   "not_found_status": 404
+  },
+  {
+   "name": "Stereo",
+   "url": "https://stereo.ru/users/@{username}",
+   "category": "music",
+   "rank": 213854,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pr0gramm",
+   "url": "https://pr0gramm.com/api/profile/info?name={username}",
+   "category": "de",
+   "rank": 215077,
+   "not_found_status": 404
+  },
+  {
+   "name": "Coddy",
+   "url": "https://coddy.tech/user/{username}",
+   "category": "coding",
+   "rank": 215614,
+   "not_found_texts": [
+    "404 - Page not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Fotothing",
+   "url": "http://www.fotothing.com/{username}/",
+   "category": "gaming",
+   "rank": 216255,
+   "not_found_texts": [
+    "<title>File Not Found</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Loveplanet",
+   "url": "https://loveplanet.ru/page/{username}",
+   "category": "dating",
+   "rank": 217930,
+   "not_found_texts": [
+    "Запрошенная вами страница не найдена.",
+    "Данные о выбранном пользователе не существуют",
+    "Information on selected user does not exist"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bikepost",
+   "url": "https://bikepost.ru/profile/{username}",
+   "category": "auto",
+   "rank": 219746,
+   "not_found_status": 404
+  },
+  {
+   "name": "pixey.org",
+   "url": "https://pixey.org/{username}",
+   "category": "photo",
+   "rank": 220081,
+   "not_found_status": 404
+  },
+  {
+   "name": "4stor",
+   "url": "https://4stor.ru/user/{username}",
+   "category": "hobby",
+   "rank": 223005,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pentester Lab",
+   "url": "https://pentesterlab.com/profile/{username}",
+   "category": "coding",
+   "rank": 224948,
+   "not_found_status": 404
+  },
+  {
+   "name": "Snooth",
+   "url": "https://www.snooth.com/author/{username}/",
+   "category": "business",
+   "rank": 225759,
+   "not_found_texts": [
+    "<title>Page not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "DefensiveCarry",
+   "url": "https://www.defensivecarry.com/members/?username={username}",
+   "category": "hobby",
+   "rank": 227766,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Chollometro",
+   "url": "https://www.chollometro.com/profile/{username}",
+   "category": "es",
+   "rank": 228859,
+   "not_found_status": 404
+  },
+  {
+   "name": "trump.wiki",
+   "url": "https://www.trump.wiki/User:{username}",
+   "category": "wiki",
+   "rank": 230943,
+   "not_found_status": 404
+  },
+  {
+   "name": "HSX",
+   "url": "https://www.hsx.com/profile/{username}",
+   "category": "finance",
+   "rank": 233798,
+   "not_found_texts": [
+    "reg-container"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Bobrdobr",
+   "url": "https://bobrdobr.ru/people/{username}/",
+   "category": "az",
+   "rank": 234669,
+   "not_found_texts": [
+    "Страница не найдена."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Blipfoto",
+   "url": "https://www.blipfoto.com/{username}",
+   "category": "gb",
+   "rank": 235440,
+   "not_found_texts": [
+    "<title>Your photo journal | Blipfoto</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "InDeLeiderstrui",
+   "url": "https://www.indeleiderstrui.nl/user/{username}",
+   "category": "news",
+   "rank": 241508,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hackenproof",
+   "url": "https://hackenproof.com/{username}",
+   "category": "ua",
+   "rank": 243108,
+   "not_found_texts": [
+    "Top hackers of"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Tellonym.me",
+   "url": "https://tellonym.me/{username}",
+   "category": "de",
+   "rank": 243708,
+   "not_found_status": 404
+  },
+  {
+   "name": "te4.org",
+   "url": "https://te4.org/users/{username}",
+   "category": "discussion",
+   "rank": 245696,
+   "not_found_status": 404
+  },
+  {
+   "name": "icrontic.com",
+   "url": "https://icrontic.com/profile/{username}",
+   "category": "discussion",
+   "rank": 246794,
+   "not_found_status": 404
+  },
+  {
+   "name": "Nitro Type",
+   "url": "https://www.nitrotype.com/racer/{username}",
+   "category": "gaming",
+   "rank": 249464,
+   "not_found_texts": [
+    "<title>Nitro Type | Competitive Typing Game | Race Your Friends</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "bg3.wiki",
+   "url": "https://bg3.wiki/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 255158,
+   "not_found_status": 404
+  },
+  {
+   "name": "kolektiva.media",
+   "url": "https://kolektiva.media/a/{username}",
+   "category": "streaming",
+   "rank": 259791,
+   "not_found_status": 404
+  },
+  {
+   "name": "spectra.video",
+   "url": "https://spectra.video/a/{username}",
+   "category": "streaming",
+   "rank": 260930,
+   "not_found_status": 404
+  },
+  {
+   "name": "SoylentNews",
+   "url": "https://soylentnews.org/~{username}",
+   "category": "us",
+   "rank": 261701,
+   "not_found_texts": [
+    "The user you requested does not exist, no matter how much you wish this might be the case."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "peertube.uno",
+   "url": "https://peertube.uno/a/{username}",
+   "category": "streaming",
+   "rank": 264387,
+   "not_found_status": 404
+  },
+  {
+   "name": "anvil.works",
+   "url": "https://anvil.works/forum/u/{username}",
+   "category": "coding",
+   "rank": 267676,
+   "not_found_status": 404
+  },
+  {
+   "name": "isuma.tv",
+   "url": "https://www.isuma.tv/members/{username}",
+   "category": "general",
+   "rank": 268970,
+   "not_found_status": 404
+  },
+  {
+   "name": "Proshkolu",
+   "url": "https://proshkolu.ru/user/{username}/",
+   "category": "ru",
+   "rank": 269333,
+   "not_found_texts": [
+    "Пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "diggita.com",
+   "url": "https://diggita.com/u/{username}",
+   "category": "discussion",
+   "rank": 275194,
+   "not_found_status": 404
+  },
+  {
+   "name": "Biketrials",
+   "url": "http://www.biketrials.ru/live/member.php?username={username}",
+   "category": "pk",
+   "rank": 276182,
+   "not_found_texts": [
+    "Пользователь не зарегистрирован и не имеет профиля для просмотра."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Niketalk",
+   "url": "https://niketalk.com/members/?username={username}",
+   "category": "fashion",
+   "rank": 276599,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "SchrijvenOnline",
+   "url": "https://schrijvenonline.org/gebruiker/{username}",
+   "category": "nl",
+   "rank": 276913,
+   "not_found_status": 404
+  },
+  {
+   "name": "mstdn.science",
+   "url": "https://mstdn.science/@{username}",
+   "category": "mastodon",
+   "rank": 277254,
+   "not_found_status": 404
+  },
+  {
+   "name": "piefed.zip",
+   "url": "https://piefed.zip/u/{username}",
+   "category": "discussion",
+   "rank": 280298,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hctorpedo",
+   "url": "http://hctorpedo.ru/user/{username}",
+   "category": "ru",
+   "rank": 280327,
+   "not_found_status": 404
+  },
+  {
+   "name": "Avtomarket",
+   "url": "https://avtomarket.ru/u/{username}/",
+   "category": "auto",
+   "rank": 280487,
+   "not_found_texts": [
+    "Такой пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "privetsochi.ru",
+   "url": "https://privetsochi.ru/profile/{username}/",
+   "category": "discussion",
+   "rank": 281179,
+   "not_found_status": 404
+  },
+  {
+   "name": "Thefirearmsforum",
+   "url": "https://www.thefirearmsforum.com/members/?username={username}",
+   "category": "forum",
+   "rank": 281720,
+   "not_found_texts": [
+    "The specified member cannot be found. Please enter a member's entire name."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Shophelp",
+   "url": "https://shophelp.ru/profile/{username}",
+   "category": "fashion",
+   "rank": 282939,
+   "not_found_status": 404
+  },
+  {
+   "name": "BeerMoneyForum",
+   "url": "https://www.beermoneyforum.com/members/?username={username}",
+   "category": "business",
+   "rank": 283673,
+   "not_found_texts": [
+    "The specified member cannot be found."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pepper PL",
+   "url": "https://www.pepper.pl/profile/{username}",
+   "category": "pl",
+   "rank": 284906,
+   "not_found_status": 404
+  },
+  {
+   "name": "tinkerine.com",
+   "url": "https://tinkerine.com/user/{username}",
+   "category": "discussion",
+   "rank": 284978,
+   "not_found_status": 404
+  },
+  {
+   "name": "VideogameGeek",
+   "url": "https://videogamegeek.com/user/{username}",
+   "category": "gaming",
+   "rank": 290793,
+   "not_found_texts": [
+    "User does not exist"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "33bru",
+   "url": "http://{username}.33bru.com/",
+   "category": "ru",
+   "rank": 291714,
+   "not_found_texts": [
+    "Извините, такого пользователя не существует"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Proglib",
+   "url": "https://proglib.io/u/{username}/posts",
+   "category": "coding",
+   "rank": 294869,
+   "not_found_status": 404
+  },
+  {
+   "name": "nightbot",
+   "url": "https://nightbot.tv/t/{username}/commands",
+   "category": "jp",
+   "rank": 297361,
+   "not_found_status": 404
+  },
+  {
+   "name": "DMOJ",
+   "url": "https://dmoj.ca/user/{username}",
+   "category": "ca",
+   "rank": 298460,
+   "not_found_texts": [
+    "No such user"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Truesteamachievements",
+   "url": "https://truesteamachievements.com/gamer/{username}",
+   "category": "az",
+   "rank": 300191,
+   "not_found_status": 404
+  },
+  {
+   "name": "Sysadmins",
+   "url": "https://sysadmins.ru/member{username}.html",
+   "category": "forum",
+   "rank": 301563,
+   "not_found_texts": [
+    "Could not obtain user posts information"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Plug.DJ",
+   "url": "https://plug.dj/@/{username}",
+   "category": "music",
+   "rank": 302508,
+   "not_found_status": 404
+  },
+  {
+   "name": "Rusfishing",
+   "url": "https://www.rusfishing.ru/forum/members/?username={username}",
+   "category": "hobby",
+   "rank": 305149,
+   "not_found_texts": [
+    "Указанный пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "multi.fi",
+   "url": "https://multi.fi/~{username}/",
+   "category": "blog",
+   "rank": 308684,
+   "not_found_status": 404
+  },
+  {
+   "name": "Spells8",
+   "url": "https://forum.spells8.com/u/{username}",
+   "category": "education",
+   "rank": 308796,
+   "not_found_status": 404
+  },
+  {
+   "name": "Promodescuentos",
+   "url": "https://www.promodescuentos.com/profile/{username}",
+   "category": "mx",
+   "rank": 310229,
+   "not_found_status": 404
+  },
+  {
+   "name": "arabeyes.org",
+   "url": "https://www.arabeyes.org/User:{username}",
+   "category": "coding",
+   "rank": 316497,
+   "not_found_status": 404
+  },
+  {
+   "name": "drupal.ru",
+   "url": "https://drupal.ru/username/{username}",
+   "category": "coding",
+   "rank": 316892,
+   "not_found_texts": [
+    "Страница не найдена - 404"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "outof.games",
+   "url": "https://outof.games/members/{username}/",
+   "category": "general",
+   "rank": 317075,
+   "not_found_status": 404
+  },
+  {
+   "name": "Piccsy",
+   "url": "http://{username}.piccsy.com/",
+   "category": "art",
+   "rank": 318651,
+   "not_found_texts": [
+    "my-modal",
+    "Looks like you're a little lost."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "peertube.wtf",
+   "url": "https://peertube.wtf/a/{username}",
+   "category": "streaming",
+   "rank": 319455,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pepper",
+   "url": "https://www.pepper.ru/profile/{username}",
+   "category": "ru",
+   "rank": 319690,
+   "not_found_status": 404
+  },
+  {
+   "name": "quokk.au",
+   "url": "https://quokk.au/u/{username}",
+   "category": "au",
+   "rank": 322306,
+   "not_found_status": 404
+  },
+  {
+   "name": "instantcms.ru",
+   "url": "https://instantcms.ru/users/{username}",
+   "category": "coding",
+   "rank": 322770,
+   "not_found_status": 404
+  },
+  {
+   "name": "House-Mixes.com",
+   "url": "https://www.house-mixes.com/profile/{username}",
+   "category": "ir",
+   "rank": 325111,
+   "not_found_status": 404
+  },
+  {
+   "name": "piefed.ca",
+   "url": "https://piefed.ca/u/{username}",
+   "category": "ca",
+   "rank": 326031,
+   "not_found_status": 404
+  },
+  {
+   "name": "ngl.link",
+   "url": "https://ngl.link/{username}",
+   "category": "messaging",
+   "rank": 326425,
+   "not_found_texts": [
+    "Could not find user"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "granotas.net",
+   "url": "https://granotas.net/user/{username}",
+   "category": "discussion",
+   "rank": 327240,
+   "not_found_status": 404
+  },
+  {
+   "name": "Preisjaeger",
+   "url": "https://www.preisjaeger.at/profile/{username}",
+   "category": "at",
+   "rank": 328835,
+   "not_found_status": 404
+  },
+  {
+   "name": "codesaya.com",
+   "url": "https://codesaya.com/u/{username}/",
+   "category": "tech",
+   "rank": 329444,
+   "not_found_status": 404
+  },
+  {
+   "name": "feddit.online",
+   "url": "https://feddit.online/u/{username}",
+   "category": "discussion",
+   "rank": 329850,
+   "not_found_status": 404
+  },
+  {
+   "name": "mywishboard.com",
+   "url": "https://mywishboard.com/@{username}",
+   "category": "shopping",
+   "rank": 335081,
+   "not_found_texts": [
+    "This page could not be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "CSSBattle",
+   "url": "https://cssbattle.dev/player/{username}",
+   "category": "coding",
+   "rank": 335190,
+   "not_found_texts": [
+    "\"player\":null"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Queer",
+   "url": "https://queer.pl/user/{username}",
+   "category": "pl",
+   "rank": 335561,
+   "not_found_status": 404
+  },
+  {
+   "name": "poliverso.org",
+   "url": "https://poliverso.org/profile/{username}",
+   "category": "social",
+   "rank": 339647,
+   "not_found_status": 404
+  },
+  {
+   "name": "Islive",
+   "url": "https://www.islive.nl/profile/{username}",
+   "category": "nl",
+   "rank": 343694,
+   "not_found_status": 404
+  },
+  {
+   "name": "libertycity.ru",
+   "url": "https://libertycity.ru/user/{username}/",
+   "category": "discussion",
+   "rank": 347639,
+   "not_found_status": 404
+  },
+  {
+   "name": "paperjale.eus",
+   "url": "https://paperjale.eus/user/{username}",
+   "category": "books",
+   "rank": 349562,
+   "not_found_status": 404
+  },
+  {
+   "name": "Voicesevas",
+   "url": "https://voicesevas.ru/user/{username}/",
+   "category": "news",
+   "rank": 349728,
+   "not_found_status": 404
+  },
+  {
+   "name": "metapixl.com",
+   "url": "https://metapixl.com/{username}",
+   "category": "photo",
+   "rank": 349842,
+   "not_found_status": 404
+  },
+  {
+   "name": "TamTam",
+   "url": "https://tamtam.chat/{username}",
+   "category": "ru",
+   "rank": 349883,
+   "not_found_texts": [
+    "Pv3WuoqzAb05NxqHCgZ29Z2jmQ"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Magix",
+   "url": "https://www.magix.info/us/users/profile/{username}/",
+   "category": "de",
+   "rank": 351125,
+   "not_found_texts": [
+    "(404 - Page not found.)"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Gpodder",
+   "url": "https://gpodder.net/user/{username}",
+   "category": "apps",
+   "rank": 353586,
+   "not_found_status": 404
+  },
+  {
+   "name": "Prosvetlenie",
+   "url": "http://www.prosvetlenie.org/forum/members/?username={username}",
+   "category": "kg",
+   "rank": 355152,
+   "not_found_texts": [
+    "Указанный пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Clapper",
+   "url": "https://clapperapp.com/{username}",
+   "category": "messaging",
+   "rank": 359517,
+   "not_found_status": 404
+  },
+  {
+   "name": "F1Maximaal",
+   "url": "https://www.f1maximaal.nl/user/{username}",
+   "category": "news",
+   "rank": 361044,
+   "not_found_status": 404
+  },
+  {
+   "name": "Reislogger",
+   "url": "https://{username}.reislogger.nl/",
+   "category": "blog",
+   "rank": 361672,
+   "not_found_status": 404
+  },
+  {
+   "name": "brogue.wiki",
+   "url": "https://brogue.wiki/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 362795,
+   "not_found_status": 404
+  },
+  {
+   "name": "Planetaexcel",
+   "url": "https://www.planetaexcel.ru/forum/index.php?PAGE_NAME=profile_view&UID={username}",
+   "category": "ru",
+   "rank": 362881,
+   "not_found_status": 404
+  },
+  {
+   "name": "www.kicksecure.com",
+   "url": "https://www.kicksecure.com/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 363944,
+   "not_found_status": 404
+  },
+  {
+   "name": "fotofed.nl",
+   "url": "https://fotofed.nl/{username}",
+   "category": "nl",
+   "rank": 366340,
+   "not_found_status": 404
+  },
+  {
+   "name": "Autolada",
+   "url": "https://www.autolada.ru/profile.php?mode=viewprofile&u={username}",
+   "category": "auto",
+   "rank": 368758,
+   "not_found_texts": [
+    "<title> :: AUTOLADA.RU"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "loma.ml",
+   "url": "https://loma.ml/profile/{username}",
+   "category": "blog",
+   "rank": 370032,
+   "not_found_status": 404
+  },
+  {
+   "name": "md",
+   "url": "https://forum.md/ru/users/{username}",
+   "category": "forum",
+   "rank": 370621,
+   "not_found_texts": [
+    "404 - Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Dissenter",
+   "url": "https://dissenter.com/user/{username}",
+   "category": "us",
+   "rank": 371059,
+   "not_found_status": 404
+  },
+  {
+   "name": "freimaurer-wiki.de",
+   "url": "https://freimaurer-wiki.de/index.php?title=User:{username}",
+   "category": "de",
+   "rank": 374623,
+   "not_found_status": 404
+  },
+  {
+   "name": "Firearmstalk",
+   "url": "https://www.firearmstalk.com/members/?username={username}",
+   "category": "firearms",
+   "rank": 376431,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "desmotivaciones.es",
+   "url": "https://desmotivaciones.es/u/{username}",
+   "category": "es",
+   "rank": 376500,
+   "not_found_status": 404
+  },
+  {
+   "name": "21buttons",
+   "url": "https://www.21buttons.com/buttoner/{username}",
+   "category": "es",
+   "rank": 379171,
+   "not_found_texts": [
+    "not-found__main"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Italia",
+   "url": "http://italia-ru.com/users/{username}",
+   "category": "it",
+   "rank": 380694,
+   "not_found_status": 404
+  },
+  {
+   "name": "generasia.com",
+   "url": "https://www.generasia.com/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 382053,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gps-data-team",
+   "url": "https://www.gps-data-team.com/pda-gps-navigation/profile.php?mode=viewprofile&u={username}",
+   "category": "discussion",
+   "rank": 382740,
+   "not_found_texts": [
+    "<title></title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Soberu",
+   "url": "https://yasobe.ru/na/{username}",
+   "category": "ru",
+   "rank": 382834,
+   "not_found_status": 404
+  },
+  {
+   "name": "Imood",
+   "url": "https://www.imood.com/users/{username}",
+   "category": "blog",
+   "rank": 382848,
+   "not_found_status": 404
+  },
+  {
+   "name": "Elakiri",
+   "url": "https://elakiri.com/members/?username={username}",
+   "category": "lk",
+   "rank": 392155,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Countable",
+   "url": "https://www.countable.us/{username}",
+   "category": "us",
+   "rank": 392424,
+   "not_found_status": 404
+  },
+  {
+   "name": "anarchist.nexus",
+   "url": "https://anarchist.nexus/u/{username}",
+   "category": "discussion",
+   "rank": 395490,
+   "not_found_status": 404
+  },
+  {
+   "name": "fedinsfw.app",
+   "url": "https://fedinsfw.app/u/{username}",
+   "category": "discussion",
+   "rank": 404230,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kuharka",
+   "url": "https://www.kuharka.ru/members/{username}",
+   "category": "cooking",
+   "rank": 409402,
+   "not_found_texts": [
+    "Указанный пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "IDLProcycling",
+   "url": "https://www.idlprocycling.com/user/{username}",
+   "category": "news",
+   "rank": 411130,
+   "not_found_status": 404
+  },
+  {
+   "name": "Nixp",
+   "url": "https://www.nixp.ru/user/{username}",
+   "category": "ru",
+   "rank": 411509,
+   "not_found_status": 404
+  },
+  {
+   "name": "ovinnederland.nl",
+   "url": "https://ovinnederland.nl/memberlist.php?mode=viewprofile&un={username}",
+   "category": "forum",
+   "rank": 412077,
+   "not_found_status": 404
+  },
+  {
+   "name": "fronteers.nl",
+   "url": "https://www.fronteers.nl/nl/leden/{username}/",
+   "category": "coding",
+   "rank": 413556,
+   "not_found_status": 404
+  },
+  {
+   "name": "Lolchess",
+   "url": "https://lolchess.gg/profile/na/{username}",
+   "category": "gaming",
+   "rank": 414532,
+   "not_found_texts": [
+    "No search results"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "catodon.rocks",
+   "url": "https://catodon.rocks/@{username}",
+   "category": "social",
+   "rank": 416299,
+   "not_found_status": 404
+  },
+  {
+   "name": "Megane2",
+   "url": "https://megane2.ru/forum/members/?username={username}",
+   "category": "auto",
+   "rank": 416609,
+   "not_found_texts": [
+    "Указанный пользователь не найден. Пожалуйста, введите другое имя."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Qbn",
+   "url": "https://www.qbn.com/{username}",
+   "category": "design",
+   "rank": 418939,
+   "not_found_status": 404
+  },
+  {
+   "name": "breakintochat.com",
+   "url": "https://breakintochat.com/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 423275,
+   "not_found_status": 404
+  },
+  {
+   "name": "squeet.me",
+   "url": "https://squeet.me/profile/{username}",
+   "category": "social",
+   "rank": 424791,
+   "not_found_status": 404
+  },
+  {
+   "name": "Arsenal-mania",
+   "url": "https://arsenal-mania.com/forum/members/?username={username}",
+   "category": "forum",
+   "rank": 425724,
+   "not_found_texts": [
+    "The specified member cannot be found. Please enter a member's entire name."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "labyrinth.zone",
+   "url": "https://labyrinth.zone/users/{username}",
+   "category": "social",
+   "rank": 427643,
+   "not_found_status": 404
+  },
+  {
+   "name": "ModLand",
+   "url": "https://www.modland.net/user/{username}",
+   "category": "gaming",
+   "rank": 431731,
+   "not_found_status": 404
+  },
+  {
+   "name": "Autokadabra",
+   "url": "https://autokadabra.ru/users/{username}",
+   "category": "auto",
+   "rank": 433984,
+   "not_found_status": 404
+  },
+  {
+   "name": "ottawa.place",
+   "url": "https://ottawa.place/@{username}",
+   "category": "ca",
+   "rank": 435262,
+   "not_found_status": 404
+  },
+  {
+   "name": "tieteentermipankki.fi",
+   "url": "https://tieteentermipankki.fi/wiki/User:{username}",
+   "category": "fi",
+   "rank": 436369,
+   "not_found_status": 404
+  },
+  {
+   "name": "retrofed.com",
+   "url": "https://retrofed.com/u/{username}",
+   "category": "discussion",
+   "rank": 436773,
+   "not_found_status": 404
+  },
+  {
+   "name": "stepmodifications.org",
+   "url": "https://stepmodifications.org/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 438495,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pyha",
+   "url": "https://pyha.ru/users/{username}",
+   "category": "gambling",
+   "rank": 445197,
+   "not_found_status": 404
+  },
+  {
+   "name": "clip.place",
+   "url": "https://clip.place/a/{username}",
+   "category": "streaming",
+   "rank": 446094,
+   "not_found_status": 404
+  },
+  {
+   "name": "Wolpy",
+   "url": "https://wolpy.com/{username}/profile",
+   "category": "social",
+   "rank": 446689,
+   "not_found_status": 404
+  },
+  {
+   "name": "AppsTorrent",
+   "url": "https://appstorrent.ru/user/{username}/",
+   "category": "sharing",
+   "rank": 448677,
+   "not_found_status": 404
+  },
+  {
+   "name": "Warframe Market",
+   "url": "https://warframe.market/profile/{username}",
+   "category": "gaming",
+   "rank": 451232,
+   "not_found_status": 404
+  },
+  {
+   "name": "gta.wiki",
+   "url": "https://gta.wiki/User:{username}",
+   "category": "wiki",
+   "rank": 451240,
+   "not_found_status": 404
+  },
+  {
+   "name": "homsk.com",
+   "url": "https://homsk.com/profile/{username}",
+   "category": "ru",
+   "rank": 451989,
+   "not_found_texts": [
+    "404 - Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "kochwiki.org",
+   "url": "https://kochwiki.org/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 454605,
+   "not_found_status": 404
+  },
+  {
+   "name": "Chan4chan",
+   "url": "http://chan4chan.com/profile/{username}",
+   "category": "hu",
+   "rank": 459294,
+   "not_found_texts": [
+    "<title>Log in - Chan4Chan</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "urusai.social",
+   "url": "https://urusai.social/@{username}",
+   "category": "mastodon",
+   "rank": 459389,
+   "not_found_status": 404
+  },
+  {
+   "name": "venera.social",
+   "url": "https://venera.social/profile/{username}",
+   "category": "social",
+   "rank": 471507,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hey",
+   "url": "https://hey.xyz/u/{username}",
+   "category": "crypto",
+   "rank": 473560,
+   "not_found_texts": [
+    "\"account\":null"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Zagony",
+   "url": "https://zagony.ru/user/{username}/",
+   "category": "ru",
+   "rank": 476536,
+   "not_found_texts": [
+    "Пользователь с таким именем не найден."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "peertube.stream",
+   "url": "https://peertube.stream/a/{username}",
+   "category": "streaming",
+   "rank": 476682,
+   "not_found_status": 404
+  },
+  {
+   "name": "remix64.com",
+   "url": "https://remix64.com/member/{username}/",
+   "category": "discussion",
+   "rank": 481906,
+   "not_found_status": 404
+  },
+  {
+   "name": "bierista.nl",
+   "url": "https://bierista.nl/profiles/{username}",
+   "category": "education",
+   "rank": 485470,
+   "not_found_texts": [
+    "bieropleiding van NL"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "hunting",
+   "url": "https://www.hunting.ru/forum/members/?username={username}",
+   "category": "forum",
+   "rank": 485836,
+   "not_found_texts": [
+    "Указанный пользователь не найден. Пожалуйста, введите другое имя."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "devs.live",
+   "url": "https://devs.live/users/{username}",
+   "category": "social",
+   "rank": 487053,
+   "not_found_status": 404
+  },
+  {
+   "name": "nin.wiki",
+   "url": "https://www.nin.wiki/User:{username}",
+   "category": "wiki",
+   "rank": 487375,
+   "not_found_status": 404
+  },
+  {
+   "name": "Cyber Defenders",
+   "url": "https://cyberdefenders.org/p/{username}",
+   "category": "education",
+   "rank": 492743,
+   "not_found_status": 404
+  },
+  {
+   "name": "lrepacks.net",
+   "url": "https://lrepacks.net/user/{username}/",
+   "category": "apps",
+   "rank": 496250,
+   "not_found_status": 404
+  },
+  {
+   "name": "rimworldwiki.com",
+   "url": "https://rimworldwiki.com/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 496991,
+   "not_found_status": 404
+  },
+  {
+   "name": "TurPravda",
+   "url": "https://www.turpravda.com/profile/{username}",
+   "category": "travel",
+   "rank": 497629,
+   "not_found_texts": [
+    "Title",
+    "Shortcut Icon",
+    "submit"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "tubefree.org",
+   "url": "https://tubefree.org/a/{username}",
+   "category": "streaming",
+   "rank": 502076,
+   "not_found_status": 404
+  },
+  {
+   "name": "donotsta.re",
+   "url": "https://donotsta.re/users/{username}",
+   "category": "social",
+   "rank": 504202,
+   "not_found_status": 404
+  },
+  {
+   "name": "Thelion",
+   "url": "http://www.thelion.com/bin/profile.cgi?c=s&ru_name={username}",
+   "category": "blog",
+   "rank": 504802,
+   "not_found_texts": [
+    "We are sorry but the following error has occurred."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "incels.wiki",
+   "url": "https://incels.wiki/w/User:{username}",
+   "category": "wiki",
+   "rank": 505285,
+   "not_found_status": 404
+  },
+  {
+   "name": "dolap",
+   "url": "https://dolap.com/profil/{username}",
+   "category": "shopping",
+   "rank": 508193,
+   "not_found_texts": [
+    "role="
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "toobnix.org",
+   "url": "https://toobnix.org/a/{username}",
+   "category": "streaming",
+   "rank": 510536,
+   "not_found_status": 404
+  },
+  {
+   "name": "www.marykay.ru",
+   "url": "https://www.marykay.ru/{username}",
+   "category": "fashion",
+   "rank": 511736,
+   "not_found_texts": [
+    "errorPage"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Omoimot",
+   "url": "https://omoimot.ru/users/{username}",
+   "category": "auto",
+   "rank": 512231,
+   "not_found_status": 404
+  },
+  {
+   "name": "XShaker",
+   "url": "https://www.xshaker.net/{username}.html",
+   "category": "forum",
+   "rank": 513147,
+   "not_found_texts": [
+    "/tube/txxxtv.html"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "gbf.wiki",
+   "url": "https://gbf.wiki/User:{username}",
+   "category": "wiki",
+   "rank": 516287,
+   "not_found_status": 404
+  },
+  {
+   "name": "stripchat.global",
+   "url": "https://stripchat.global/{username}",
+   "category": "dating",
+   "rank": 517784,
+   "not_found_texts": [
+    "<div class=\"text-wrapper\">404</div>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "feddit.fr",
+   "url": "https://feddit.fr/u/{username}",
+   "category": "discussion",
+   "rank": 519329,
+   "not_found_status": 404
+  },
+  {
+   "name": "adybov.ru/forum",
+   "url": "https://adybov.ru/forum/memberlist.php?mode=viewprofile&un={username}",
+   "category": "discussion",
+   "rank": 521471,
+   "not_found_status": 404
+  },
+  {
+   "name": "pkgbuild.com",
+   "url": "https://pkgbuild.com/~{username}/",
+   "category": "blog",
+   "rank": 521558,
+   "not_found_status": 404
+  },
+  {
+   "name": "chinwag.org",
+   "url": "https://chinwag.org/@{username}",
+   "category": "mastodon",
+   "rank": 526023,
+   "not_found_status": 404
+  },
+  {
+   "name": "Newreporter",
+   "url": "https://newreporter.org/author/{username}/",
+   "category": "ru",
+   "rank": 526873,
+   "not_found_status": 404
+  },
+  {
+   "name": "ben10club.org",
+   "url": "https://ben10club.org/user/{username}",
+   "category": "discussion",
+   "rank": 527207,
+   "not_found_status": 404
+  },
+  {
+   "name": "Aqa",
+   "url": "https://www.aqa.ru/forum/member.php?action=viewpro&member={username}",
+   "category": "hobby",
+   "rank": 527465,
+   "not_found_texts": [
+    "Пользователь не выбран"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "impdb.org",
+   "url": "https://impdb.org/index.php?title=User:{username}",
+   "category": "wiki",
+   "rank": 527896,
+   "not_found_status": 404
+  },
+  {
+   "name": "Realmeye",
+   "url": "https://www.realmeye.com/player/{username}",
+   "category": "gaming",
+   "rank": 529387,
+   "not_found_texts": [
+    "Sorry, but we either:"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Realmeye-graveyard",
+   "url": "https://www.realmeye.com/graveyard-of-player/{username}",
+   "category": "gaming",
+   "rank": 529387,
+   "not_found_texts": [
+    "player-not-found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Webcamsex.nl",
+   "url": "https://www.webcamsex.nl/nl/profiel/{username}/",
+   "category": "nl",
+   "rank": 530415,
+   "not_found_status": 404
+  },
+  {
+   "name": "iceshrimp.dev",
+   "url": "https://iceshrimp.dev/{username}",
+   "category": "coding",
+   "rank": 530611,
+   "not_found_status": 404
+  },
+  {
+   "name": "Gays",
+   "url": "https://www.gays.com/p/{username}/",
+   "category": "dating",
+   "rank": 540925,
+   "not_found_status": 404
+  },
+  {
+   "name": "fediverse.tv",
+   "url": "https://fediverse.tv/a/{username}",
+   "category": "streaming",
+   "rank": 542489,
+   "not_found_status": 404
+  },
+  {
+   "name": "tankie.tube",
+   "url": "https://tankie.tube/a/{username}",
+   "category": "streaming",
+   "rank": 547388,
+   "not_found_status": 404
+  },
+  {
+   "name": "Rusarmy",
+   "url": "https://www.rusarmy.com/forum/members/?username={username}",
+   "category": "military",
+   "rank": 548713,
+   "not_found_texts": [
+    "Указанный пользователь не найден. Пожалуйста, введите другое имя."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "zalicz.net",
+   "url": "https://zalicz.net/user/{username}",
+   "category": "discussion",
+   "rank": 548792,
+   "not_found_status": 404
+  },
+  {
+   "name": "Dating.Ru",
+   "url": "http://dating.ru/{username}",
+   "category": "dating",
+   "rank": 549644,
+   "not_found_status": 404
+  },
+  {
+   "name": "ciberlandia.pt",
+   "url": "https://ciberlandia.pt/@{username}",
+   "category": "mastodon",
+   "rank": 549855,
+   "not_found_status": 404
+  },
+  {
+   "name": "IssueHunt",
+   "url": "https://issuehunt.io/u/{username}",
+   "category": "dz",
+   "rank": 550517,
+   "not_found_texts": [
+    "The user does not exist."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "mindlessselfindulgence.com/board",
+   "url": "https://mindlessselfindulgence.com/members/{username}/",
+   "category": "general",
+   "rank": 552276,
+   "not_found_status": 404
+  },
+  {
+   "name": "Cad",
+   "url": "https://cad.ru/ru/forum/index.php?PAGE_NAME=profile_view&UID={username}",
+   "category": "ru",
+   "rank": 554254,
+   "not_found_texts": [
+    "<title>Форум</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "emgu.com",
+   "url": "https://emgu.com/wiki/index.php?title=User:{username}",
+   "category": "wiki",
+   "rank": 554553,
+   "not_found_status": 404
+  },
+  {
+   "name": "kavitakosh.org",
+   "url": "https://kavitakosh.org/kk/User:{username}",
+   "category": "wiki",
+   "rank": 555991,
+   "not_found_texts": [
+    "\"missing\":",
+    "\"invalid\":"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "wiki-brest.net",
+   "url": "http://www.wiki-brest.net/index.php/User:{username}",
+   "category": "wiki",
+   "rank": 556473,
+   "not_found_status": 404
+  },
+  {
+   "name": "pirati.ca",
+   "url": "https://pirati.ca/profile/{username}",
+   "category": "ca",
+   "rank": 557749,
+   "not_found_status": 404
+  },
+  {
+   "name": "hollowknight.wiki",
+   "url": "https://hollowknight.wiki/w/User:{username}",
+   "category": "wiki",
+   "rank": 563917,
+   "not_found_status": 404
+  },
+  {
+   "name": "tardigram.com",
+   "url": "https://tardigram.com/u/{username}",
+   "category": "discussion",
+   "rank": 568595,
+   "not_found_status": 404
+  },
+  {
+   "name": "pensionerka.com",
+   "url": "https://pensionerka.com/users/{username}",
+   "category": "discussion",
+   "rank": 582219,
+   "not_found_status": 404
+  },
+  {
+   "name": "Kashalot",
+   "url": "https://kashalot.com/users/{username}/",
+   "category": "ua",
+   "rank": 582237,
+   "not_found_status": 404
+  },
+  {
+   "name": "outerheaven.club",
+   "url": "https://outerheaven.club/users/{username}",
+   "category": "social",
+   "rank": 586076,
+   "not_found_status": 404
+  },
+  {
+   "name": "Angara",
+   "url": "https://angara.net/user/{username}",
+   "category": "ru",
+   "rank": 587194,
+   "not_found_status": 404
+  },
+  {
+   "name": "indymotion.fr",
+   "url": "https://indymotion.fr/a/{username}",
+   "category": "fr",
+   "rank": 589782,
+   "not_found_status": 404
+  },
+  {
+   "name": "fair.tube",
+   "url": "https://fair.tube/a/{username}",
+   "category": "streaming",
+   "rank": 591043,
+   "not_found_status": 404
+  },
+  {
+   "name": "Escapetalk",
+   "url": "https://escapetalk.nl/profiel/{username}",
+   "category": "hobby",
+   "rank": 596823,
+   "not_found_status": 404
+  },
+  {
+   "name": "Serveradmin",
+   "url": "https://serveradmin.ru/author/{username}",
+   "category": "blog",
+   "rank": 597216,
+   "not_found_texts": [
+    "Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "shitposter.world",
+   "url": "https://shitposter.world/users/{username}",
+   "category": "social",
+   "rank": 597810,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pychess",
+   "url": "https://www.pychess.org/@/{username}",
+   "category": "gaming",
+   "rank": 597958,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pinme",
+   "url": "https://www.pinme.ru/u/{username}/",
+   "category": "art",
+   "rank": 598711,
+   "not_found_status": 404
+  },
+  {
+   "name": "shaiba.kz",
+   "url": "https://shaiba.kz/user/profile/{username}",
+   "category": "discussion",
+   "rank": 603402,
+   "not_found_status": 404
+  },
+  {
+   "name": "Mactalk",
+   "url": "http://www.mactalk.com.au/member.php?username={username}",
+   "category": "au",
+   "rank": 604158,
+   "not_found_texts": [
+    "<title>MacTalk</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "yamaya.ru",
+   "url": "https://yamaya.ru/profile/?{username}",
+   "category": "ru",
+   "rank": 604400,
+   "not_found_texts": [
+    "<h1 class=\"zzz\"></h1>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Prokoni",
+   "url": "https://www.prokoni.ru/forum/members/?username={username}",
+   "category": "ru",
+   "rank": 605755,
+   "not_found_texts": [
+    "Указанный пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "FR-Fans",
+   "url": "https://www.fr-fans.nl/profiel/{username}",
+   "category": "news",
+   "rank": 607037,
+   "not_found_status": 404
+  },
+  {
+   "name": "donate.stream",
+   "url": "https://donate.stream/{username}",
+   "category": "finance",
+   "rank": 607210,
+   "not_found_status": 404
+  },
+  {
+   "name": "All Things Worn",
+   "url": "https://www.allthingsworn.com/profile/{username}",
+   "category": "classified",
+   "rank": 607726,
+   "not_found_texts": [
+    "Sell Used Panties"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "kubuckets.com",
+   "url": "https://kubuckets.com/user/{username}",
+   "category": "discussion",
+   "rank": 609148,
+   "not_found_status": 404
+  },
+  {
+   "name": "lada-largus.com",
+   "url": "http://www.lada-largus.com/users/{username}",
+   "category": "auto",
+   "rank": 612329,
+   "not_found_status": 404
+  },
+  {
+   "name": "steampunker.ru",
+   "url": "https://steampunker.ru/profile/{username}/",
+   "category": "hobby",
+   "rank": 616088,
+   "not_found_status": 404
+  },
+  {
+   "name": "xgm.guru",
+   "url": "https://xgm.guru/user/{username}",
+   "category": "forum",
+   "rank": 616228,
+   "not_found_texts": [
+    "Авторизация"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "AudioZ",
+   "url": "https://audioz.download/user/{username}/",
+   "category": "music",
+   "rank": 628478,
+   "not_found_status": 404
+  },
+  {
+   "name": "Playlists",
+   "url": "https://playlists.net/members/{username}",
+   "category": "music",
+   "rank": 634151,
+   "not_found_texts": [
+    "Sorry we can't find that page"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "exquisite.tube",
+   "url": "https://exquisite.tube/a/{username}",
+   "category": "streaming",
+   "rank": 640406,
+   "not_found_status": 404
+  },
+  {
+   "name": "cooked.wiki",
+   "url": "https://cooked.wiki/user/{username}",
+   "category": "general",
+   "rank": 641986,
+   "not_found_status": 404
+  },
+  {
+   "name": "Hubski",
+   "url": "https://hubski.com/user/{username}",
+   "category": "blog",
+   "rank": 648518,
+   "not_found_texts": [
+    "No such user"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Mbclub",
+   "url": "https://mbclub.ru/members/{username}",
+   "category": "auto",
+   "rank": 653134,
+   "not_found_texts": [
+    "<!-- j_requested_page_not_found -->"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "bonfire.cafe",
+   "url": "https://bonfire.cafe/@{username}",
+   "category": "social",
+   "rank": 654665,
+   "not_found_status": 404
+  },
+  {
+   "name": "www.lesarbres.fr",
+   "url": "https://www.lesarbres.fr/forum/memberlist.php?mode=viewprofile&un={username}",
+   "category": "discussion",
+   "rank": 663253,
+   "not_found_status": 404
+  },
+  {
+   "name": "Freelanced",
+   "url": "https://www.freelanced.com/{username}",
+   "category": "business",
+   "rank": 664601,
+   "not_found_status": 404
+  },
+  {
+   "name": "Nesiditsa",
+   "url": "https://nesiditsa.ru/members/{username}/",
+   "category": "ru",
+   "rank": 665745,
+   "not_found_status": 404
+  },
+  {
+   "name": "Astroblogs",
+   "url": "https://www.astroblogs.nl/forums/users/{username}/",
+   "category": "forum",
+   "rank": 668664,
+   "not_found_status": 404
+  },
+  {
+   "name": "VegasCreativeSoftware",
+   "url": "https://www.vegascreativesoftware.info/us/users/profile/{username}/",
+   "category": "forum",
+   "rank": 672874,
+   "not_found_texts": [
+    "<title>VEGAS Community"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Smashcast",
+   "url": "https://www.smashcast.tv/api/media/live/{username}",
+   "category": "gaming",
+   "rank": 676103,
+   "not_found_status": 404
+  },
+  {
+   "name": "Jeroen.nl",
+   "url": "https://jeroen.nl/profiel/{username}",
+   "category": "nl",
+   "rank": 676195,
+   "not_found_status": 404
+  },
+  {
+   "name": "Volgogradru",
+   "url": "http://www.volgogradru.com/users/{username}/",
+   "category": "news",
+   "rank": 679167,
+   "not_found_texts": [
+    "<title>Пользователь</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "bisq.wiki",
+   "url": "https://bisq.wiki/User:{username}",
+   "category": "wiki",
+   "rank": 680145,
+   "not_found_status": 404
+  },
+  {
+   "name": "piefed.nz",
+   "url": "https://piefed.nz/u/{username}",
+   "category": "discussion",
+   "rank": 681658,
+   "not_found_status": 404
+  },
+  {
+   "name": "alik.cz",
+   "url": "https://www.alik.cz/u/{username}",
+   "category": "cz",
+   "rank": 682928,
+   "not_found_status": 404
+  },
+  {
+   "name": "Psyera",
+   "url": "https://psyera.ru/user/{username}",
+   "category": "forum",
+   "rank": 688891,
+   "not_found_status": 404
+  },
+  {
+   "name": "Spaces",
+   "url": "https://spaces.im/mysite/index/{username}/",
+   "category": "blog",
+   "rank": 696064,
+   "not_found_texts": [
+    "Пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "PeopleAndCountries",
+   "url": "http://peopleandcountries.com/space-username-{username}.html",
+   "category": "forum",
+   "rank": 702327,
+   "not_found_texts": [
+    "Указанного пользователя не существует"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "nerdica.net",
+   "url": "https://nerdica.net/profile/{username}",
+   "category": "social",
+   "rank": 711393,
+   "not_found_status": 404
+  },
+  {
+   "name": "dalek.zone",
+   "url": "https://dalek.zone/a/{username}",
+   "category": "streaming",
+   "rank": 711456,
+   "not_found_status": 404
+  },
+  {
+   "name": "Lenov",
+   "url": "https://lenov.ru/user/{username}/",
+   "category": "apps",
+   "rank": 719336,
+   "not_found_status": 404
+  },
+  {
+   "name": "blob.cat",
+   "url": "https://blob.cat/users/{username}",
+   "category": "social",
+   "rank": 720718,
+   "not_found_status": 404
+  },
+  {
+   "name": "friendica.de",
+   "url": "https://friendica.de/profile/{username}",
+   "category": "de",
+   "rank": 720802,
+   "not_found_status": 404
+  },
+  {
+   "name": "Raidforums",
+   "url": "https://raidforums.com/User-{username}",
+   "category": "cybercriminal",
+   "rank": 723798,
+   "not_found_status": 404
+  },
+  {
+   "name": "Pixwox",
+   "url": "https://www.pixwox.com/profile/{username}/",
+   "category": "apps",
+   "rank": 727882,
+   "not_found_texts": [
+    "Page not found</div>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "24open",
+   "url": "https://24open.ru/user/{username}/",
+   "category": "dating",
+   "rank": 730651,
+   "not_found_status": 404
+  },
+  {
+   "name": "Totseans",
+   "url": "http://www.totseans.com/bbs/profile/{username}",
+   "category": "forum",
+   "rank": 734125,
+   "not_found_status": 404
+  },
+  {
+   "name": "pixelfed.ca",
+   "url": "https://pixelfed.ca/{username}",
+   "category": "ca",
+   "rank": 735797,
+   "not_found_status": 404
+  },
+  {
+   "name": "crafta.ua",
+   "url": "https://{username}.crafta.ua/",
+   "category": "shopping",
+   "rank": 739715,
+   "not_found_texts": [
+    "Page not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "noblogo.org",
+   "url": "https://noblogo.org/{username}",
+   "category": "blog",
+   "rank": 741340,
+   "not_found_status": 404
+  },
+  {
+   "name": "Votetags",
+   "url": "https://www.votetags.info/author/{username}/",
+   "category": "business",
+   "rank": 741662,
+   "not_found_texts": [
+    "<title>Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "W3challs",
+   "url": "https://w3challs.com/profile/{username}",
+   "category": "hacking",
+   "rank": 743006,
+   "not_found_texts": [
+    "<title>404 Page not found – W3Challs Hacking Challenges</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Gentlemint",
+   "url": "https://gentlemint.com/users/{username}/",
+   "category": "forum",
+   "rank": 746262,
+   "not_found_status": 404
+  },
+  {
+   "name": "Damochka",
+   "url": "https://www.damochka.ru/{username}/",
+   "category": "dating",
+   "rank": 746387,
+   "not_found_status": 404
+  },
+  {
+   "name": "rn-wissen.de",
+   "url": "https://rn-wissen.de/wiki/index.php?title=User:{username}",
+   "category": "de",
+   "rank": 748263,
+   "not_found_status": 404
+  },
+  {
+   "name": "usamodelkina.ru",
+   "url": "https://usamodelkina.ru/user/{username}/",
+   "category": "hobby",
+   "rank": 751241,
+   "not_found_status": 404
+  },
+  {
+   "name": "piefed.nl",
+   "url": "https://piefed.nl/u/{username}",
+   "category": "discussion",
+   "rank": 751826,
+   "not_found_status": 404
+  },
+  {
+   "name": "mtg.wiki",
+   "url": "https://mtg.wiki/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 754811,
+   "not_found_status": 404
+  },
+  {
+   "name": "Fishingsib",
+   "url": "https://www.fishingsib.ru/forum/members/?username={username}",
+   "category": "hobby",
+   "rank": 755832,
+   "not_found_texts": [
+    "Указанный пользователь не найден"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "ImgUp.cz",
+   "url": "https://imgup.cz/{username}",
+   "category": "cz",
+   "rank": 761350,
+   "not_found_status": 404
+  },
+  {
+   "name": "www.mendrulandia.es",
+   "url": "https://www.mendrulandia.es/foro/memberlist.php?mode=viewprofile&un={username}",
+   "category": "discussion",
+   "rank": 761564,
+   "not_found_status": 404
+  },
+  {
+   "name": "forth-standard.org",
+   "url": "https://forth-standard.org/~{username}/",
+   "category": "blog",
+   "rank": 762185,
+   "not_found_status": 404
+  },
+  {
+   "name": "computerfairi.es",
+   "url": "https://computerfairi.es/@{username}",
+   "category": "es",
+   "rank": 762340,
+   "not_found_status": 404
+  },
+  {
+   "name": "Dumpor",
+   "url": "https://dumpor.com/v/{username}",
+   "category": "apps",
+   "rank": 762702,
+   "not_found_texts": [
+    "Profile doesn&#39;t exist"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "dubstepforum.com",
+   "url": "https://www.dubstepforum.com/forum/memberlist.php?mode=viewprofile&un={username}",
+   "category": "discussion",
+   "rank": 766800,
+   "not_found_status": 404
+  },
+  {
+   "name": "Maccentre",
+   "url": "https://maccentre.ru/board/profile.php?mode=viewprofile&u={username}",
+   "category": "ru",
+   "rank": 772555,
+   "not_found_texts": [
+    "Извините, такого пользователя не существует"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "kloomba.com",
+   "url": "https://kloomba.com/users/{username}",
+   "category": "ua",
+   "rank": 778126,
+   "not_found_texts": [
+    "Такої сторінки не існує"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "pingvinus.ru",
+   "url": "https://pingvinus.ru/user/{username}",
+   "category": "discussion",
+   "rank": 778271,
+   "not_found_status": 404
+  },
+  {
+   "name": "Dartsnieuws",
+   "url": "https://dartsnieuws.com/user/{username}",
+   "category": "news",
+   "rank": 783756,
+   "not_found_status": 404
+  },
+  {
+   "name": "Habbo.nl",
+   "url": "https://www.habbo.nl/profile/{username}",
+   "category": "gaming",
+   "rank": 796506,
+   "not_found_texts": [
+    "error\": \"not-found",
+    "\"error\":\"not-found\""
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Coders Rank",
+   "url": "https://profile.codersrank.io/user/{username}/",
+   "category": "career",
+   "rank": 796930,
+   "not_found_texts": [
+    "not a registered member"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Flirtmee",
+   "url": "https://www.flirtmee.nl/profiel/profile/{username}",
+   "category": "dating",
+   "rank": 802671,
+   "not_found_status": 404
+  },
+  {
+   "name": "luzeed.org",
+   "url": "https://luzeed.org/{username}",
+   "category": "photo",
+   "rank": 802683,
+   "not_found_status": 404
+  },
+  {
+   "name": "Trawelling",
+   "url": "https://traewelling.de/@{username}",
+   "category": "de",
+   "rank": 803092,
+   "not_found_status": 404
+  },
+  {
+   "name": "Nhl",
+   "url": "https://nhl.ru/talks/profile.php?mode=viewprofile&u={username}",
+   "category": "by",
+   "rank": 804727,
+   "not_found_texts": [
+    "Извините, такого пользователя не существует"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Status Cafe",
+   "url": "https://status.cafe/users/{username}",
+   "category": "forum",
+   "rank": 805151,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "eggplant.place",
+   "url": "https://eggplant.place/users/{username}",
+   "category": "hobby",
+   "rank": 808839,
+   "not_found_status": 404
+  },
+  {
+   "name": "Writercenter",
+   "url": "https://writercenter.ru/profile/{username}/",
+   "category": "ru",
+   "rank": 811897,
+   "not_found_status": 404
+  },
+  {
+   "name": "Munzee",
+   "url": "https://www.munzee.com/m/{username}",
+   "category": "gb",
+   "rank": 816048,
+   "not_found_status": 404
+  },
+  {
+   "name": "Empretienda AR",
+   "url": "https://{username}.empretienda.com.ar",
+   "category": "ar",
+   "rank": 820928,
+   "not_found_status": 404
+  },
+  {
+   "name": "vas3k.club",
+   "url": "https://vas3k.club/user/{username}/",
+   "category": "general",
+   "rank": 825628,
+   "not_found_status": 404
+  },
+  {
+   "name": "wikimedia.org.au",
+   "url": "https://wikimedia.org.au/wiki/User:{username}",
+   "category": "au",
+   "rank": 825713,
+   "not_found_status": 404
+  },
+  {
+   "name": "Painters-online",
+   "url": "https://www.painters-online.co.uk/artists/{username}/",
+   "category": "art",
+   "rank": 829732,
+   "not_found_status": 404
+  },
+  {
+   "name": "ichi.city",
+   "url": "https://ichi.city/profile/{username}",
+   "category": "blog",
+   "rank": 831369,
+   "not_found_status": 404
+  },
+  {
+   "name": "Rocket Tube",
+   "url": "https://www.rockettube.com/{username}",
+   "category": "dating",
+   "rank": 832896,
+   "not_found_texts": [
+    "OOPS! Houston, we have a problem"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "dt125r.co.uk",
+   "url": "https://dt125r.co.uk/user/{username}",
+   "category": "discussion",
+   "rank": 841790,
+   "not_found_status": 404
+  },
+  {
+   "name": "Caduser",
+   "url": "https://www.caduser.ru/forum/userlist.php?username={username}",
+   "category": "design",
+   "rank": 842986,
+   "not_found_texts": [
+    "По вашему запросу ничего не найдено."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "fgc.network",
+   "url": "https://fgc.network/users/{username}",
+   "category": "social",
+   "rank": 849827,
+   "not_found_status": 404
+  },
+  {
+   "name": "arcraiders.wiki",
+   "url": "https://arcraiders.wiki/wiki/User:{username}",
+   "category": "wiki",
+   "rank": 853128,
+   "not_found_status": 404
+  },
+  {
+   "name": "Admire Me",
+   "url": "https://admireme.vip/{username}",
+   "category": "social",
+   "rank": 853238,
+   "not_found_texts": [
+    "Page Not Found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "dorisday.net/forum",
+   "url": "https://dorisday.net/forum/memberlist.php?mode=viewprofile&un={username}",
+   "category": "discussion",
+   "rank": 855205,
+   "not_found_status": 404
+  },
+  {
+   "name": "pagan.plus",
+   "url": "https://pagan.plus/@{username}",
+   "category": "mastodon",
+   "rank": 856649,
+   "not_found_status": 404
+  },
+  {
+   "name": "PokeFarm",
+   "url": "https://pokefarm.com/user/{username}",
+   "category": "gaming",
+   "rank": 869148,
+   "not_found_status": 404
+  },
+  {
+   "name": "Minecraft-statistic",
+   "url": "https://minecraft-statistic.net/ru/player/{username}.html",
+   "category": "gaming",
+   "rank": 870531,
+   "not_found_status": 404
+  },
+  {
+   "name": "polyglot.city",
+   "url": "https://polyglot.city/@{username}",
+   "category": "education",
+   "rank": 876575,
+   "not_found_status": 404
+  },
+  {
+   "name": "Expono",
+   "url": "http://www.expono.com/{username}",
+   "category": "business",
+   "rank": 876764,
+   "not_found_texts": [
+    "404 - Page not found<"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "bg-wiki.com",
+   "url": "https://bg-wiki.com/ffxi/User:{username}",
+   "category": "wiki",
+   "rank": 886589,
+   "not_found_status": 404
+  },
+  {
+   "name": "Connosr",
+   "url": "https://www.connosr.com/@{username}",
+   "category": "gb",
+   "rank": 888424,
+   "not_found_status": 404
+  },
+  {
+   "name": "LiveTrack24",
+   "url": "https://www.livetrack24.com/user/{username}",
+   "category": "maps",
+   "rank": 889586,
+   "not_found_texts": [
+    "not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Ccdi",
+   "url": "http://www.ccdi.ru/users/{username}",
+   "category": "ru",
+   "rank": 890453,
+   "not_found_texts": [
+    "error404.png"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "getmakerlog.com",
+   "url": "https://getmakerlog.com/@{username}",
+   "category": "blog",
+   "rank": 892524,
+   "not_found_texts": [
+    "<title>Home | Makerlog</title>"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Kik",
+   "url": "https://ws2.kik.com/user/{username}",
+   "category": "geosocial",
+   "rank": 892776,
+   "not_found_texts": [
+    "The page you requested was not found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "writefreely.pl",
+   "url": "https://writefreely.pl/{username}",
+   "category": "blog",
+   "rank": 894802,
+   "not_found_status": 404
+  },
+  {
+   "name": "Prizyvnik",
+   "url": "https://www.prizyvnik.info/members/?username={username}",
+   "category": "military",
+   "rank": 898966,
+   "not_found_texts": [
+    "Запрашиваемая страница не существует"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pgpru",
+   "url": "http://www.pgpru.com/proekt/poljzovateli?profile={username}",
+   "category": "ru",
+   "rank": 899991,
+   "not_found_texts": [
+    "чтобы перейти к общему списку."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "PulmonaryHypertensionNews",
+   "url": "https://pulmonaryhypertensionnews.com/forums/members/{username}/",
+   "category": "education",
+   "rank": 903462,
+   "not_found_status": 404
+  },
+  {
+   "name": "Free-lancers",
+   "url": "http://www.free-lancers.net/users/{username}/",
+   "category": "freelance",
+   "rank": 903625,
+   "not_found_status": 404
+  },
+  {
+   "name": "shitpost.cloud",
+   "url": "https://shitpost.cloud/users/{username}",
+   "category": "social",
+   "rank": 914381,
+   "not_found_status": 404
+  },
+  {
+   "name": "Interfaith",
+   "url": "https://www.interfaith.org/community/members/?username={username}",
+   "category": "forum",
+   "rank": 916825,
+   "not_found_texts": [
+    "The specified member cannot be found"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Vezha",
+   "url": "https://vezha.com/members/?username={username}",
+   "category": "forum",
+   "rank": 919610,
+   "not_found_texts": [
+    "Пользователь не зарегистрирован"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Anapakurort",
+   "url": "http://www.anapakurort.info/forum/profile.php?mode=viewprofile&u={username}",
+   "category": "gambling",
+   "rank": 920101,
+   "not_found_texts": [
+    "такого участника форума не существует"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "cigarettespedia.com",
+   "url": "https://cigarettespedia.com/index.php?title=User:{username}",
+   "category": "wiki",
+   "rank": 920430,
+   "not_found_status": 404
+  },
+  {
+   "name": "Studwork",
+   "url": "https://studwork.org/info/{username}",
+   "category": "education",
+   "rank": 922047,
+   "not_found_texts": [
+    "herdun"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Otzyvy",
+   "url": "https://otzyvy.pro/user/{username}",
+   "category": "review",
+   "rank": 923220,
+   "not_found_status": 404
+  },
+  {
+   "name": "avtoturistu.ru",
+   "url": "https://avtoturistu.ru/profile/{username}/",
+   "category": "discussion",
+   "rank": 927168,
+   "not_found_status": 404
+  },
+  {
+   "name": "callcentersindia.co.in",
+   "url": "https://www.callcentersindia.co.in/user/{username}",
+   "category": "business",
+   "rank": 936803,
+   "not_found_status": 404
+  },
+  {
+   "name": "tikbuddy.com",
+   "url": "https://tikbuddy.com/en/tiktok/{username}",
+   "category": "business",
+   "rank": 944835,
+   "not_found_status": 404
+  },
+  {
+   "name": "YaPishu.net",
+   "url": "https://yapishu.net/user/{username}",
+   "category": "ru",
+   "rank": 945331,
+   "not_found_status": 404
+  },
+  {
+   "name": "Liveexpert",
+   "url": "https://www.liveexpert.ru/e/{username}",
+   "category": "education",
+   "rank": 951938,
+   "not_found_status": 404
+  },
+  {
+   "name": "stereophonic.space",
+   "url": "https://stereophonic.space/users/{username}",
+   "category": "social",
+   "rank": 953035,
+   "not_found_status": 404
+  },
+  {
+   "name": "BitCoinForum",
+   "url": "https://bitcoinforum.com/profile/{username}",
+   "category": "crypto",
+   "rank": 977565,
+   "not_found_texts": [
+    "The user whose profile you are trying to view does not exist."
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "porno.nl",
+   "url": "https://www.porno.nl/profile/{username}",
+   "category": "nl",
+   "rank": 980384,
+   "not_found_status": 404
+  },
+  {
+   "name": "Seatracker",
+   "url": "https://seatracker.ru/profile.php?mode=viewprofile&u={username}",
+   "category": "ru",
+   "rank": 980858,
+   "not_found_texts": [
+    "Извините, такого пользователя не существует"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "Pocket Stars",
+   "url": "https://pocketstars.com/{username}",
+   "category": "dating",
+   "rank": 986214,
+   "not_found_texts": [
+    "Join Your Favorite Adult Stars"
+   ],
+   "not_found_status": 0
+  },
+  {
+   "name": "dflund.se",
+   "url": "https://dflund.se/~{username}/",
+   "category": "blog",
+   "rank": 987693,
+   "not_found_status": 404
+  },
+  {
+   "name": "nixnet.social",
+   "url": "https://nixnet.social/users/{username}",
+   "category": "social",
+   "rank": 995567,
+   "not_found_status": 404
+  },
+  {
+   "name": "Dogster",
+   "url": "http://dogster.ru/users/{username}/",
+   "category": "ru",
+   "rank": 999034,
+   "not_found_status": 404
+  }
+ ]
 }

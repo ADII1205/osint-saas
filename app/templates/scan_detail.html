@@ -74,6 +74,7 @@
       </summary>
       <div class="finding-body">
         {% if finding.detail %}<p>{{ finding.detail }}</p>{% endif %}
+        {% if finding.data.checked %}<p class="muted">Checked {{ finding.data.checked }} sites.</p>{% endif %}
         {% if finding.data.profiles %}
         <ul class="profile-list">
           {% for profile in finding.data.profiles %}

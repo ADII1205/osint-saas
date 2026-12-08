@@ -9,6 +9,7 @@ accounts, API keys, quotas, a background worker, a live dashboard and a
 documented JSON API.
 
 ![Dashboard](docs/screenshot-dashboard.png)
+![Username scan](docs/screenshot-username.png)
 
 ---
 
@@ -24,10 +25,21 @@ documented JSON API.
 | WHOIS | `whois` | Registrar, creation/expiry dates, transfer lock, privacy redaction, domain age |
 | Subdomains | `subdomain` | Certificate-transparency inventory via crt.sh (Cert Spotter fallback), sensitive hostname heuristics |
 | Email | `email` | MX routing and provider, SPF/DMARC posture, disposable and role addresses, public Gravatar profile, optional HIBP and Hunter enrichment |
-| Username | `username` | Public profile discovery across a curated catalog of 47 sites, grouped by category, with impersonation hints |
+| Username | `username` | Public profile discovery across a 1,000+ site catalog derived from Maigret, grouped by category, with impersonation hints |
 
 Email and username targets are first-class: the API accepts `you@example.com`
 and `@handle`, validates them, and runs only the scanners that make sense.
+
+### Username coverage
+
+The packaged username catalog holds **1,019 high-traffic sites**, generated from
+[Maigret](https://github.com/soxoj/maigret)'s MIT-licensed database by
+`scripts/build_username_catalog.py`. A scan checks every site with bounded
+concurrency (40 workers, 6s per site, 180s budget) and reports progress every
+25 sites, so a full run finishes in about a minute on a normal connection.
+Adult, archived, Nitter and search-result URLs are excluded so a 200 response
+means a real profile page. Point `TP_USERNAME_SITES_PATH` at your own JSON to
+use a larger catalog; Maigret and WhatsMyName exports load unchanged.
 
 Every finding carries a severity, a human explanation and the raw data behind it.
 The posture grade (A–F) is a weighted score: worst finding per category plus a
@@ -163,7 +175,10 @@ tests/                   40+ tests: auth, scans, keys, UI, orchestrator, securit
 - **Public data only.** Email scans never probe mailbox existence over SMTP;
   username scans read public profile pages, one request per site, with
   concurrency limits. The catalog is a JSON file you can extend without code;
-  WhatsMyName exports (`uri_check`, `e_string`, `e_code`) load unchanged.
+  Maigret (`checkType`, `absenceStrs`, `presenseStrs`) and WhatsMyName exports
+  (`uri_check`, `e_string`, `e_code`) load unchanged. The packaged catalog is
+  generated from Maigret's MIT-licensed data by
+  `scripts/build_username_catalog.py`.
 
 ## Plans
 

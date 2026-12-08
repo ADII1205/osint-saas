@@ -123,7 +123,12 @@ async def execute_scan(scan_id: str, scanners: list[Scanner] | None = None) -> N
             total_weight = sum(item.weight for item in candidates) or 1
             completed = 0
             stored = 0
-            deadline = time.monotonic() + settings.scan_timeout_seconds
+            scan_budget = (
+                settings.username_scan_seconds
+                if kind == "username"
+                else settings.scan_timeout_seconds
+            )
+            deadline = time.monotonic() + scan_budget
 
             for scanner in candidates:
                 if _cancel_requested(scan_id):
@@ -161,6 +166,24 @@ async def execute_scan(scan_id: str, scanners: list[Scanner] | None = None) -> N
                     break
 
                 try:
+                    base_progress = completed / total_weight * 100
+                    span = scanner.weight / total_weight * 100
+
+                    def on_progress(
+                        done: int,
+                        total: int,
+                        *,
+                        _base=base_progress,
+                        _span=span,
+                        _label=scanner.label,
+                    ) -> None:
+                        _update(
+                            scan_id,
+                            stage=f"{_label} {done}/{total}",
+                            progress=min(99, round(_base + _span * done / max(1, total))),
+                        )
+
+                    ctx.on_progress = on_progress
                     timeout_budget = min(
                         scanner.timeout_seconds or settings.scanner_timeout_seconds, remaining
                     )

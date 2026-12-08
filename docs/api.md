@@ -84,11 +84,12 @@ SMTP probing; username scans only read public profile pages.
 
 Email enrichments: HIBP and Hunter are skipped unless `TP_HIBP_API_KEY` /
 `TP_HUNTER_API_KEY` are configured. Gravatar is public and needs no key.
-Username catalog: 47 sites by default, extendable with
-`TP_USERNAME_SITES_PATH`; `TP_USERNAME_MAX_SITES` caps the work per scan. The
-loader also accepts WhatsMyName exports, so a downloaded `wmn-data.json`
-(~700 sites) works unchanged. Large catalogs are bounded by the scan time
-budget; raise `TP_SCAN_TIMEOUT_SECONDS` or run them in batches.
+Username catalog: 1,019 sites by default (built from Maigret's MIT-licensed
+database), extendable with `TP_USERNAME_SITES_PATH`; `TP_USERNAME_MAX_SITES`
+caps the work per scan. The loader also accepts Maigret exports and WhatsMyName
+exports, so `wmn-data.json` (~700 sites) or a Maigret `data.json` works
+unchanged. Username scans get a longer budget (`TP_USERNAME_SCAN_SECONDS`,
+default 180s) than other scan kinds, and progress is reported every 25 sites.
 
 ### `GET /api/v1/scans`
 
