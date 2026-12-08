@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import json
+
 import httpx
 from app.config import get_settings
 from app.scanners import enabled
@@ -22,6 +24,39 @@ def test_packaged_catalog_is_usable():
     assert len(sites) >= 40
     assert all("{username}" in site.url for site in sites)
     assert len({site.name for site in sites}) == len(sites)
+
+
+def test_catalog_accepts_whatsmyname_export(tmp_path):
+    path = tmp_path / "wmn-data.json"
+    path.write_text(
+        json.dumps(
+            {
+                "sites": [
+                    {
+                        "name": "Example",
+                        "uri_check": "https://example.test/@{account}",
+                        "e_code": 200,
+                        "e_string": "No such account",
+                        "cat": "social",
+                    },
+                    {
+                        "name": "Gone",
+                        "uri_check": "https://gone.test/u/{account}",
+                        "e_code": 404,
+                    },
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    sites = load_catalog(path)
+    assert [site.name for site in sites] == ["Example", "Gone"]
+    assert sites[0].url == "https://example.test/@{username}"
+    assert sites[0].category == "social"
+    assert sites[0].not_found_text == "No such account"
+    assert sites[0].not_found_status == 0
+    assert sites[1].not_found_status == 404
 
 
 async def test_username_scanner_classifies_profiles():

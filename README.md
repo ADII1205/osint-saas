@@ -162,7 +162,8 @@ tests/                   40+ tests: auth, scans, keys, UI, orchestrator, securit
 - **Quotas are server-side.** The UI only reflects what the API enforces.
 - **Public data only.** Email scans never probe mailbox existence over SMTP;
   username scans read public profile pages, one request per site, with
-  concurrency limits. The catalog is a JSON file you can extend without code.
+  concurrency limits. The catalog is a JSON file you can extend without code;
+  WhatsMyName exports (`uri_check`, `e_string`, `e_code`) load unchanged.
 
 ## Plans
 

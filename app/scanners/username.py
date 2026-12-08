@@ -37,9 +37,26 @@ class Site:
     url: str
     category: str = "general"
     not_found_text: str = ""
+    # 0 means "decide from the body text"; otherwise a status code that means
+    # the handle does not exist on this site.
+    not_found_status: int = 404
+
+
+def _as_status(value: object) -> int:
+    try:
+        status = int(value)  # type: ignore[arg-type]
+    except (TypeError, ValueError):
+        return 404
+    return 0 if 200 <= status < 300 else status
 
 
 def load_catalog(path: Path | None = None) -> list[Site]:
+    """Load our compact schema or a WhatsMyName-style catalog.
+
+    Our schema uses ``url``/``not_found_text``. WhatsMyName exports use
+    ``uri_check`` with ``{account}``, ``e_string`` and ``e_code``. Both are
+    accepted so a downloaded wmn-data.json can be dropped in unchanged.
+    """
     target = path or CATALOG_PATH
     try:
         payload = json.loads(target.read_text(encoding="utf-8"))
@@ -53,7 +70,9 @@ def load_catalog(path: Path | None = None) -> list[Site]:
     for row in payload.get("sites", []) if isinstance(payload, dict) else []:
         if not isinstance(row, dict):
             continue
-        name, url = str(row.get("name", "")).strip(), str(row.get("url", "")).strip()
+        name = str(row.get("name", "")).strip()
+        url = str(row.get("url") or row.get("uri_check") or "").strip()
+        url = url.replace("{account}", "{username}")
         if not name or "{username}" not in url or name.lower() in seen:
             continue
         seen.add(name.lower())
@@ -61,8 +80,9 @@ def load_catalog(path: Path | None = None) -> list[Site]:
             Site(
                 name=name,
                 url=url,
-                category=str(row.get("category", "general")),
-                not_found_text=str(row.get("not_found_text", "")),
+                category=str(row.get("category") or row.get("cat") or "general"),
+                not_found_text=str(row.get("not_found_text") or row.get("e_string") or ""),
+                not_found_status=_as_status(row.get("e_code", 404)),
             )
         )
     if not sites:
@@ -131,7 +151,7 @@ class UsernameScanner(Scanner):
                 in body[:MAX_TEXT_BYTES].decode("utf-8", "ignore").lower()
             ):
                 return
-            if status in (404, 410):
+            if status in (404, 410) or (site.not_found_status and status == site.not_found_status):
                 return
             if status in (401, 403, 418, 429, 451):
                 blocked.append(site.name)
