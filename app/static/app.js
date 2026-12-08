@@ -86,7 +86,7 @@
       },
       username: {
         placeholder: "@torvalds",
-        hint: "A social handle starting with @. Reads public profile pages only.",
+        hint: "A social handle starting with @. Checks 1,019 public sites in about a minute.",
         domainOptions: false,
       },
     };
