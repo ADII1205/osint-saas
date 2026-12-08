@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Create an account — {{ app_name }}{% endblock %}
+
+{% block content %}
+<section class="auth-wrap">
+  <div class="card auth-card">
+    <h1>Create your account</h1>
+    <p class="muted">Free plan includes 25 scans a month. No card.</p>
+
+    {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+    {% if not signup_enabled %}<div class="alert">Signups are currently closed.</div>{% endif %}
+
+    <form method="post" action="/auth/register" class="stack">
+      <input type="hidden" name="csrf" value="{{ csrf_token }}">
+      <label class="field">
+        <span>Name</span>
+        <input type="text" name="display_name" autocomplete="name" maxlength="80" placeholder="Ada Lovelace">
+      </label>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" name="email" autocomplete="email" required placeholder="you@company.com">
+      </label>
+      <label class="field">
+        <span>Password</span>
+        <input type="password" name="password" autocomplete="new-password" required minlength="10" placeholder="At least 10 characters">
+        <small>Mix letters with numbers or symbols.</small>
+      </label>
+      <button class="btn btn-primary btn-block" type="submit" {% if not signup_enabled %}disabled{% endif %}>Create account</button>
+    </form>
+
+    <p class="auth-alt">Already have one? <a href="/login">Sign in</a></p>
+  </div>
+</section>
+{% endblock %}

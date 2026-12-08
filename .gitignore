@@ -1,5 +1,30 @@
-﻿node_modules/
-.env
+﻿# Byte-compiled / cache
 __pycache__/
-*.log
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual envs
+.venv/
+venv/
+*.egg-info/
+build/
+
+# Local data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Env / secrets
+.env
+
+# Node (only if you add a JS build later)
+node_modules/
 dist/
+
+# OS noise
+.DS_Store
+Thumbs.db
+*.log

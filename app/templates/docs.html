@@ -1,0 +1,153 @@
+{% extends "base.html" %}
+{% block title %}API docs — {{ app_name }}{% endblock %}
+
+{% block content %}
+<div class="page doc">
+  <div class="page-head">
+    <div>
+      <h1>API reference</h1>
+      <p class="muted">JSON over HTTPS. Problem details on failure. Keys are scoped to your account.</p>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="/api/docs" target="_blank" rel="noreferrer">Interactive OpenAPI ↗</a>
+  </div>
+
+  <div class="doc-grid">
+    <aside class="doc-nav">
+      <a href="#auth">Authentication</a>
+      <a href="#targets">Targets</a>
+      <a href="#quickstart">Quickstart</a>
+      <a href="#scans">Scans</a>
+      <a href="#keys">API keys</a>
+      <a href="#streaming">Streaming</a>
+      <a href="#errors">Errors</a>
+      <a href="#limits">Rate limits &amp; quotas</a>
+    </aside>
+
+    <div class="doc-body">
+      <section id="auth" class="card">
+        <h2>Authentication</h2>
+        <p>Three equivalent mechanisms, checked in this order:</p>
+        <ul>
+          <li><code>Authorization: Bearer &lt;jwt&gt;</code> — from <code>POST /api/v1/auth/login</code></li>
+          <li><code>X-API-Key: tp_live_…</code> — long-lived, revocable</li>
+          <li>Session cookie — used by the web app, CSRF-protected</li>
+        </ul>
+        <pre class="code">curl -s https://your-host/api/v1/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"email":"you@example.com","password":"…"}'</pre>
+      </section>
+
+      <section id="targets" class="card">
+        <h2>Targets</h2>
+        <p>One field, four kinds, detected automatically from the value:</p>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>Kind</th><th>Example</th><th>Runs</th></tr></thead>
+            <tbody>
+              <tr><td><code>domain</code></td><td class="mono">example.com</td><td>DNS, TLS, HTTP, tech, exposure, WHOIS, CT logs</td></tr>
+              <tr><td><code>ip</code></td><td class="mono">93.184.216.34</td><td>Reverse DNS, TLS, HTTP, tech, exposure</td></tr>
+              <tr><td><code>email</code></td><td class="mono">you@example.com</td><td>MX, SPF/DMARC, disposable/role checks, Gravatar, optional HIBP/Hunter</td></tr>
+              <tr><td><code>username</code></td><td class="mono">@ada</td><td>Public profile discovery across the curated site catalog</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Handles must start with <code>@</code>. Emails never trigger SMTP
+          probing; the scanner reads public records and, when configured, third-party APIs.</p>
+      </section>
+
+      <section id="quickstart" class="card">
+        <h2>Quickstart</h2>
+        <pre class="code"># 1. queue a scan
+curl -s https://your-host/api/v1/scans \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"target":"example.com"}'
+
+# 2. poll it
+curl -s https://your-host/api/v1/scans/$SCAN_ID \
+  -H "Authorization: Bearer $TOKEN"
+
+# 3. export the report
+curl -s "https://your-host/api/v1/scans/$SCAN_ID/report?format=md" \
+  -H "X-API-Key: $API_KEY"</pre>
+      </section>
+
+      <section id="scans" class="card">
+        <h2>Scans</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>Method</th><th>Path</th><th>Purpose</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method post">POST</span></td><td class="mono">/api/v1/scans</td><td>Queue a scan (202)</td></tr>
+              <tr><td><span class="method get">GET</span></td><td class="mono">/api/v1/scans</td><td>List, filter by status, search</td></tr>
+              <tr><td><span class="method get">GET</span></td><td class="mono">/api/v1/scans/{id}</td><td>Detail with findings</td></tr>
+              <tr><td><span class="method get">GET</span></td><td class="mono">/api/v1/scans/{id}/findings</td><td>Findings only</td></tr>
+              <tr><td><span class="method post">POST</span></td><td class="mono">/api/v1/scans/{id}/cancel</td><td>Cancel a queued/running scan</td></tr>
+              <tr><td><span class="method get">GET</span></td><td class="mono">/api/v1/scans/{id}/report</td><td><code>?format=md|json</code></td></tr>
+              <tr><td><span class="method del">DELETE</span></td><td class="mono">/api/v1/scans/{id}</td><td>Delete a scan</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Scan options: <code>include_subdomains</code>, <code>include_whois</code>,
+          <code>include_exposure_checks</code>, <code>include_tls</code>,
+          <code>include_breach_checks</code> (all default true).</p>
+        <p class="muted">Email scans read public records and Gravatar; HIBP and Hunter run only
+          when their API keys are configured. Username scans request one public profile page per
+          catalog site, with a hard cap and concurrency limit.</p>
+      </section>
+
+      <section id="keys" class="card">
+        <h2>API keys</h2>
+        <pre class="code">curl -s https://your-host/api/v1/keys \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"name":"ci-deploy"}'</pre>
+        <p>The full key is returned once. Store it in your secret manager; only a SHA-256 hash is kept.</p>
+      </section>
+
+      <section id="streaming" class="card">
+        <h2>Streaming progress</h2>
+        <p>Server-sent events, one JSON object per stage change. Terminates with <code>event: done</code>.</p>
+        <pre class="code">const source = new EventSource(`/api/v1/scans/${id}/events`);
+source.addEventListener("progress", (e) =&gt; console.log(JSON.parse(e.data)));
+source.addEventListener("done", () =&gt; source.close());</pre>
+      </section>
+
+      <section id="errors" class="card">
+        <h2>Errors</h2>
+        <p>Every failure is <code>application/problem+json</code> (RFC 9457):</p>
+        <pre class="code">{
+  "type": "https://tracepoint.dev/problems/quota",
+  "title": "Monthly scan limit reached",
+  "status": 429,
+  "detail": "Your Free plan includes 25 scans per month.",
+  "scans_used": 25,
+  "scans_limit": 25
+}</pre>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>Status</th><th>When</th></tr></thead>
+            <tbody>
+              <tr><td>401</td><td>Missing or invalid credentials</td></tr>
+              <tr><td>403</td><td>CSRF failure or disabled account</td></tr>
+              <tr><td>404</td><td>Scan/key not found (or not yours)</td></tr>
+              <tr><td>409</td><td>Duplicate scan, duplicate email</td></tr>
+              <tr><td>422</td><td>Validation failure or unsafe target</td></tr>
+              <tr><td>429</td><td>Quota, concurrency or auth rate limit</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="limits" class="card">
+        <h2>Rate limits &amp; quotas</h2>
+        <ul>
+          <li>Auth endpoints: 12 requests per minute per IP.</li>
+          <li>Scans are metered monthly per plan; concurrency is enforced per account.</li>
+          <li>Private, loopback, link-local and metadata addresses are rejected before scanning.</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}API keys — {{ app_name }}{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="page-head">
+    <div>
+      <h1>API keys</h1>
+      <p class="muted">Authenticate scripts and CI with <code>X-API-Key</code>.</p>
+    </div>
+    <span class="muted">{{ active_count }}/{{ key_limit }} active</span>
+  </div>
+
+  {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+
+  {% if new_key %}
+  <div class="alert alert-success">
+    <strong>Copy this key now — it won't be shown again.</strong>
+    <div class="key-reveal">
+      <code id="new-key">{{ new_key }}</code>
+      <button class="btn btn-ghost btn-sm" type="button" data-copy="#new-key">Copy</button>
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="split">
+    <section class="card">
+      <div class="card-head"><h2>Create a key</h2></div>
+      <form method="post" action="/app/keys" class="stack">
+        <input type="hidden" name="csrf" value="{{ csrf_token }}">
+        <label class="field">
+          <span>Label</span>
+          <input type="text" name="name" required maxlength="80" placeholder="ci-deploy">
+          <small>Name it after the system that will use it.</small>
+        </label>
+        <button class="btn btn-primary" type="submit">Generate key</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Keys</h2></div>
+      {% if keys %}
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>Name</th><th>Prefix</th><th>Created</th><th>Last used</th><th></th></tr></thead>
+          <tbody>
+          {% for key in keys %}
+            <tr class="{{ 'row-revoked' if not key.active }}">
+              <td>{{ key.name }}</td>
+              <td class="mono muted">{{ key.prefix }}…</td>
+              <td class="muted">{{ key.created_at | humanize }}</td>
+              <td class="muted">{{ key.last_used_at | humanize }}</td>
+              <td class="right">
+                {% if key.active %}
+                <form method="post" action="/app/keys/{{ key.id }}/revoke" class="inline-form" data-confirm="Revoke this key?">
+                  <input type="hidden" name="csrf" value="{{ csrf_token }}">
+                  <button class="btn btn-ghost btn-sm" type="submit">Revoke</button>
+                </form>
+                {% else %}
+                <span class="muted">revoked</span>
+                {% endif %}
+              </td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty"><p>No keys yet.</p><p class="muted">Create one to call the API from a script.</p></div>
+      {% endif %}
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="card-head"><h2>Use it</h2></div>
+    <pre class="code">curl https://your-host/api/v1/scans \
+  -H "X-API-Key: tp_live_…" \
+  -H "Content-Type: application/json" \
+  -d '{"target": "example.com"}'</pre>
+    <p class="fine-print">Keys are shown once and stored as SHA-256 hashes. Revoke immediately if leaked.</p>
+  </section>
+</div>
+{% endblock %}

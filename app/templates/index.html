@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% block title %}{{ app_name }} — see your attack surface first{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow"><span class="dot"></span> Passive reconnaissance · authorised targets only</span>
+    <h1>See your attack surface<br><span class="gradient-text">before someone else does.</span></h1>
+    <p class="lede">
+      {{ app_name }} runs DNS, TLS, HTTP, WHOIS, technology and certificate-transparency checks
+      against the domains you own — then hands you one clean, evidence-backed report.
+    </p>
+    <div class="hero-actions">
+      {% if user %}
+        <a class="btn btn-primary" href="/app">Open dashboard</a>
+        <a class="btn btn-ghost" href="/docs">API reference</a>
+      {% else %}
+        <a class="btn btn-primary" href="/register">Start free</a>
+        <a class="btn btn-ghost" href="/docs">Read the docs</a>
+      {% endif %}
+    </div>
+    <p class="micro">25 scans a month on the free plan · no card required</p>
+  </div>
+
+  <div class="hero-panel" aria-hidden="true">
+    <div class="terminal">
+      <div class="terminal-bar"><span></span><span></span><span></span><em>tracepoint — recon</em></div>
+      <pre class="terminal-body"><code><span class="t-cmd">$</span> tracepoint scan acme.com
+
+<span class="t-ok">✓</span> DNS        14 records · SPF ok · DMARC reject
+<span class="t-ok">✓</span> TLS        Let's Encrypt · 61 days left
+<span class="t-ok">✓</span> WHOIS      registered 2011 · transfer locked
+<span class="t-warn">!</span> HTTP       missing HSTS, CSP, X-Frame-Options
+<span class="t-warn">!</span> Exposure   /.git/config reachable
+<span class="t-dim">→</span> CT logs    38 subdomains · 4 staging hosts
+
+grade <span class="t-warn">B</span> · 7 findings · 6.2s
+<span class="t-cmd">$</span> <span class="caret"></span></code></pre>
+    </div>
+  </div>
+</section>
+
+<section class="stat-strip">
+  <div class="stat-strip-item"><strong>{{ stats.scans }}</strong><span>scans run</span></div>
+  <div class="stat-strip-item"><strong>{{ stats.findings }}</strong><span>findings collected</span></div>
+  <div class="stat-strip-item"><strong>{{ stats.domains }}</strong><span>domains mapped</span></div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Everything a first pass needs</h2>
+    <p>Ten scanners, one queue, one report. No agents to install, no DNS zone access required.</p>
+  </div>
+  <div class="feature-grid">
+    <article class="card feature">
+      <div class="feature-icon">◎</div>
+      <h3>Passive by default</h3>
+      <p>DNS, WHOIS and certificate transparency only. Nothing touches your origin unless you enable HTTP checks.</p>
+    </article>
+    <article class="card feature">
+      <div class="feature-icon">⛨</div>
+      <h3>Evidence, not vibes</h3>
+      <p>Every finding carries the raw record, header or certificate field behind it — export it and prove it.</p>
+    </article>
+    <article class="card feature">
+      <div class="feature-icon">↯</div>
+      <h3>Live progress</h3>
+      <p>Watch the queue move over server-sent events: stage by stage, finding by finding.</p>
+    </article>
+    <article class="card feature">
+      <div class="feature-icon">⌘</div>
+      <h3>API-first</h3>
+      <p>Every screen is built on the public API. Mint a key and wire it into CI in a couple of lines.</p>
+    </article>
+    <article class="card feature">
+      <div class="feature-icon">☰</div>
+      <h3>Reports that travel</h3>
+      <p>Markdown for the ticket, JSON for the pipeline, permanent links for the audit trail.</p>
+    </article>
+    <article class="card feature">
+      <div class="feature-icon">◈</div>
+      <h3>Safe by design</h3>
+      <p>Target validation and SSRF guards reject private, loopback and metadata addresses before any request is made.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>From domain to decision in three steps</h2>
+  </div>
+  <ol class="steps">
+    <li>
+      <span class="step-num">01</span>
+      <h3>Add a target</h3>
+      <p>Paste a domain or IP you control. We normalise it, check it resolves publicly and queue the scan.</p>
+    </li>
+    <li>
+      <span class="step-num">02</span>
+      <h3>Watch it run</h3>
+      <p>Ten scanners report back in seconds. Each stage streams its progress to your dashboard.</p>
+    </li>
+    <li>
+      <span class="step-num">03</span>
+      <h3>Ship the report</h3>
+      <p>Get an A–F posture grade, severity-ranked findings and an export your team can act on.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Simple plans</h2>
+    <p>Start free, upgrade when the queue gets busy.</p>
+  </div>
+  <div class="plan-grid">
+    {% for plan, limits in plans.items() %}
+    <article class="card plan {{ 'plan-featured' if plan.value == 'pro' else '' }}">
+      {% if plan.value == 'pro' %}<span class="plan-badge">Popular</span>{% endif %}
+      <h3>{{ plan_labels[plan] }}</h3>
+      <p class="plan-price">{{ '0' if plan.value == 'free' else ('29' if plan.value == 'pro' else '99') }}<span>/mo</span></p>
+      <ul class="plan-list">
+        <li><strong>{{ limits.scans_per_month }}</strong> scans per month</li>
+        <li><strong>{{ limits.concurrency }}</strong> concurrent scan{{ '' if limits.concurrency == 1 else 's' }}</li>
+        <li><strong>{{ limits.api_keys }}</strong> API keys</li>
+        <li>Markdown + JSON export</li>
+      </ul>
+      <a class="btn {{ 'btn-primary' if plan.value == 'pro' else 'btn-ghost' }} btn-block" href="/register">Get started</a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Point it at your own domain first.</h2>
+  <p>Two minutes from signup to your first graded report.</p>
+  <a class="btn btn-primary" href="/register">Create a free account</a>
+</section>
+{% endblock %}

@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — {{ app_name }}{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="page-head">
+    <div>
+      <h1>Overview</h1>
+      <p class="muted">Signed in as {{ user.email }}</p>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="/api/docs" target="_blank" rel="noreferrer">API reference ↗</a>
+  </div>
+
+  {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+  {% if user.plan.value == 'free' and usage.scans_used >= usage.scans_limit %}
+  <div class="alert">
+    You've used all {{ usage.scans_limit }} scans this month. Upgrade or wait for
+    <strong>{{ usage.period_end.strftime('%d %b') }}</strong>.
+  </div>
+  {% endif %}
+
+  <section class="stat-grid">
+    <article class="card stat">
+      <span class="stat-label">Scans this month</span>
+      <strong class="stat-value">{{ usage.scans_used }}<small>/{{ usage.scans_limit }}</small></strong>
+      <div class="meter"><span style="width: {{ [((usage.scans_used / usage.scans_limit) * 100) | round(0), 100] | min }}%"></span></div>
+      <span class="stat-foot">{{ usage.remaining }} left · resets {{ usage.period_end.strftime('%d %b') }}</span>
+    </article>
+
+    <article class="card stat">
+      <span class="stat-label">Findings</span>
+      <strong class="stat-value">{{ total_findings }}</strong>
+      <div class="chip-row">
+        {% for severity in severities if by_severity.get(severity, 0) %}
+          <span class="chip sev-{{ severity }}">{{ by_severity[severity] }} {{ severity }}</span>
+        {% else %}
+          <span class="stat-foot">No findings yet</span>
+        {% endfor %}
+      </div>
+      <span class="stat-foot">across {{ total_scans }} scan{{ '' if total_scans == 1 else 's' }}</span>
+    </article>
+
+    <article class="card stat">
+      <span class="stat-label">Average risk</span>
+      <strong class="stat-value">{{ avg_risk if avg_risk is not none else '—' }}<small>/100</small></strong>
+      <div class="grade-row">
+        <span class="grade grade-{{ (avg_risk if avg_risk is not none else 100) | grade | lower }}">{{ avg_risk | grade }}</span>
+        <span class="stat-foot">posture grade</span>
+      </div>
+    </article>
+
+    <article class="card stat">
+      <span class="stat-label">In flight</span>
+      <strong class="stat-value">{{ active_scans }}</strong>
+      <span class="stat-foot">concurrency limit {{ usage.concurrency }} · plan {{ user.plan.value }}</span>
+      <a class="stat-link" href="#new-scan">Start a scan →</a>
+    </article>
+  </section>
+
+  <div class="split">
+    <section class="card" id="new-scan">
+      <div class="card-head">
+        <h2>New scan</h2>
+        <span class="muted">Public data only</span>
+      </div>
+      <form method="post" action="/app/scans" class="stack" id="scan-form">
+        <input type="hidden" name="csrf" value="{{ csrf_token }}">
+        <label class="field">
+          <span>Target</span>
+          <input type="text" name="target" id="target-input" required placeholder="example.com, you@example.com or @handle" autocomplete="off" spellcheck="false">
+          <small>Domain, public IP, email address or @handle. Scheme is not needed.</small>
+        </label>
+        <div class="check-grid">
+          <label class="check"><input type="checkbox" name="include_subdomains" checked> Certificate transparency</label>
+          <label class="check"><input type="checkbox" name="include_whois" checked> WHOIS registration</label>
+          <label class="check"><input type="checkbox" name="include_exposure_checks" checked> Exposure checks</label>
+        </div>
+        <button class="btn btn-primary" type="submit">Queue scan</button>
+      </form>
+      <p class="fine-print">By scanning you confirm you own this domain or have written permission to test it. Email scans use public Gravatar data and, when keys are configured, HIBP and Hunter.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Recent scans</h2>
+        <a class="link-muted" href="/api/v1/scans">JSON →</a>
+      </div>
+      {% if scans %}
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>Target</th><th>Status</th><th>Grade</th><th>Findings</th><th>When</th></tr></thead>
+          <tbody>
+          {% for scan in scans %}
+            <tr>
+              <td><a class="mono" href="/app/scans/{{ scan.id }}">{{ '@' if scan.kind == 'username' else '' }}{{ scan.target }}</a></td>
+              <td><span class="pill pill-{{ scan.status.value }}">{{ scan.status.value }}</span></td>
+              <td><span class="grade grade-{{ scan.grade | lower }}">{{ scan.grade }}</span></td>
+              <td>{{ scan.findings_count }}</td>
+              <td class="muted">{{ scan.created_at | humanize }}</td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty">
+        <p>No scans yet.</p>
+        <p class="muted">Queue your first one on the left — a domain you own works best.</p>
+      </div>
+      {% endif %}
+    </section>
+  </div>
+</div>
+{% endblock %}

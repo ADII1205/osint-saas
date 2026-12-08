@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block title %}{{ '@' if scan.kind == 'username' else '' }}{{ scan.target }} - {{ app_name }}{% endblock %}
+
+{% block content %}
+<div class="page">
+  <nav class="crumbs"><a href="/app">Dashboard</a><span>/</span><span class="mono">{{ '@' if scan.kind == 'username' else '' }}{{ scan.target }}</span></nav>
+
+  <div class="page-head scan-head">
+    <div>
+      <h1 class="mono">{{ '@' if scan.kind == 'username' else '' }}{{ scan.target }}</h1>
+      <div class="head-meta">
+        <span class="pill pill-{{ scan.status.value }}" id="status-pill">{{ scan.status.value }}</span>
+        <span class="pill pill-kind">{{ scan.kind }}</span>
+        <span class="muted">queued {{ scan.created_at | humanize }}</span>
+        {% if duration is not none %}<span class="muted">· {{ duration }}s</span>{% endif %}
+      </div>
+    </div>
+    <div class="head-actions">
+      {% if not scan.status.terminal %}
+      <form method="post" action="/app/scans/{{ scan.id }}/cancel" class="inline-form" data-confirm="Cancel this scan?">
+        <input type="hidden" name="csrf" value="{{ csrf_token }}">
+        <button class="btn btn-ghost btn-sm" type="submit">Cancel</button>
+      </form>
+      {% endif %}
+      <a class="btn btn-ghost btn-sm" href="/api/v1/scans/{{ scan.id }}/report?format=md">Export .md</a>
+      <a class="btn btn-ghost btn-sm" href="/api/v1/scans/{{ scan.id }}/report?format=json">Export .json</a>
+    </div>
+  </div>
+
+  <section class="card live" id="scan-live" data-scan-id="{{ scan.id }}" data-status="{{ scan.status.value }}">
+    <div class="live-head">
+      <div>
+        <span class="live-stage" id="live-stage">{{ scan.stage }}</span>
+        <span class="muted" id="live-hint">
+          {% if scan.status.value == 'queued' %}Waiting for a worker…{% elif scan.status.value == 'running' %}Running scanners…{% elif scan.status.value == 'succeeded' %}Complete{% else %}{{ scan.status.value }}{% endif %}
+        </span>
+      </div>
+      <strong id="live-progress-label">{{ scan.progress }}%</strong>
+    </div>
+    <div class="progress"><span id="live-progress" style="width: {{ scan.progress }}%"></span></div>
+    <div class="live-meta">
+      <span><strong id="live-findings">{{ scan.findings_count }}</strong> findings</span>
+      <span>grade <strong id="live-grade">{{ scan.grade }}</strong></span>
+      <span>risk <strong id="live-risk">{{ scan.risk_score if scan.risk_score is not none else '—' }}</strong>/100</span>
+    </div>
+    {% if scan.error %}<div class="alert alert-error" id="live-error">{{ scan.error }}</div>{% endif %}
+  </section>
+
+  <section class="summary-grid">
+    {% for severity in ['critical', 'high', 'medium', 'low', 'info'] %}
+    <div class="card summary sev-border-{{ severity }}">
+      <span class="stat-label">{{ severity }}</span>
+      <strong>{{ counts[severity] }}</strong>
+    </div>
+    {% endfor %}
+  </section>
+
+  {% if scan.status.value == 'queued' or scan.status.value == 'running' %}
+  <p class="muted center">Findings appear here as scanners finish. This page updates itself.</p>
+  {% endif %}
+
+  {% for group in groups %}
+  <section class="card finding-group">
+    <div class="card-head">
+      <h2>{{ group.category }}</h2>
+      <span class="muted">{{ group.findings | length }} finding{{ '' if group.findings | length == 1 else 's' }}</span>
+    </div>
+    {% for finding in group.findings %}
+    <details class="finding" {% if loop.first %}open{% endif %}>
+      <summary>
+        <span class="sev sev-{{ finding.severity.value }}">{{ finding.severity.value }}</span>
+        <span class="finding-title">{{ finding.title }}</span>
+        <span class="finding-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="finding-body">
+        {% if finding.detail %}<p>{{ finding.detail }}</p>{% endif %}
+        {% if finding.data.profiles %}
+        <ul class="profile-list">
+          {% for profile in finding.data.profiles %}
+          <li>
+            <a href="{{ profile.url }}" target="_blank" rel="noreferrer noopener">{{ profile.site }}</a>
+            <span class="muted">{{ profile.category }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if finding.data.accounts %}
+        <ul class="profile-list">
+          {% for account in finding.data.accounts %}
+          {% if account.url %}
+          <li>
+            <a href="{{ account.url }}" target="_blank" rel="noreferrer noopener">{{ account.domain }}{% if account.username %} · {{ account.username }}{% endif %}</a>
+          </li>
+          {% endif %}
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if finding.data %}
+        <pre class="code">{{ finding.data | pretty }}</pre>
+        {% endif %}
+      </div>
+    </details>
+    {% endfor %}
+  </section>
+  {% endfor %}
+
+  {% if not groups and scan.status.terminal %}
+  <section class="card empty">
+    <p>No findings recorded.</p>
+    <p class="muted">Either the target is in excellent shape or the scanners could not reach it.</p>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

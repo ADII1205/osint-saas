@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Not found — {{ app_name }}{% endblock %}
+
+{% block content %}
+<section class="auth-wrap">
+  <div class="card auth-card center">
+    <p class="eyebrow">404</p>
+    <h1>Nothing at this address</h1>
+    <p class="muted">The page moved, or it never existed. The scanners are fine.</p>
+    <div class="hero-actions center">
+      <a class="btn btn-primary" href="/app">Go to dashboard</a>
+      <a class="btn btn-ghost" href="/">Home</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

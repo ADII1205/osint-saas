@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ app_name }} — OSINT reconnaissance for domains you own{% endblock %}</title>
+  <meta name="description" content="Passive OSINT reconnaissance: DNS, TLS, headers, WHOIS and certificate transparency in one report.">
+  <meta name="color-scheme" content="dark">
+  {% if user %}<meta name="csrf-token" content="{{ csrf_token }}">{% endif %}
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="{{ app_name }} home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="8.2"></circle>
+            <circle cx="12" cy="12" r="3.2"></circle>
+            <path d="M12 1.8v4.2M12 18v4.2M1.8 12h4.2M18 12h4.2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{{ app_name }}</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        {% if user %}<a href="/app" class="{{ 'active' if active == 'dashboard' else '' }}">Dashboard</a>{% endif %}
+        {% if user %}<a href="/app/keys" class="{{ 'active' if active == 'keys' else '' }}">API keys</a>{% endif %}
+        <a href="/docs" class="{{ 'active' if active == 'docs' else '' }}">Docs</a>
+        <a href="/status" class="{{ 'active' if active == 'status' else '' }}">Status</a>
+      </nav>
+
+      <div class="topbar-actions">
+        {% if user %}
+          <span class="plan-pill">{{ user.plan.value }}</span>
+          <span class="avatar" title="{{ user.email }}">{{ user.initials }}</span>
+          <form method="post" action="/auth/logout" class="inline-form">
+            <input type="hidden" name="csrf" value="{{ csrf_token }}">
+            <button class="btn btn-ghost btn-sm" type="submit">Sign out</button>
+          </form>
+        {% else %}
+          <a class="btn btn-ghost btn-sm" href="/login">Sign in</a>
+          <a class="btn btn-primary btn-sm" href="/register">Start free</a>
+        {% endif %}
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>{% block content %}{% endblock %}</main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© {{ current_year }} {{ app_name }} · v{{ version }}</p>
+      <p class="muted">Scan only domains you own or are authorised to test.</p>
+      <p><a href="/docs">API</a> · <a href="/status">Status</a> · <a href="/api/docs">OpenAPI</a></p>
+    </div>
+  </footer>
+
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

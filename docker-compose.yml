@@ -1,0 +1,19 @@
+services:
+  web:
+    build: .
+    image: tracepoint:local
+    ports:
+      - "8000:8000"
+    environment:
+      TP_ENVIRONMENT: production
+      TP_SECRET_KEY: ${TP_SECRET_KEY:?set TP_SECRET_KEY in your shell or .env}
+      TP_COOKIE_SECURE: "false" # set true behind HTTPS
+      TP_WORKER_ENABLED: "true"
+      TP_WORKER_CONCURRENCY: "4"
+      TP_DATABASE_URL: sqlite:////data/tracepoint.db
+    volumes:
+      - tracepoint-data:/data
+    restart: unless-stopped
+
+volumes:
+  tracepoint-data:

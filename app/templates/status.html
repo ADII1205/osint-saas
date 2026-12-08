@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Status — {{ app_name }}{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="page-head">
+    <div>
+      <h1>System status</h1>
+      <p class="muted">{{ environment }} · v{{ version }}</p>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="/metrics">Prometheus metrics ↗</a>
+  </div>
+
+  <section class="stat-grid">
+    <article class="card stat">
+      <span class="stat-label">API</span>
+      <strong class="stat-value ok">Operational</strong>
+      <span class="stat-foot">responding normally</span>
+    </article>
+    <article class="card stat">
+      <span class="stat-label">Database</span>
+      <strong class="stat-value {{ 'ok' if database_ok else 'bad' }}">{{ 'Operational' if database_ok else 'Degraded' }}</strong>
+      <span class="stat-foot">SQLite WAL</span>
+    </article>
+    <article class="card stat">
+      <span class="stat-label">Scan worker</span>
+      <strong class="stat-value {{ 'ok' if worker and worker.running else ('muted' if not worker else 'bad') }}">
+        {% if not worker %}Disabled{% elif worker.running %}Running{% else %}Stopped{% endif %}
+      </strong>
+      <span class="stat-foot">in-process queue consumer</span>
+    </article>
+    <article class="card stat">
+      <span class="stat-label">Queued scans</span>
+      <strong class="stat-value">{{ queue_depth }}</strong>
+      <span class="stat-foot">waiting for a worker</span>
+    </article>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h2>Checks</h2></div>
+    <div class="table-wrap">
+      <table class="table">
+        <tbody>
+          <tr><td>Liveness</td><td class="right"><span class="pill pill-succeeded">passing</span></td></tr>
+          <tr><td>Database connectivity</td><td class="right"><span class="pill {{ 'pill-succeeded' if database_ok else 'pill-failed' }}">{{ 'passing' if database_ok else 'failing' }}</span></td></tr>
+          <tr><td>Worker heartbeat</td><td class="right"><span class="pill {{ 'pill-succeeded' if worker and worker.running else 'pill-queued' }}">{{ 'passing' if worker and worker.running else 'idle' }}</span></td></tr>
+          <tr><td>Started</td><td class="right muted">{{ started_at | humanize }}</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+{% endblock %}
