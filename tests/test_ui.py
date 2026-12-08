@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import pytest
+
 
 def csrf(client) -> str:
     return client.cookies.get("tp_csrf")
@@ -87,6 +89,56 @@ def test_scan_flow_through_the_ui(client):
     detail = client.get(response.headers["location"])
     assert detail.status_code == 200
     assert "example.com" in detail.text
+
+
+def test_dashboard_offers_explicit_lookup_kinds(client):
+    client.get("/register")
+    client.post(
+        "/auth/register",
+        data={
+            "email": "kinds@example.com",
+            "password": "correct-horse-1",
+            "csrf": csrf(client),
+        },
+        follow_redirects=False,
+    )
+    page = client.get("/app")
+    for kind in ("domain", "ip", "email", "username"):
+        assert f'data-kind="{kind}"' in page.text
+    assert "you@example.com" in page.text
+    assert "@torvalds" in page.text
+
+
+@pytest.mark.parametrize(
+    ("target", "kind", "shown"),
+    (
+        ("you@example.com", "email", "you@example.com"),
+        ("@ada-ui", "username", "@ada-ui"),
+    ),
+)
+def test_identity_targets_can_be_queued_from_ui(client, target, kind, shown):
+    client.get("/register")
+    client.post(
+        "/auth/register",
+        data={
+            "email": "identity@example.com",
+            "password": "correct-horse-1",
+            "csrf": csrf(client),
+        },
+        follow_redirects=False,
+    )
+
+    response = client.post(
+        "/app/scans",
+        data={"target": target, "csrf": csrf(client)},
+        follow_redirects=False,
+    )
+    assert response.status_code == 303
+    assert response.headers["location"].startswith("/app/scans/")
+    detail = client.get(response.headers["location"])
+    assert detail.status_code == 200
+    assert kind in detail.text
+    assert shown in detail.text
 
 
 def test_first_visit_login_form_has_usable_csrf(client):

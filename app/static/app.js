@@ -54,6 +54,91 @@
     });
   });
 
+  /* ------------------------------------------------------------ lookup kind */
+  const kindSwitch = $("#kind-switch");
+  if (kindSwitch) {
+    const targetInput = $("#target-input");
+    const targetHint = $("#target-hint");
+    const domainOptions = $("#domain-options");
+    const identityNote = $("#identity-note");
+    const kindButtons = $$(".kind-btn", kindSwitch);
+    const exampleButtons = $$("[data-example]");
+    const samples = {};
+    exampleButtons.forEach((button) => {
+      samples[button.dataset.kind] = button.dataset.example;
+    });
+
+    const kinds = {
+      domain: {
+        placeholder: "example.com",
+        hint: "A domain you own or are authorised to test. Scheme is not needed.",
+        domainOptions: true,
+      },
+      ip: {
+        placeholder: "93.184.216.34",
+        hint: "A public IPv4 or IPv6 address. Private and reserved ranges are rejected.",
+        domainOptions: true,
+      },
+      email: {
+        placeholder: "you@example.com",
+        hint: "An email address. Checks MX, SPF/DMARC, role and disposable domains, and Gravatar.",
+        domainOptions: false,
+      },
+      username: {
+        placeholder: "@torvalds",
+        hint: "A social handle starting with @. Reads public profile pages only.",
+        domainOptions: false,
+      },
+    };
+
+    function setKind(kind, { fill = false } = {}) {
+      const config = kinds[kind];
+      if (!config) return;
+      kindButtons.forEach((button) => {
+        const active = button.dataset.kind === kind;
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      targetInput.placeholder = config.placeholder;
+      if (targetHint) targetHint.textContent = config.hint;
+      if (domainOptions) {
+        domainOptions.hidden = !config.domainOptions;
+        $$("input", domainOptions).forEach((box) => {
+          box.disabled = !config.domainOptions;
+        });
+      }
+      if (identityNote) identityNote.hidden = config.domainOptions;
+
+      if (fill) {
+        const current = targetInput.value.trim().toLowerCase();
+        const isOtherSample = Object.entries(samples).some(
+          ([sampleKind, sample]) =>
+            sampleKind !== kind && sample.toLowerCase() === current
+        );
+        if (!current || isOtherSample) {
+          targetInput.value = kind === "username" ? "@" : samples[kind] || "";
+        }
+      }
+    }
+
+    kindButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        setKind(button.dataset.kind, { fill: true });
+        targetInput.focus();
+      });
+    });
+
+    exampleButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        setKind(button.dataset.kind);
+        targetInput.value = button.dataset.example;
+        targetInput.focus();
+      });
+    });
+
+    setKind("domain");
+  }
+
   /* ------------------------------------------------------------ live scan */
   const live = $("#scan-live");
   if (!live) return;

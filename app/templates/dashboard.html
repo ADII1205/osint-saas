@@ -65,19 +65,36 @@
       </div>
       <form method="post" action="/app/scans" class="stack" id="scan-form">
         <input type="hidden" name="csrf" value="{{ csrf_token }}">
+        <div class="kind-switch" id="kind-switch" role="group" aria-label="Lookup type">
+          <button type="button" class="kind-btn is-active" data-kind="domain" aria-pressed="true">Domain</button>
+          <button type="button" class="kind-btn" data-kind="ip" aria-pressed="false">IP address</button>
+          <button type="button" class="kind-btn" data-kind="email" aria-pressed="false">Email</button>
+          <button type="button" class="kind-btn" data-kind="username" aria-pressed="false">Username</button>
+        </div>
         <label class="field">
           <span>Target</span>
-          <input type="text" name="target" id="target-input" required placeholder="example.com, you@example.com or @handle" autocomplete="off" spellcheck="false">
-          <small>Domain, public IP, email address or @handle. Scheme is not needed.</small>
+          <input type="text" name="target" id="target-input" required placeholder="example.com" autocomplete="off" spellcheck="false">
+          <small id="target-hint">A domain you own or are authorised to test. Scheme is not needed.</small>
         </label>
-        <div class="check-grid">
+        <div class="example-row" id="example-row">
+          <span class="example-label">Examples</span>
+          <button type="button" class="example" data-example="example.com" data-kind="domain">example.com</button>
+          <button type="button" class="example" data-example="93.184.216.34" data-kind="ip">93.184.216.34</button>
+          <button type="button" class="example" data-example="you@example.com" data-kind="email">you@example.com</button>
+          <button type="button" class="example" data-example="@torvalds" data-kind="username">@torvalds</button>
+        </div>
+        <div class="check-grid" id="domain-options">
           <label class="check"><input type="checkbox" name="include_subdomains" checked> Certificate transparency</label>
           <label class="check"><input type="checkbox" name="include_whois" checked> WHOIS registration</label>
           <label class="check"><input type="checkbox" name="include_exposure_checks" checked> Exposure checks</label>
         </div>
+        <p class="fine-print" id="identity-note" hidden>
+          Email lookups read public DNS records and Gravatar; HIBP and Hunter run only when API
+          keys are configured. Username lookups read one public profile page per catalog site.
+        </p>
         <button class="btn btn-primary" type="submit">Queue scan</button>
       </form>
-      <p class="fine-print">By scanning you confirm you own this domain or have written permission to test it. Email scans use public Gravatar data and, when keys are configured, HIBP and Hunter.</p>
+      <p class="fine-print">Only scan assets you own or have written permission to investigate. Email and username lookups use public data only.</p>
     </section>
 
     <section class="card">
