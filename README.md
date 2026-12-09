@@ -6,7 +6,7 @@ Tracepoint queues a scan against a domain, public IP, email address or social
 handle, runs the relevant scanners, and turns the raw evidence into a graded
 report you can hand to someone else. It is a complete, self-hostable SaaS:
 accounts, API keys, quotas, a background worker, a live dashboard and a
-documented JSON API.
+documented JSON API..
 
 ![Dashboard](docs/screenshot-dashboard.png)
 ![Username scan](docs/screenshot-username.png)
