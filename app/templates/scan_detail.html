@@ -40,12 +40,49 @@
     <div class="progress"><span id="live-progress" style="width: {{ scan.progress }}%"></span></div>
     <div class="live-meta">
       <span><strong id="live-findings">{{ scan.findings_count }}</strong> findings</span>
-      <span>grade <strong id="live-grade">{{ scan.grade }}</strong></span>
-      <span>risk <strong id="live-risk">{{ scan.risk_score if scan.risk_score is not none else '—' }}</strong>/100</span>
+      {% if identity %}
+        {% if scan.kind == 'username' %}
+          <span><strong>{{ sites_checked }}</strong> sites checked</span>
+          <span><strong>{{ profiles_found }}</strong> profiles found</span>
+          {% if sites_blocked %}<span><strong>{{ sites_blocked }}</strong> blocked</span>{% endif %}
+        {% else %}
+          <span><strong>{{ accounts_found }}</strong> linked accounts</span>
+        {% endif %}
+      {% else %}
+        <span>grade <strong id="live-grade">{{ scan.grade }}</strong></span>
+        <span>risk <strong id="live-risk">{{ scan.risk_score if scan.risk_score is not none else '—' }}</strong>/100</span>
+      {% endif %}
     </div>
     {% if scan.error %}<div class="alert alert-error" id="live-error">{{ scan.error }}</div>{% endif %}
   </section>
 
+  {% if identity %}
+  <section class="summary-grid identity-summary">
+    {% if scan.kind == 'username' %}
+    <div class="card summary sev-border-info">
+      <span class="stat-label">sites checked</span>
+      <strong>{{ sites_checked }}</strong>
+    </div>
+    <div class="card summary sev-border-low">
+      <span class="stat-label">profiles found</span>
+      <strong>{{ profiles_found }}</strong>
+    </div>
+    <div class="card summary sev-border-medium">
+      <span class="stat-label">blocked</span>
+      <strong>{{ sites_blocked }}</strong>
+    </div>
+    {% else %}
+    <div class="card summary sev-border-low">
+      <span class="stat-label">linked accounts</span>
+      <strong>{{ accounts_found }}</strong>
+    </div>
+    <div class="card summary sev-border-info">
+      <span class="stat-label">findings</span>
+      <strong>{{ total }}</strong>
+    </div>
+    {% endif %}
+  </section>
+  {% else %}
   <section class="summary-grid">
     {% for severity in ['critical', 'high', 'medium', 'low', 'info'] %}
     <div class="card summary sev-border-{{ severity }}">
@@ -54,6 +91,7 @@
     </div>
     {% endfor %}
   </section>
+  {% endif %}
 
   {% if scan.status.value == 'queued' or scan.status.value == 'running' %}
   <p class="muted center">Findings appear here as scanners finish. This page updates itself.</p>
@@ -66,7 +104,7 @@
       <span class="muted">{{ group.findings | length }} finding{{ '' if group.findings | length == 1 else 's' }}</span>
     </div>
     {% for finding in group.findings %}
-    <details class="finding" {% if loop.first %}open{% endif %}>
+    <details class="finding" {% if loop.first or finding.data.profiles or finding.data.accounts %}open{% endif %}>
       <summary>
         <span class="sev sev-{{ finding.severity.value }}">{{ finding.severity.value }}</span>
         <span class="finding-title">{{ finding.title }}</span>
@@ -80,7 +118,7 @@
           {% for profile in finding.data.profiles %}
           <li>
             <a href="{{ profile.url }}" target="_blank" rel="noreferrer noopener">{{ profile.site }}</a>
-            <span class="muted">{{ profile.category }}</span>
+            <span class="muted">{{ profile.domain or profile.category }}</span>
           </li>
           {% endfor %}
         </ul>
@@ -90,13 +128,23 @@
           {% for account in finding.data.accounts %}
           {% if account.url %}
           <li>
-            <a href="{{ account.url }}" target="_blank" rel="noreferrer noopener">{{ account.domain }}{% if account.username %} · {{ account.username }}{% endif %}</a>
+            {% if account.avatar %}<img src="{{ account.avatar }}" alt="" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+            <a href="{{ account.url }}" target="_blank" rel="noreferrer noopener">{{ account.name or account.username or account.domain }}</a>
+            <span class="muted">{{ account.domain }}{% if account.username and account.name %} · @{{ account.username }}{% endif %}</span>
           </li>
           {% endif %}
           {% endfor %}
         </ul>
         {% endif %}
-        {% if finding.data %}
+        {% if finding.data.sites %}
+        <ul class="profile-list">
+          {% for site in finding.data.sites %}<li><span>{{ site }}</span></li>{% endfor %}
+        </ul>
+        {% endif %}
+        {% if finding.data.blocked %}
+        <p class="muted">{{ finding.data.blocked | join(', ') }}</p>
+        {% endif %}
+        {% if finding.data and not finding.data.profiles and not finding.data.accounts and not finding.data.sites and not finding.data.blocked %}
         <pre class="code">{{ finding.data | pretty }}</pre>
         {% endif %}
       </div>

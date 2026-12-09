@@ -10,6 +10,7 @@ documented JSON API.
 
 ![Dashboard](docs/screenshot-dashboard.png)
 ![Username scan](docs/screenshot-username.png)
+![Email scan](docs/screenshot-email.png)
 
 ---
 
@@ -24,8 +25,8 @@ documented JSON API.
 | Exposure | `exposure` | `.git/config`, `.env`, `server-status`, `phpinfo`, backups, config files — with soft-404 detection |
 | WHOIS | `whois` | Registrar, creation/expiry dates, transfer lock, privacy redaction, domain age |
 | Subdomains | `subdomain` | Certificate-transparency inventory via crt.sh (Cert Spotter fallback), sensitive hostname heuristics |
-| Email | `email` | MX routing and provider, SPF/DMARC posture, disposable and role addresses, public Gravatar profile, optional HIBP and Hunter enrichment |
-| Username | `username` | Public profile discovery across a 1,000+ site catalog derived from Maigret, grouped by category, with impersonation hints |
+| Email | `email` | MX routing and provider, SPF/DMARC posture, disposable and role addresses, public Gravatar profile, GitHub accounts linked through public commit metadata, optional HIBP and Hunter enrichment |
+| Username | `username` | Public profile discovery across a 1,019-site catalog derived from Maigret, ranked high-traffic first, grouped by category, with impersonation hints |
 
 Email and username targets are first-class: the API accepts `you@example.com`
 and `@handle`, validates them, and runs only the scanners that make sense.
@@ -38,8 +39,24 @@ The packaged username catalog holds **1,019 high-traffic sites**, generated from
 concurrency (40 workers, 6s per site, 180s budget) and reports progress every
 25 sites, so a full run finishes in about a minute on a normal connection.
 Adult, archived, Nitter and search-result URLs are excluded so a 200 response
-means a real profile page. Point `TP_USERNAME_SITES_PATH` at your own JSON to
-use a larger catalog; Maigret and WhatsMyName exports load unchanged.
+means a real profile page. Matches are ordered by site traffic rank, so GitHub,
+Reddit and friends appear before page 900 of the catalog. Point
+`TP_USERNAME_SITES_PATH` at your own JSON to use a larger catalog; Maigret and
+WhatsMyName exports load unchanged.
+
+### Email coverage
+
+An email scan resolves MX and provider, checks SPF/DMARC, flags disposable and
+role addresses, and looks for public accounts tied to the address:
+
+- **Gravatar** — profile, display name and every linked account the owner published.
+- **GitHub** — logins whose public commit metadata lists the address as the author email.
+- **HIBP / Hunter** — only when the corresponding API keys are configured.
+
+Identity scans show an investigation-style summary (sites checked, profiles
+found, blocked sites or linked accounts) instead of a domain posture grade.
+Registration-only services that hide account existence behind a login form are
+deliberately not enumerated.
 
 Every finding carries a severity, a human explanation and the raw data behind it.
 The posture grade (A–F) is a weighted score: worst finding per category plus a

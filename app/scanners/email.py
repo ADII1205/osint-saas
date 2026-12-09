@@ -79,6 +79,7 @@ PROVIDER_PATTERNS = (
 
 GRAVATAR_AVATAR = "https://www.gravatar.com/avatar/{hash}?d=404&s=1"
 GRAVATAR_PROFILE = "https://gravatar.com/{hash}.json"
+GITHUB_COMMITS = "https://api.github.com/search/commits"
 HIBP_BREACHES = "https://haveibeenpwned.com/api/v3/breachedaccount/{email}"
 HUNTER_VERIFY = "https://api.hunter.io/v2/email-verifier"
 
@@ -179,9 +180,22 @@ class EmailScanner(Scanner):
             )
 
         findings.extend(await self._gravatar(ctx))
+        findings.extend(await self._github(ctx))
         if ctx.options.get("include_breach_checks", True):
             findings.extend(await self._breaches(ctx))
             findings.extend(await self._hunter(ctx))
+
+        linked = any(finding.data.get("accounts") for finding in findings)
+        if not linked:
+            findings.append(
+                draft(
+                    "email",
+                    "info",
+                    "No public accounts linked to this email",
+                    "Checked Gravatar and public GitHub commit metadata. Services that "
+                    "only expose registration through a login form are not enumerated.",
+                )
+            )
 
         if not any(finding.severity.value in {"high", "medium", "low"} for finding in findings):
             findings.append(
@@ -327,6 +341,63 @@ class EmailScanner(Scanner):
                 )
             )
         return findings
+
+    # ----------------------------------------------------------------- GitHub
+    async def _github(self, ctx: ScanContext) -> list[FindingDraft]:
+        if not ctx.settings.email_check_github:
+            return []
+        try:
+            response = await ctx.http.get(
+                GITHUB_COMMITS,
+                params={"q": f"author-email:{ctx.target}", "per_page": 20},
+                headers={"Accept": "application/vnd.github+json"},
+                timeout=10.0,
+            )
+        except (httpx.HTTPError, TimeoutError):
+            return []
+
+        if response.status_code != 200:
+            return []
+
+        try:
+            items = response.json().get("items", [])
+        except (ValueError, AttributeError):
+            return []
+        if not isinstance(items, list):
+            return []
+
+        accounts: dict[str, dict[str, str]] = {}
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            author = item.get("author") or {}
+            login = str(author.get("login") or "").strip()
+            if not login or login in accounts:
+                continue
+            commit_author = (item.get("commit") or {}).get("author") or {}
+            accounts[login] = {
+                "domain": "github.com",
+                "username": login,
+                "name": str(commit_author.get("name") or "")[:120],
+                "url": f"https://github.com/{login}",
+                "avatar": str(author.get("avatar_url") or "")[:300],
+            }
+
+        if not accounts:
+            return []
+
+        values = list(accounts.values())[:10]
+        noun = "account" if len(values) == 1 else "accounts"
+        return [
+            draft(
+                "email",
+                "info",
+                f"GitHub linked {len(values)} {noun} to this email",
+                "Public commit metadata on GitHub lists this address as the author email.",
+                source="github",
+                accounts=values,
+            )
+        ]
 
     # ------------------------------------------------------------------- HIBP
     async def _breaches(self, ctx: ScanContext) -> list[FindingDraft]:

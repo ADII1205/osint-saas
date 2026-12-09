@@ -55,6 +55,7 @@ class Settings(BaseSettings):
 
     # --- email intelligence ----------------------------------------------
     email_check_gravatar: bool = True
+    email_check_github: bool = True
     # Optional third-party enrichment. Leave blank to stay fully self-contained.
     hibp_api_key: str = ""
     hunter_api_key: str = ""

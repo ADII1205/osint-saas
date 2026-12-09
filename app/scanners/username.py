@@ -5,7 +5,7 @@ import json
 import time
 from dataclasses import dataclass
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 import httpx
 
@@ -39,6 +39,7 @@ class Site:
     not_found_text: str = ""
     not_found_texts: tuple[str, ...] = ()
     presence_texts: tuple[str, ...] = ()
+    rank: int = 10**9
     # 0 means "decide from the body text"; otherwise a status code that means
     # the handle does not exist on this site.
     not_found_status: int = 404
@@ -109,6 +110,12 @@ def load_catalog(path: Path | None = None) -> list[Site]:
             # Maigret "message" checks decide from the body text, not the status.
             not_found_status = 0 if row.get("checkType") == "message" else 404
 
+        rank = row.get("rank", row.get("alexaRank", 10**9))
+        try:
+            rank = int(rank) if rank else 10**9
+        except (TypeError, ValueError):
+            rank = 10**9
+
         sites.append(
             Site(
                 name=name,
@@ -117,6 +124,7 @@ def load_catalog(path: Path | None = None) -> list[Site]:
                 not_found_text=absences[0] if absences else "",
                 not_found_texts=absences,
                 presence_texts=presence,
+                rank=rank,
                 not_found_status=_as_status(not_found_status),
             )
         )
@@ -197,7 +205,15 @@ class UsernameScanner(Scanner):
                         item.lower() in text for item in site.presence_texts
                     ):
                         return
-                    matches.append({"site": site.name, "url": url, "category": site.category})
+                    matches.append(
+                        {
+                            "site": site.name,
+                            "url": url,
+                            "category": site.category,
+                            "domain": urlparse(url).netloc.removeprefix("www."),
+                            "rank": site.rank,
+                        }
+                    )
                 elif status in (401, 403, 418, 429, 451):
                     blocked.append(site.name)
                 elif status >= 500:
@@ -209,7 +225,9 @@ class UsernameScanner(Scanner):
 
         await asyncio.gather(*(probe(site) for site in sites))
 
-        matches.sort(key=lambda item: item["site"].lower())
+        # Highest-traffic sites first; users recognise GitHub/Reddit long before
+        # page 900 of the catalog.
+        matches.sort(key=lambda item: (item["rank"], item["site"].lower()))
 
         findings: list[FindingDraft] = []
         if matches:
@@ -217,8 +235,9 @@ class UsernameScanner(Scanner):
                 draft(
                     "username",
                     "info",
-                    f"Public profiles found on {len(matches)} site(s)",
-                    "Each link was resolved successfully from its public profile page.",
+                    f"Public profiles found on {len(matches)} of {checked} sites",
+                    "Each link below resolved to a public profile page. Sites that "
+                    "block automated checks are listed separately and counted as unknown.",
                     handle=handle,
                     checked=checked,
                     profiles=matches,

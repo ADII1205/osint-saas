@@ -382,6 +382,30 @@ def scan_page(request: Request, scan_id: str, db: Session = Depends(get_db)):
     if scan.started_at and scan.finished_at:
         duration = round((scan.finished_at - scan.started_at).total_seconds(), 1)
 
+    identity = scan.kind in {"email", "username"}
+    profiles_found = 0
+    sites_checked = 0
+    sites_blocked = 0
+    accounts: dict[str, dict] = {}
+    for finding in findings:
+        data = finding.data or {}
+        profiles = data.get("profiles")
+        if isinstance(profiles, list):
+            profiles_found = max(profiles_found, len(profiles))
+        checked = data.get("checked")
+        if isinstance(checked, int):
+            sites_checked = max(sites_checked, checked)
+        blocked = data.get("blocked")
+        if isinstance(blocked, list):
+            sites_blocked = max(sites_blocked, len(blocked))
+        found = data.get("accounts")
+        if isinstance(found, list):
+            for account in found:
+                if not isinstance(account, dict) or not account.get("url"):
+                    continue
+                key = f"{account.get('domain', '')}:{account.get('username', '')}"
+                accounts[key] = account
+
     return _render(
         request,
         "scan_detail.html",
@@ -392,6 +416,11 @@ def scan_page(request: Request, scan_id: str, db: Session = Depends(get_db)):
         counts=counts,
         duration=duration,
         total=len(findings),
+        identity=identity,
+        profiles_found=profiles_found,
+        sites_checked=sites_checked,
+        sites_blocked=sites_blocked,
+        accounts_found=len(accounts),
     )
 
 

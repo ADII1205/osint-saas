@@ -82,8 +82,9 @@ SMTP probing; username scans only read public profile pages.
 | `409` | Same target already queued/running for this account |
 | `429` | Concurrency or monthly quota exceeded |
 
-Email enrichments: HIBP and Hunter are skipped unless `TP_HIBP_API_KEY` /
-`TP_HUNTER_API_KEY` are configured. Gravatar is public and needs no key.
+Email enrichments: Gravatar and GitHub public commit metadata need no key. HIBP
+and Hunter are skipped unless `TP_HIBP_API_KEY` / `TP_HUNTER_API_KEY` are
+configured.
 Username catalog: 1,019 sites by default (built from Maigret's MIT-licensed
 database), extendable with `TP_USERNAME_SITES_PATH`; `TP_USERNAME_MAX_SITES`
 caps the work per scan. The loader also accepts Maigret exports and WhatsMyName

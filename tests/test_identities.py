@@ -78,9 +78,11 @@ async def test_username_scanner_classifies_profiles():
         findings = await UsernameScanner(sites=sites).run(context)
 
     summary = findings[0]
-    assert summary.data["profiles"] == [
-        {"site": "Found", "url": "https://example.test/ada", "category": "general"}
-    ]
+    profiles = summary.data["profiles"]
+    assert len(profiles) == 1
+    assert profiles[0]["site"] == "Found"
+    assert profiles[0]["url"] == "https://example.test/ada"
+    assert profiles[0]["domain"] == "example.test"
     assert summary.data["checked"] == 3
     assert any("blocked automated checks" in finding.title for finding in findings)
 
@@ -225,6 +227,45 @@ def test_email_scanner_ignores_other_kinds():
         http=httpx.AsyncClient(),
     )
     assert scanner.supports(context) is False
+
+
+async def test_email_scanner_links_github_account_from_commits(monkeypatch):
+    async def fake_routing(self, domain):
+        return [(10, "mx.example.com")], "Example"
+
+    async def fake_policy(self, domain):
+        return "v=spf1 -all", "reject"
+
+    monkeypatch.setattr(EmailScanner, "_mail_routing", fake_routing)
+    monkeypatch.setattr(EmailScanner, "_mail_policy", fake_policy)
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.host == "api.github.com":
+            return httpx.Response(
+                200,
+                json={
+                    "items": [
+                        {
+                            "author": {
+                                "login": "ada",
+                                "avatar_url": "https://avatars.example/ada.png",
+                            },
+                            "commit": {"author": {"name": "Ada Lovelace"}},
+                        }
+                    ]
+                },
+            )
+        return httpx.Response(404)
+
+    context, client = _ctx("ada@example.com", "email", handler)
+    async with client:
+        findings = await EmailScanner().run(context)
+
+    titles = [finding.title for finding in findings]
+    assert any("GitHub linked 1 account" in title for title in titles)
+    accounts = [account for finding in findings for account in finding.data.get("accounts", [])]
+    assert accounts and accounts[0]["username"] == "ada"
+    assert not any("No public accounts linked" in title for title in titles)
 
 
 def test_domain_scanners_are_gated_by_target_kind():

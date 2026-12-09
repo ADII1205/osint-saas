@@ -63,10 +63,8 @@
     const identityNote = $("#identity-note");
     const kindButtons = $$(".kind-btn", kindSwitch);
     const exampleButtons = $$("[data-example]");
-    const samples = {};
-    exampleButtons.forEach((button) => {
-      samples[button.dataset.kind] = button.dataset.example;
-    });
+    const sampleValues = new Set(["@"]);
+    exampleButtons.forEach((button) => sampleValues.add(button.dataset.example));
 
     const kinds = {
       domain: {
@@ -81,7 +79,7 @@
       },
       email: {
         placeholder: "you@example.com",
-        hint: "An email address. Checks MX, SPF/DMARC, role and disposable domains, and Gravatar.",
+        hint: "An email address. Finds mail-policy issues and public accounts on Gravatar and GitHub.",
         domainOptions: false,
       },
       username: {
@@ -110,13 +108,10 @@
       if (identityNote) identityNote.hidden = config.domainOptions;
 
       if (fill) {
-        const current = targetInput.value.trim().toLowerCase();
-        const isOtherSample = Object.entries(samples).some(
-          ([sampleKind, sample]) =>
-            sampleKind !== kind && sample.toLowerCase() === current
-        );
-        if (!current || isOtherSample) {
-          targetInput.value = kind === "username" ? "@" : samples[kind] || "";
+        const current = targetInput.value.trim();
+        // Only replace obvious placeholders; never overwrite something the user typed.
+        if (!current || sampleValues.has(current)) {
+          targetInput.value = kind === "username" ? "@" : "";
         }
       }
     }

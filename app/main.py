@@ -21,7 +21,8 @@ from .templating import STATIC_DIR
 
 CSP = (
     "default-src 'self'; "
-    "img-src 'self' data:; "
+    "img-src 'self' data: https://avatars.githubusercontent.com https://secure.gravatar.com "
+    "https://www.gravatar.com; "
     "style-src 'self' 'unsafe-inline'; "
     "script-src 'self'; "
     "connect-src 'self'; "
