@@ -1,6 +1,6 @@
 ﻿# Tracepoint
 
-**Passive OSINT reconnaissance for the domains you own.**
+**Passive OSINT reconnaissance for the domains you own.*
 
 Tracepoint queues a scan against a domain, public IP, email address or social
 handle, runs the relevant scanners, and turns the raw evidence into a graded
