@@ -54,9 +54,11 @@ role addresses, and looks for public accounts tied to the address:
 - **HIBP / Hunter** — only when the corresponding API keys are configured.
 
 Identity scans show an investigation-style summary (sites checked, profiles
-found, blocked sites or linked accounts) instead of a domain posture grade.
-Registration-only services that hide account existence behind a login form are
-deliberately not enumerated.
+found, blocked sites or linked accounts) instead of a domain posture grade, and
+the page lists **only confirmed profile and account matches**. Infrastructure
+notes, unclaimed handles and blocked sites stay in the `.md` / `.json` export so
+the report never reads as a wall of "not found". Registration-only services that
+hide account existence behind a login form are deliberately not enumerated.
 
 Every finding carries a severity, a human explanation and the raw data behind it.
 The posture grade (A–F) is a weighted score: worst finding per category plus a

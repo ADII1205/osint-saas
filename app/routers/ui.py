@@ -360,8 +360,19 @@ def scan_page(request: Request, scan_id: str, db: Session = Depends(get_db)):
         return _render(request, "not_found.html", user, status_code=404, active="dashboard")
 
     findings = db.scalars(select(Finding).where(Finding.scan_id == scan.id)).all()
+    identity = scan.kind in {"email", "username"}
+    visible = findings
+    if identity:
+        # Identity reports should only list confirmed matches. Infrastructure
+        # notes, unclaimed handles and blocked sites stay in the export.
+        visible = [
+            finding
+            for finding in findings
+            if isinstance(finding.data, dict)
+            and (finding.data.get("profiles") or finding.data.get("accounts"))
+        ]
     ordered = sorted(
-        findings, key=lambda item: (-SEVERITY_ORDER[item.severity], item.category, item.title)
+        visible, key=lambda item: (-SEVERITY_ORDER[item.severity], item.category, item.title)
     )
 
     groups: list[dict] = []
@@ -382,11 +393,11 @@ def scan_page(request: Request, scan_id: str, db: Session = Depends(get_db)):
     if scan.started_at and scan.finished_at:
         duration = round((scan.finished_at - scan.started_at).total_seconds(), 1)
 
-    identity = scan.kind in {"email", "username"}
     profiles_found = 0
     sites_checked = 0
     sites_blocked = 0
     accounts: dict[str, dict] = {}
+    account_sites: set[str] = set()
     for finding in findings:
         data = finding.data or {}
         profiles = data.get("profiles")
@@ -405,6 +416,8 @@ def scan_page(request: Request, scan_id: str, db: Session = Depends(get_db)):
                     continue
                 key = f"{account.get('domain', '')}:{account.get('username', '')}"
                 accounts[key] = account
+                if account.get("domain"):
+                    account_sites.add(str(account["domain"]))
 
     return _render(
         request,
@@ -415,12 +428,14 @@ def scan_page(request: Request, scan_id: str, db: Session = Depends(get_db)):
         groups=groups,
         counts=counts,
         duration=duration,
-        total=len(findings),
+        total=len(visible),
+        hidden_total=len(findings) - len(visible) if identity else 0,
         identity=identity,
         profiles_found=profiles_found,
         sites_checked=sites_checked,
         sites_blocked=sites_blocked,
         accounts_found=len(accounts),
+        sources_found=len(account_sites),
     )
 
 

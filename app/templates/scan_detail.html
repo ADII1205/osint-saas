@@ -39,16 +39,17 @@
     </div>
     <div class="progress"><span id="live-progress" style="width: {{ scan.progress }}%"></span></div>
     <div class="live-meta">
-      <span><strong id="live-findings">{{ scan.findings_count }}</strong> findings</span>
       {% if identity %}
         {% if scan.kind == 'username' %}
+          <span><strong>{{ profiles_found }}</strong> profile{{ '' if profiles_found == 1 else 's' }}</span>
           <span><strong>{{ sites_checked }}</strong> sites checked</span>
-          <span><strong>{{ profiles_found }}</strong> profiles found</span>
           {% if sites_blocked %}<span><strong>{{ sites_blocked }}</strong> blocked</span>{% endif %}
         {% else %}
-          <span><strong>{{ accounts_found }}</strong> linked accounts</span>
+          <span><strong>{{ accounts_found }}</strong> linked account{{ '' if accounts_found == 1 else 's' }}</span>
+          <span><strong>{{ sources_found }}</strong> platform{{ '' if sources_found == 1 else 's' }}</span>
         {% endif %}
       {% else %}
+        <span><strong id="live-findings">{{ scan.findings_count }}</strong> findings</span>
         <span>grade <strong id="live-grade">{{ scan.grade }}</strong></span>
         <span>risk <strong id="live-risk">{{ scan.risk_score if scan.risk_score is not none else '—' }}</strong>/100</span>
       {% endif %}
@@ -77,8 +78,8 @@
       <strong>{{ accounts_found }}</strong>
     </div>
     <div class="card summary sev-border-info">
-      <span class="stat-label">findings</span>
-      <strong>{{ total }}</strong>
+      <span class="stat-label">platforms</span>
+      <strong>{{ sources_found }}</strong>
     </div>
     {% endif %}
   </section>
@@ -97,11 +98,28 @@
   <p class="muted center">Findings appear here as scanners finish. This page updates itself.</p>
   {% endif %}
 
+  {% if identity and hidden_total %}
+  <p class="muted center">
+    Showing confirmed matches only. {{ hidden_total }} infrastructure or blocked-site
+    finding{{ '' if hidden_total == 1 else 's' }} stay in the export.
+  </p>
+  {% endif %}
+
   {% for group in groups %}
   <section class="card finding-group">
     <div class="card-head">
-      <h2>{{ group.category }}</h2>
-      <span class="muted">{{ group.findings | length }} finding{{ '' if group.findings | length == 1 else 's' }}</span>
+      <h2>{{ 'Matches' if identity else group.category }}</h2>
+      <span class="muted">
+        {% if identity %}
+          {% if scan.kind == 'username' %}
+            {{ profiles_found }} profile{{ '' if profiles_found == 1 else 's' }}
+          {% else %}
+            {{ accounts_found }} account{{ '' if accounts_found == 1 else 's' }}
+          {% endif %}
+        {% else %}
+          {{ group.findings | length }} finding{{ '' if group.findings | length == 1 else 's' }}
+        {% endif %}
+      </span>
     </div>
     {% for finding in group.findings %}
     <details class="finding" {% if loop.first or finding.data.profiles or finding.data.accounts %}open{% endif %}>
@@ -155,8 +173,21 @@
 
   {% if not groups and scan.status.terminal %}
   <section class="card empty">
+    {% if identity %}
+    <p>No public {{ 'profiles' if scan.kind == 'username' else 'accounts' }} found.</p>
+    <p class="muted">
+      {% if scan.kind == 'username' %}
+      Checked {{ sites_checked }} sites. Sites that blocked automated checks are counted in
+      the stats above and listed in the export.
+      {% else %}
+      Checked Gravatar and public GitHub commit metadata. Services that only reveal
+      registration through a login form are not enumerated.
+      {% endif %}
+    </p>
+    {% else %}
     <p>No findings recorded.</p>
     <p class="muted">Either the target is in excellent shape or the scanners could not reach it.</p>
+    {% endif %}
   </section>
   {% endif %}
 </div>

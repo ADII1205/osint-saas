@@ -153,3 +153,63 @@ def test_not_found_page(client):
     response = client.get("/nope")
     assert response.status_code == 404
     assert "Nothing at this address" in response.text
+
+
+def test_identity_scan_page_lists_only_confirmed_matches(client):
+    client.get("/register")
+    client.post(
+        "/auth/register",
+        data={
+            "email": "matches@example.com",
+            "password": "correct-horse-1",
+            "csrf": csrf(client),
+        },
+        follow_redirects=False,
+    )
+    queued = client.post(
+        "/app/scans",
+        data={"target": "@ada-ui", "csrf": csrf(client)},
+        follow_redirects=False,
+    )
+    scan_id = queued.headers["location"].rsplit("/", 1)[-1]
+
+    from app.db import SessionLocal
+    from app.models import Finding, Severity
+
+    with SessionLocal() as db:
+        db.add_all(
+            [
+                Finding(
+                    scan_id=scan_id,
+                    category="username",
+                    severity=Severity.INFO,
+                    title="Public profiles found on 1 of 40 sites",
+                    data={
+                        "checked": 40,
+                        "profiles": [{"site": "GitHub", "url": "https://github.com/ada-ui"}],
+                    },
+                ),
+                Finding(
+                    scan_id=scan_id,
+                    category="username",
+                    severity=Severity.INFO,
+                    title="3 site(s) blocked automated checks",
+                    data={"blocked": ["Instagram", "Reddit"]},
+                ),
+                Finding(
+                    scan_id=scan_id,
+                    category="username",
+                    severity=Severity.LOW,
+                    title="Handle unclaimed on 1 high-value site(s)",
+                    data={"sites": ["Keybase"]},
+                ),
+            ]
+        )
+        db.commit()
+
+    detail = client.get(f"/app/scans/{scan_id}")
+    assert detail.status_code == 200
+    assert "Showing confirmed matches only" in detail.text
+    assert "https://github.com/ada-ui" in detail.text
+    assert "Instagram" not in detail.text
+    assert "Keybase" not in detail.text
