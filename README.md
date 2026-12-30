@@ -132,6 +132,9 @@ curl -s localhost:8000/api/v1/auth/register \
   -H "Content-Type: application/json" \
   -d '{"email":"you@example.com","password":"correct-horse-1"}'
 
+# Set TOKEN to the access_token returned by the registration response:
+export TOKEN="<access_token>"
+
 # queue a scan
 curl -s localhost:8000/api/v1/scans \
   -H "Authorization: Bearer $TOKEN" \
